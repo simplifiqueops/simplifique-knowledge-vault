@@ -3,17 +3,24 @@ type: estado-de-clareza-canonico
 status: active
 cliente: "Realizando Potenciais"
 projeto: "Operação comercial, funis e Naia"
-atualizado_em: 2026-11-25T18:32:37-03:00
-ultima_reuniao_processada: "[[03-Reunioes/2026/11/2026-11-24--alinhamento-comercial-rp]]"
-fonte_atualizacao: "https://fathom.video/share/RTXify1AD1yYxsGU-s-8UYJqRmLxFDMy"
+atualizado_em: 2026-11-30T17:32:00-03:00
+ultima_reuniao_processada: "[[03-Reunioes/2026/11/2026-11-30--estrutura-organizacional-funil-crm-realizando-potenciais]]"
+fonte_atualizacao: "https://fathom.video/share/hZyVViys_8FaZZx624q3JUsd6qtoebE2"
 fonte_complementar: "Fechamento diário Notion → EDC — 2026-11-25; Fechamento diário Notion → EDC — 2026-11-23; [[03-Reunioes/2026/11/2026-11-13--estrategia-vendas-alicerce-realizando-potenciais]]; [[03-Reunioes/2026/11/2026-11-09--fechamento-executivo-meta-bf26-realizando-potenciais--892417486]]; [[03-Reunioes/2026/11/2026-11-02--fechamento-executivo-meta-bf26-realizando-potenciais--885873603]]; [[03-Reunioes/2026/11/2026-11-02--contratacao-onboarding-lucas-redes-sociais-realizando-potenciais]]; [[03-Reunioes/2026/11/2026-11-02--integracao-lucas-redes-sociais-realizando-potenciais]]; Fechamento diário Notion → EDC — 2026-10-28; [[03-Reunioes/2026/10/2026-10-26--estrutura-planilha-mensagens-whatsapp-bf26-realizando-potenciais]]; [[03-Reunioes/2026/10/2026-10-26--fechamento-executivo-meta-bf26-realizando-potenciais--complemento-876582098]]; [[03-Reunioes/2026/10/2026-10-26--fechamento-executivo-meta-bf26-realizando-potenciais]]; https://fathom.video/share/DQWtK6Pcrotd-yW53o2v6rFELyKWptrz; https://fathom.video/share/Wrr54mq2A5-UHJYTnTdfHzmQHM8Rvuu_; [[03-Reunioes/2026/10/2026-10-19--fechamento-executivo-meta-bf26-realizando-potenciais]]; Fechamento diário Notion → EDC — 2026-10-14; https://fathom.video/share/uJCBvcyyYfmjsugz_AGKM9id8PBxH3au; https://fathom.video/share/ayT6VZ_xMDKxQrp-zt7_3QVrxY_ixchu; https://fathom.video/share/SVUvKGCnnqBYJYdoKDxpzB7mbGZswCKe; https://fathom.video/share/XuYGkr71umxscdPYb9iQ4anYcyxFjAxP"
-confianca: "alta para as demandas de e-mail e lives sustentadas pela transcrição de 24/11; a contagem da lista oscila entre 173 e 177 e não foi auditada; fontes compactadas anteriores permanecem com as lacunas já registradas"
+confianca: "alta para a estrutura organizacional, a jornada de produtos, o CRM único e os papéis confirmados na transcrição completa de 30/11; responsáveis da migração dos CRMs e do dashboard permanecem não definidos; fontes compactadas anteriores mantêm as lacunas já registradas"
 canonical: true
 ---
 
 # Estado de Clareza Atual — Realizando Potenciais
 
 ## Delta da última atualização
+- A estrutura operacional principal foi fechada com Mari em vendas e ascensão, Thamyris em entrega, administrativo e monitoramento das objeções, Lucas em produção audiovisual e social media e a Naya em aquisição, testes e inteligência transversal.
+- A jornada de produtos passa a ser organizada como entrada → CSV → imersões → formação → mentoria → atendimento individualizado high-ticket.
+- O CRM único passa a ser o centro da jornada comercial; a migração deve preservar, por tags, o pipeline e o último estado conhecidos nos CRMs anteriores antes da entrada no pipeline central.
+- O fluxo de ofertas passa por oferta, copy, gravação quando aplicável, edição, publicação, conversão e melhoria, com revisão nas passagens entre áreas.
+- A gestão deve priorizar geração de receita, redução de complexidade, clareza de papéis e garantia de resultados.
+- Pablo deve apresentar a estrutura de forma simples, enviar a Arcindo a avaliação de página feita pela Naya e reservar 30 minutos semanais para transferência de conhecimento; Thamyris deve reativar o LABEX; Arcindo deve criar seu canal pessoal no Instagram.
+- A responsabilidade pela migração dos CRMs e pela simplificação do dashboard não foi definida. Os produtos exatos dos dois primeiros funis de aquisição e os tempos de ascensão por produto ainda precisam de validação.
 - O fechamento diário reconciliou no próximo passo “Criar o link dos produtos para a bio de Arcindo” o prazo canônico de 17/11/2026 registrado no Notion; o item permanece `Não iniciado`, sem nova conclusão, início ou reclassificação.
 - Pablo assumiu programar, após o almoço de 24/11, os e-mails previstos a partir das 19h; Vân havia assumido revisar a automação ligada a esse envio.
 - A equipe manteve a comunicação multicanal e confirmou lives mudas para a tarde e a noite de 24/11, sem responsável individual definido; mensagens em grupo e atendimento dos leads do Instagram já estavam em andamento.
@@ -102,9 +109,14 @@ canonical: true
 - A fonte complementar recebida um segundo depois confirma o funil até a imersão de abril de 2027 e o primeiro lote dos workshops de 5 a 31 de dezembro, mas cria conflitos de responsável e prazo no calendário de aplicação, nas capas e na pesquisa de onboarding; esses campos permanecem explícitos para validação.
 
 ## 1. Objetivo atual
-Recuperar o ritmo da BF26 e converter a base para a Sala Secreta de 24/11 com comunicação orientada a resultados, grupo conversacional, dores categorizadas, criativos nativos, campanhas testadas, e-mails e lembretes via WhatsApp API, preparando em seguida a oferta das três imersões e a venda posterior do Comando da Sua Vida.
+Colocar em operação uma estrutura organizacional simples, uma jornada unificada de produtos e um CRM central que preserve a base existente, organize vendas e ascensão por produto e sustente a implantação dos funis perpétuos com foco em receita.
 
 ## 2. Resultado esperado
+- Equipe operando com papéis claros entre gestão, entrega, vendas, produção, aquisição e inteligência operacional.
+- Jornada de produtos organizada da entrada ao atendimento individualizado high-ticket, com critérios de ascensão validados por produto.
+- Leads dos CRMs anteriores preservados e migrados para um pipeline central, com histórico de pipeline e último estado conhecido.
+- Dashboard simplificado com vendas e investimento em mídia separados por produto.
+- Fluxo de ofertas operado com revisões nas passagens entre oferta, copy, gravação, edição, publicação, conversão e melhoria.
 - Naia operacional com ferramentas, acessos e limitações conhecidos.
 - Automação de confirmação de leads implementada e testada, conforme finalização registrada no Notion.
 - Inventário das ferramentas consolidado e atualização correspondente da Naia finalizada no Notion.
@@ -114,27 +126,37 @@ Recuperar o ritmo da BF26 e converter a base para a Sala Secreta de 24/11 com co
 - Thamyris apta a executar ajustes de página pelo fluxo apresentado.
 
 ## 3. Prioridades
-1. Executar em 24/11 a oferta de R$ 2.497 até 23h59, sustentando os e-mails a partir das 19h, a revisão da automação e as lives mudas da tarde e da noite; depois, retornar ao preço de R$ 2.997 e usar R$ 2.497 como limite de negociação para vendas pendentes.
-2. Configurar a API com link do Zoom e os lembretes, criar a API da oferta pós-evento e inserir nas comunicações o link da live gerado por Thamyris.
-3. Produzir o novo compilado curto de depoimentos para a sala de espera.
-4. Executar a blitz manual de follow-up da Sala Secreta de amanhã até sexta-feira, com Mariane na condução das abordagens individuais.
-5. Recuperar os cinco carrinhos abandonados sem resposta por contato telefônico de Mariane.
-6. Executar o teste comparativo de entrega entre Hotmart Send e Fufunil e avaliar a causa da baixa entregabilidade.
-7. Corrigir a entrega dos contatos reais da Sala Secreta e de carrinho abandonado ao WhatsApp de Mari.
-8. Entregar diariamente, às 8h, o relatório comercial do dia anterior via WhatsApp ou, se necessário, Telegram.
-9. Remover as segundas perguntas das automações e verificar a ampliação do intervalo de cinco para oito horas.
-10. Monitorar a capacidade manual de cerca de 20 conversas por dia e evitar formação de fila até a Sala Secreta de 24/11.
-11. Ajustar a dashboard para a etapa de venda, com métricas de desempenho, origem, conteúdo acessado, horário e critérios de priorização usados por Mariane.
-12. Implementar a sinalização automática de novos carrinhos abandonados para reduzir o tempo entre a intenção de compra e o follow-up.
-13. Alimentar o grupo conversacional da Sala Secreta, usando as dores categorizadas por Mariane para manter os leads aquecidos até 24/11.
-14. Excluir contatos sem entrega dos próximos disparos.
-15. Sustentar os encontros diários até 27/11 com leitura dos resultados comerciais e correção rápida das ações.
-16. Concluir as atualizações de pagamento pendentes no 1Password e na conta de backup da Meta Ads.
-17. Acompanhar a aprovação da conta Itaú na Hotmart e iniciar a concentração dos recebimentos e da movimentação bancária no Itaú.
-18. Revisar a atualização enviada pelo Fufune.
-19. Regularizar os acessos após a mudança da plataforma identificada como Fwebner.
+1. Apresentar e validar com a equipe a nova estrutura organizacional em linguagem simples, com papéis e fluxo geral claros.
+2. Organizar o CRM único e planejar a migração dos CRMs anteriores sem perder leads, qualificação nem histórico.
+3. Simplificar o dashboard para leitura de vendas e investimento em mídia por produto.
+4. Definir os primeiros funis de aquisição a implantar e subir página, criativos e estrutura perpétua de forma sequenciada.
+5. Reativar o LABEX como frente ativa de conteúdo e comunidade antes de avaliar uma comunidade premium.
+6. Executar em 24/11 a oferta de R$ 2.497 até 23h59, sustentando os e-mails a partir das 19h, a revisão da automação e as lives mudas da tarde e da noite; depois, retornar ao preço de R$ 2.997 e usar R$ 2.497 como limite de negociação para vendas pendentes.
+7. Configurar a API com link do Zoom e os lembretes, criar a API da oferta pós-evento e inserir nas comunicações o link da live gerado por Thamyris.
+8. Produzir o novo compilado curto de depoimentos para a sala de espera.
+9. Executar a blitz manual de follow-up da Sala Secreta de amanhã até sexta-feira, com Mariane na condução das abordagens individuais.
+10. Recuperar os cinco carrinhos abandonados sem resposta por contato telefônico de Mariane.
+11. Executar o teste comparativo de entrega entre Hotmart Send e Fufunil e avaliar a causa da baixa entregabilidade.
+12. Corrigir a entrega dos contatos reais da Sala Secreta e de carrinho abandonado ao WhatsApp de Mari.
+13. Entregar diariamente, às 8h, o relatório comercial do dia anterior via WhatsApp ou, se necessário, Telegram.
+14. Remover as segundas perguntas das automações e verificar a ampliação do intervalo de cinco para oito horas.
+15. Monitorar a capacidade manual de cerca de 20 conversas por dia e evitar formação de fila até a Sala Secreta de 24/11.
+16. Ajustar a dashboard para a etapa de venda, com métricas de desempenho, origem, conteúdo acessado, horário e critérios de priorização usados por Mariane.
+17. Implementar a sinalização automática de novos carrinhos abandonados para reduzir o tempo entre a intenção de compra e o follow-up.
+18. Alimentar o grupo conversacional da Sala Secreta, usando as dores categorizadas por Mariane para manter os leads aquecidos até 24/11.
+19. Excluir contatos sem entrega dos próximos disparos.
+20. Sustentar os encontros diários até 27/11 com leitura dos resultados comerciais e correção rápida das ações.
+21. Concluir as atualizações de pagamento pendentes no 1Password e na conta de backup da Meta Ads.
+22. Acompanhar a aprovação da conta Itaú na Hotmart e iniciar a concentração dos recebimentos e da movimentação bancária no Itaú.
+23. Revisar a atualização enviada pelo Fufune.
+24. Regularizar os acessos após a mudança da plataforma identificada como Fwebner.
 
 ## 4. Frentes ativas
+- Estrutura organizacional: Pablo e Arcindo no comando estratégico; Pablo no subcomando de operações; Mari em vendas e ascensão; Thamyris em entrega, administrativo e monitoramento de objeções; Lucas em produção audiovisual e social media; Naya em aquisição, testes e inteligência transversal.
+- Jornada de produtos: entrada → CSV → imersões → formação → mentoria → atendimento individualizado high-ticket; os tempos e gatilhos de ascensão ainda precisam de validação coletiva.
+- CRM único: consolidar os CRMs atuais no pipeline central, preservando por tags o pipeline e o último estado conhecidos e criando leitura separada por produto.
+- Processo de ofertas: oferta → copy → gravação quando aplicável → edição → publicação → conversão → melhoria, com revisão nas passagens entre áreas.
+- LABEX e comunidade: Thamyris deve reativar o LABEX; newsletter, comunidade aberta e piloto de 30 dias permanecem como hipóteses, não como decisões fechadas.
 - Comunicação do evento em 24/11: Pablo deve programar após o almoço os e-mails previstos a partir das 19h; Vân deve revisar a automação ligada a esse envio; as lives mudas devem ocorrer à tarde e à noite, sem responsável individual confirmado. Mensagens em grupo e atendimento dos novos leads do Instagram já estavam em andamento.
 - Execução da live de 24/11: Pablo deve configurar a API com link do Zoom e os lembretes; Dra. Vanessa Cesnik deve criar a API da oferta pós-evento; Thamyris deve gerar o link da live e enviá-lo a Pablo para inclusão nas comunicações.
 - Sala de espera: Lucas deve criar um compilado curto com depoimentos de Andréa, Tebar e Gisela; Pablo deve enviar o compilado antigo como referência.
@@ -181,6 +203,12 @@ Recuperar o ritmo da BF26 e converter a base para a Sala Secreta de 24/11 com co
 - Migração Hotmart → Fofuna: concluir a migração do conteúdo e cancelar o plano da Hotmart até 15 de maio; o ano do prazo precisa de validação na fonte integral.
 
 ## 5. Responsáveis
+- Pablo: apresentar à equipe a nova estrutura em visão geral; enviar a Arcindo a avaliação de página feita pela Naya; reservar 30 minutos semanais para transferência de conhecimento e detalhamento do CRM. Prazos não definidos, exceto a recorrência semanal dos 30 minutos.
+- Mari: manter o CRM único organizado e atuar em vendas e ascensão; prazo não definido.
+- Thamyris Valentim: manter entrega, administrativo e monitoramento das objeções e reativar o LABEX; prazo não definido.
+- Lucas: atuar em produção audiovisual e social media; prazo não definido.
+- Arcindo Negreiros: criar um canal pessoal no Instagram para construção de audiência; prazo não definido.
+- Responsável não definido: migrar os leads dos CRMs anteriores preservando pipeline e último estado conhecidos; simplificar o dashboard por produto.
 - Pablo Backstage: programar os e-mails previstos a partir das 19h; prazo: hoje, após o almoço, conforme reunião de 24/11/2026.
 - Vân: revisar a automação ligada ao envio próximo das 19h; prazo: próximo das 19h, conforme reunião de 24/11/2026.
 - Responsável não definido: realizar as lives mudas; prazo: hoje, à tarde e à noite, conforme reunião de 24/11/2026.
@@ -278,6 +306,11 @@ Recuperar o ritmo da BF26 e converter a base para a Sala Secreta de 24/11 com co
 - Thamyris Valentim: enviar prints dos grupos de WhatsApp à Naya para extrair contatos e aplicar tags.
 
 ## 6. Decisões vigentes
+- Manter Mari focada em vendas e ascensão; Thamyris em entrega, administrativo e monitoramento das objeções; Lucas em produção audiovisual e social media; e a Naya em aquisição, testes e inteligência transversal.
+- Organizar a jornada de produtos como entrada → CSV → imersões → formação → mentoria → atendimento individualizado high-ticket.
+- Adotar um CRM único e padronizado como centro da jornada comercial, com leitura por produto e preservação do histórico dos CRMs anteriores.
+- Adotar o fluxo de produção de ofertas: oferta → copy → gravação quando aplicável → edição → publicação → conversão → melhoria, com revisão nas passagens entre áreas.
+- Orientar a gestão por prioridades, geração de receita, redução de complexidade e garantia de resultados.
 - Oferecer em 24/11 o valor de R$ 2.497 até 23h59, com o “botão de emergência”; depois desse horário, retornar a R$ 2.997 e preservar R$ 2.497 como limite de negociação para vendas pendentes.
 - Usar um novo compilado curto de depoimentos de Andréa, Tebar e Gisela como conteúdo da sala de espera.
 - Realizar uma blitz manual de follow-up após a Sala Secreta, começando amanhã e seguindo por quarta, quinta e sexta-feira.
@@ -397,6 +430,10 @@ Recuperar o ritmo da BF26 e converter a base para a Sala Secreta de 24/11 com co
 - Distribuir 50 mensagens por grupo entre 4/11 e 27/11 conforme a cadência definida na reunião de 26/10/2026.
 
 ## 7. Gargalos
+- Os CRMs estão fragmentados, existem contatos fora das oportunidades e a centralização ainda não tem responsável definido, elevando o risco de perda de leads, qualificação e histórico.
+- O dashboard atual foi considerado complexo e ainda não separa de forma suficientemente simples vendas e investimento em mídia por produto.
+- A quantidade de produtos e frentes a colocar em operação pode dispersar a execução antes que a estrutura e o CRM estejam prontos.
+- A estrutura desenhada é extensa e pode não ser compreendida pela equipe se a apresentação não for simplificada.
 - A expectativa de cerca de 30 participantes entre 137 inscritos foi considerada insuficiente para sustentar, sem recuperação ativa, a meta de 20 vendas.
 - O follow-up pós-evento depende principalmente de Mariane; o reforço de Tami ainda não está confirmado.
 
@@ -476,6 +513,8 @@ Recuperar o ritmo da BF26 e converter a base para a Sala Secreta de 24/11 com co
 - A ausência de integração entre Princípia e Hotmart impede reproduzir o fluxo anterior sem trabalho manual de liberação de acesso e emissão individual de notas fiscais.
 
 ## 9. Indicadores
+- Base a preservar na centralização: cerca de 52 mil oportunidades, além de contatos fora das pipelines; número relatado na reunião, não auditado.
+- Recorte comercial exibido: 222 pessoas marcadas como interessadas e aproximadamente 48 a 50 vendas; a relação entre os números foi discutida e não auditada.
 - Lista de comunicação em 24/11: entre 173 e 177 pessoas, conforme números alternados na fala; retrato não auditado.
 - Sala Secreta de 24/11: 137 inscritos, expectativa próxima de 30 participantes e meta declarada de 20 vendas; números preservados como relato da reunião, sem auditoria independente.
 - Janela de recuperação comercial definida: amanhã, quarta, quinta e sexta-feira após a Sala Secreta.
@@ -537,6 +576,7 @@ Recuperar o ritmo da BF26 e converter a base para a Sala Secreta de 24/11 com co
 - Tratar a Naia como substituta integral de estratégia humana, tráfego, aprovação editorial ou comunidade.
 
 ## 11. O que já não vale mais
+- Tratar a BF26 e a Sala Secreta de 24/11 como eixo organizador atual do projeto: em 30/11, o foco passou à estrutura organizacional, aos funis perpétuos, ao CRM único e à jornada de produtos; demandas comerciais antigas permanecem válidas somente quando ainda abertas e não contraditas.
 - Manter como ativa a geração do infográfico a partir da transcrição da live: o Notion registra a demanda como `Cancelado` desde 23/11/2026, às 20:22Z; o motivo do cancelamento não consta na fonte operacional.
 - Manter R$ 2.997 como preço público durante todo o evento e reservar R$ 2.497 somente à negociação individual: a reunião de 23/11/2026, às 20:11:20Z, definiu R$ 2.497 como oferta pública de 24/11 até 23h59.
 - Manter como aberta a entrega do relatório completo a Vanessa: Pablo confirmou na reunião de 23/11/2026, às 18:48:54Z, que o relatório já havia sido enviado.
@@ -576,6 +616,14 @@ Recuperar o ritmo da BF26 e converter a base para a Sala Secreta de 24/11 com co
 - Manter como aberta a configuração da integração da Principia com o Full Funnel para acionar a automação de boas-vindas após a venda: o Notion registra o item como `Finalizado`; o resultado técnico não consta na fonte operacional.
 
 ## 12. Próximo passo
+- Apresentar à equipe a nova estrutura em visão geral, com linguagem simples e papéis claros — Responsável: Pablo — Prazo: não definido.
+- Manter o CRM único organizado para sustentar vendas e ascensão — Responsável: Mari — Prazo: não definido.
+- Migrar os leads dos CRMs anteriores para o pipeline central, preservando por tags o pipeline e o último estado conhecidos — Responsável: não definido — Prazo: não definido.
+- Simplificar o dashboard e separar vendas e investimento em mídia por produto — Responsável: não definido — Prazo: não definido.
+- Reservar 30 minutos para transferência de conhecimento e detalhamento operacional do CRM — Responsável: Pablo — Prazo: semanalmente.
+- Reativar o LABEX e fazê-lo operar como frente de conteúdo e comunidade — Responsável: Thamyris — Prazo: não definido.
+- Enviar a Arcindo a avaliação de página feita pela Naya para revisão conjunta — Responsável: Pablo — Prazo: não definido.
+- Criar um canal pessoal no Instagram para construção de audiência — Responsável: Arcindo — Prazo: não definido.
 - Programar os e-mails previstos a partir das 19h — Responsável: Pablo Backstage — Prazo: hoje, após o almoço.
 - Revisar a automação ligada ao envio previsto próximo das 19h — Responsável: Vân — Prazo: próximo das 19h.
 - Realizar as lives mudas — Responsável: não definido — Prazo: hoje, à tarde e à noite.
@@ -752,6 +800,9 @@ Recuperar o ritmo da BF26 e converter a base para a Sala Secreta de 24/11 com co
 - Transferir os recursos do Inter para o Itaú, preservando cerca de R$ 4 mil no Inter — Responsável: Arcindo Negreiros — Prazo: amanhã de manhã, conforme reunião de 18/11/2026.
 
 ## 13. Próxima decisão
+- Validar com a equipe a estrutura organizacional apresentada antes da implantação integral.
+- Definir quais serão os primeiros funis de aquisição implantados; os dois produtos não foram nomeados de forma inequívoca no fechamento.
+- Definir os tempos e gatilhos de ascensão por produto; os exemplos de 15 e 90 dias ainda dependem de validação coletiva.
 - Decidir se o portfólio migrará para produtos mais simples, acessíveis e orientados a volume; a reunião de 23/11 registrou a proposta, não uma decisão.
 - Avaliar o resultado do teste Hotmart Send versus Fufunil e decidir a correção da rota de envio; a hipótese de falha no Fufunil ainda não está confirmada.
 - Validar se o cartão foi efetivamente atualizado no eNotas e confirmar a conclusão das alterações do 1Password e da conta de backup da Meta Ads.
@@ -778,6 +829,7 @@ Recuperar o ritmo da BF26 e converter a base para a Sala Secreta de 24/11 com co
 - Definir, após o primeiro lote, quais abordagens de mensagem devem continuar ou ser alteradas em cada grupo de WhatsApp.
 
 ## Fontes vigentes
+- [[03-Reunioes/2026/11/2026-11-30--estrutura-organizacional-funil-crm-realizando-potenciais|Estrutura organizacional, funil de produtos e CRM — Realizando Potenciais — 30/11/2026]] · [[03-Reunioes/2026/11/2026-11-30--estrutura-organizacional-funil-crm-realizando-potenciais--transcricao-completa|transcrição completa — call 919223536]] · Fathom: https://fathom.video/share/hZyVViys_8FaZZx624q3JUsd6qtoebE2
 - [[03-Reunioes/2026/11/2026-11-24--alinhamento-comercial-rp|Alinhamento Comercial RP — 24/11/2026]] · Fathom: https://fathom.video/share/RTXify1AD1yYxsGU-s-8UYJqRmLxFDMy
 - Fechamento diário Notion → EDC — 25/11/2026; fonte operacional: `Projetos e Clientes - Demandas Pablo`; `pull` sem delta, com verificação independente de 671 registros, 209 vinculados por `EDC Key` e reconciliação do prazo canônico de uma demanda ativa.
 - Fechamento diário Notion → EDC — 23/11/2026; fonte operacional: `Projetos e Clientes - Demandas Pablo`; verificação independente recuperou um cancelamento material apesar de `pull` retornar `changed: []`.

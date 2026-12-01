@@ -3,9 +3,9 @@ type: estado-de-clareza-canonico
 status: active
 cliente: "Ei Nerd"
 projeto: "Operação de Audiovisual"
-atualizado_em: 2026-11-24T21:09:07Z
-ultima_reuniao_processada: "[[03-Reunioes/2026/11/2026-11-24--programa-afiliados-pipeline-testes-oferta-anual-einerd]]"
-fonte_atualizacao: "Reunião de 24/11/2026 — programa de afiliados, pipeline de testes e oferta anual"
+atualizado_em: 2026-11-30T17:16:22Z
+ultima_reuniao_processada: "[[03-Reunioes/2026/11/2026-11-30--roas-low-tickets-estrategia-testes-einerd]]"
+fonte_atualizacao: "Reunião de 30/11/2026 — ROAS, reativação de low-tickets e estratégia de testes"
 confianca: "moderada para os itens citados; a transcrição recebida foi compactada e omite trechos intermediários"
 canonical: true
 ---
@@ -13,10 +13,10 @@ canonical: true
 # Estado de Clareza Atual — Ei Nerd
 
 ## Delta da última atualização
-- Mudanças confirmadas: o fluxo do Monday foi refinado para acompanhar remessas e funis por Kanban, tags e status, considerar produção concluída somente após a veiculação e encaminhar a tarefa ao Magnum após o sinal de Marcel sem retirar o responsável original; o backlog de Pablo não recebeu nova demanda.
-- Confirmações sem mudança: produto, afiliados, funis e performance continuam tratados como contexto externo ao escopo canônico de Audiovisual quando não geram responsabilidade explícita para Pablo; a replicação e a validação das automações no Monday permanecem abertas.
-- Conflitos/lacunas: a transcrição recebida omite trechos intermediários; o canal dos afiliados e a política operacional de cancelamento e reembolso do plano anual não foram fechados no trecho disponível.
-- Fonte: [[03-Reunioes/2026/11/2026-11-24--programa-afiliados-pipeline-testes-oferta-anual-einerd|Programa de afiliados, pipeline de testes e oferta anual — Ei Nerd — 24/11/2026]].
+- Mudanças confirmadas: nenhuma mudança material nas dimensões canônicas de Audiovisual; a reativação dos funis 7 Formatos e YouTube Dark Games, a remessa R37 e a definição da filosofia de testes ficaram no contexto externo de anúncios, funis e performance, sem nova responsabilidade confirmada para Pablo.
+- Confirmações sem mudança: produto, anúncios, funis e performance continuam tratados como contexto externo ao escopo canônico de Audiovisual quando não geram responsabilidade explícita para Pablo; as 47 demandas visíveis e as 8 decisões pendentes do EDC permanecem inalteradas.
+- Conflitos/lacunas: a transcrição recebida omite trechos intermediários; compromissos citados somente no resumo automático não foram promovidos, e o responsável pela revisão e subida dos dois funis não ficou definido no trecho disponível.
+- Fonte: [[03-Reunioes/2026/11/2026-11-30--roas-low-tickets-estrategia-testes-einerd|ROAS, reativação de low-tickets e estratégia de testes — Ei Nerd — 30/11/2026]].
 
 ## 1. Objetivo atual
 Centralizar e tornar rastreável a operação de Audiovisual, com visão consolidada de demandas, editores, cursos, links, ativos e pendências, sem transformar toda a inteligência de marketing do Ei Nerd em backlog de Pablo.
@@ -224,6 +224,7 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 5. **Daily:** visão executiva das pendências e exceções relevantes.
 
 ## Fontes vigentes
+- [[03-Reunioes/2026/11/2026-11-30--roas-low-tickets-estrategia-testes-einerd|ROAS, reativação de low-tickets e estratégia de testes — Ei Nerd — 30/11/2026]] — processada sem mudança material nas dimensões canônicas de Audiovisual; confirmou a reativação de 7 Formatos e YouTube Dark Games, a reunião de priorização de testes e o envio da R37, sem nova responsabilidade para Pablo.
 - [[03-Reunioes/2026/11/2026-11-24--programa-afiliados-pipeline-testes-oferta-anual-einerd|Programa de afiliados, pipeline de testes e oferta anual — Ei Nerd — 24/11/2026]] — refinou o acompanhamento de remessas e funis no Monday por Kanban, tags e status e confirmou o encaminhamento ao Magnum após o sinal de Marcel; não acrescentou responsabilidade para Pablo.
 - [[03-Reunioes/2026/11/2026-11-23--estrategia-produto-ferramentas-ia-einerd|Estratégia de produto e ferramentas de IA — Ei Nerd — 23/11/2026]] — processada sem mudança material nas dimensões canônicas de Audiovisual; definiu a direção de produto por ferramentas práticas de IA, o TubeClub Starter para o Google, um módulo aplicado com Claude e o teste gradual de nova VSL, além de registrar riscos de reembolso e aprovação externa.
 - [[03-Reunioes/2026/11/2026-11-18--otimizacao-funil-trafego-einerd|Otimização de funil, tráfego e testes — Ei Nerd — 18/11/2026]] — processada sem mudança material nas dimensões canônicas de Audiovisual; registra o remarketing do TubeClub, aumentos de order bumps, testes de checkout/VSL, Typebots, expansão via W6 e riscos de dados e plataformas.

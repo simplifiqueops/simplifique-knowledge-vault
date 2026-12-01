@@ -23,6 +23,9 @@ Fathom / transcrição recebida
 
 ## Registros recentes
 
+- [[03-Reunioes/2026/11/2026-11-30--estrutura-organizacional-funil-crm-realizando-potenciais|30/11/2026 — Estrutura organizacional, funil de produtos e CRM — Realizando Potenciais]] · [[03-Reunioes/2026/11/2026-11-30--estrutura-organizacional-funil-crm-realizando-potenciais--transcricao-completa|transcrição completa — call 919223536]]
+- [[03-Reunioes/2026/11/2026-11-30--conteudo-zernio-ferramentas-patricia-de-lucca|30/11/2026 — Conteúdo, Zernio e estrutura de ferramentas — Patrícia de Lucca]] · [[03-Reunioes/2026/11/2026-11-30--conteudo-zernio-ferramentas-patricia-de-lucca--transcricao-completa|transcrição completa — call 918970425]]
+- [[03-Reunioes/2026/11/2026-11-30--roas-low-tickets-estrategia-testes-einerd|30/11/2026 — ROAS, reativação de low-tickets e estratégia de testes — Ei Nerd]] · [[03-Reunioes/2026/11/2026-11-30--roas-low-tickets-estrategia-testes-einerd--transcricao-compactada|transcrição compactada recebida]]
 - [[03-Reunioes/2026/11/2026-11-24--programa-afiliados-pipeline-testes-oferta-anual-einerd|24/11/2026 — Programa de afiliados, pipeline de testes e oferta anual — Ei Nerd]] · [[03-Reunioes/2026/11/2026-11-24--programa-afiliados-pipeline-testes-oferta-anual-einerd--transcricao-compactada|transcrição compactada recebida]]
 - [[03-Reunioes/2026/11/2026-11-24--alinhamento-comercial-rp|24/11/2026 — Alinhamento Comercial RP — Realizando Potenciais]]
 - [[03-Reunioes/2026/11/2026-11-23--fechamento-executivo-meta-bf26-realizando-potenciais--201128|23/11/2026 20:11:28 UTC — RP | BF26 — Fechamento executivo da meta — Realizando Potenciais]] · [[03-Reunioes/2026/11/2026-11-23--fechamento-executivo-meta-bf26-realizando-potenciais--201128--transcricao-recebida|transcrição compactada recebida]]

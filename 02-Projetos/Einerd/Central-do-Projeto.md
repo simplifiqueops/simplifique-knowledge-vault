@@ -2,16 +2,16 @@
 type: central-do-projeto
 projeto: Ei Nerd
 status: active
-demandas_no_edc: 47
+demandas_no_edc: 52
 decisoes_pendentes: 8
-edc_atualizado_em: 2026-11-30
+edc_atualizado_em: 2026-12-01
 reconciliado_em: 2026-08-31
 cssclasses: [simplifique-projetos]
 ---
 # Central do Projeto — Ei Nerd
 
 > [!simp] Agora
-> **P1 · Fichas, Drive, Sincra e automação do Monday:** concluir a estrutura por produto no Google Drive, atualizar os links no Monday, alimentar o Sincra e replicar no quadro `Infoprodutos` a automação que encaminha anúncios aprovados ao Magnum. **47 demandas visíveis** e **8 decisões pendentes** no EDC.
+> **P1 · Auditoria da jornada do YouTube Dark:** mapear no Monday páginas, checkouts, comunicações, área de membros, compras de teste e abandonos de carrinho, enquanto seguem vigentes as frentes de fichas, Drive, Sincra e automação. **52 demandas visíveis** e **8 decisões pendentes** no EDC.
 
 [[02-Projetos/Projetos|← Central de Projetos]] · [[01-Clientes/Einerd/Einerd|Índice]] · [[01-Clientes/Einerd/Estado-de-Clareza-Atual|EDC completo]]
 
@@ -22,13 +22,14 @@ cssclasses: [simplifique-projetos]
 ![[01-Clientes/Einerd/Estado-de-Clareza-Atual#7. Gargalos]]
 ![[01-Clientes/Einerd/Estado-de-Clareza-Atual#8. Bloqueios]]
 
-## Demandas visíveis — 47
+## Demandas visíveis — 52
 ![[01-Clientes/Einerd/Estado-de-Clareza-Atual#12. Próximo passo]]
 
 ## Decisões pendentes — 8
 ![[01-Clientes/Einerd/Estado-de-Clareza-Atual#13. Próxima decisão]]
 
 ## Preparação para DEP
+- Sinal operacional: a reunião de [[03-Reunioes/2026/12/2026-12-01--auditoria-jornada-youtube-dark-einerd|01/12/2026]] abriu a auditoria geral da jornada de compra e do produto do YouTube Dark, com mapeamento no Monday, compras de teste e coleta de prints; o acesso às páginas e o cupom condicionam a etapa de compra, e o e-mail inicial sem contexto do TubeClub mantém ativo o risco de confusão e reembolso.
 - Sinal externo ao escopo do EDC: a reunião de [[03-Reunioes/2026/11/2026-11-30--roas-low-tickets-estrategia-testes-einerd|30/11/2026]] confirmou a reativação somente dos funis 7 Formatos e YouTube Dark Games, uma conversa de priorização de testes e o envio da R37; não acrescentou demanda para Pablo, e a transcrição compactada deixou sem validação os compromissos citados apenas no resumo automático.
 - Sinal operacional: a reunião de [[03-Reunioes/2026/11/2026-11-24--programa-afiliados-pipeline-testes-oferta-anual-einerd|24/11/2026]] refinou o acompanhamento de remessas e funis por Kanban, tags e status e confirmou que Hallefy encaminhará a tarefa ao Magnum após o sinal de Marcel sem retirar o responsável original; não acrescentou demanda para Pablo, e a validação do fluxo no quadro principal continua aberta.
 - Sinal externo ao escopo do EDC: a reunião de [[03-Reunioes/2026/11/2026-11-23--estrategia-produto-ferramentas-ia-einerd|23/11/2026]] definiu a direção de produto por ferramentas práticas de IA, o TubeClub Starter para o Google, um módulo aplicado com Claude e o teste gradual de nova VSL; não acrescentou responsabilidade confirmada para Pablo, mas manteve ativos os riscos de reembolso, reputação e aprovação externa.

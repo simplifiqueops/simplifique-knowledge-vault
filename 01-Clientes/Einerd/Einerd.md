@@ -21,10 +21,11 @@ Cliente da Simplifique.
 - [[01-Clientes/Einerd/Historico-de-Clareza/EDC-13-EIN-2026-08-22|Estado de Clareza — 22/08/2026]]
 
 > [!note] Estado atual
-> A operação audiovisual segue registrada no Monday; a reunião de 30/11 confirmou a reativação dos funis 7 Formatos e YouTube Dark Games e ações externas de remessas e priorização de testes, sem alterar o backlog de Pablo. Replicação da automação, fichas, Sincra, taxonomia e fluxo de materiais para afiliados ainda precisam de conclusão ou validação.
+> A auditoria geral da jornada de compra e do produto do YouTube Dark foi aberta em 01/12, com mapeamento no Monday, compras de teste, abandonos de carrinho, coleta de prints e revisão das comunicações e da área de membros. O acesso pendente e o cupom condicionam a etapa de compra; as frentes de automação, fichas, Sincra, taxonomia e materiais para afiliados continuam vigentes.
 
 ### Reunião mais recente
 
+- [[03-Reunioes/2026/12/2026-12-01--auditoria-jornada-youtube-dark-einerd|01/12/2026 — Auditoria da jornada do YouTube Dark]].
 - [[03-Reunioes/2026/11/2026-11-30--roas-low-tickets-estrategia-testes-einerd|30/11/2026 — ROAS, reativação de low-tickets e estratégia de testes]].
 - [[03-Reunioes/2026/11/2026-11-24--programa-afiliados-pipeline-testes-oferta-anual-einerd|24/11/2026 — Programa de afiliados, pipeline de testes e oferta anual]].
 - [[03-Reunioes/2026/11/2026-11-23--estrategia-produto-ferramentas-ia-einerd|23/11/2026 — Estratégia de produto e ferramentas de IA]].

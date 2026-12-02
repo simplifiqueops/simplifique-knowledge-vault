@@ -23,6 +23,9 @@ Fathom / transcrição recebida
 
 ## Registros recentes
 
+- [[03-Reunioes/2026/12/2026-12-01--combo-cashback-funil-vendas-realizando-potenciais|01/12/2026 — Combo, cashback e funil de vendas — Realizando Potenciais]] · [[03-Reunioes/2026/12/2026-12-01--combo-cashback-funil-vendas-realizando-potenciais--transcricao-completa|transcrição completa — call 921050601]]
+- [[03-Reunioes/2026/12/2026-12-01--produto-dependencia-emocional-funil-realizando-potenciais|01/12/2026 — Produto de dependência emocional e desenho do funil — Realizando Potenciais]] · [[03-Reunioes/2026/12/2026-12-01--produto-dependencia-emocional-funil-realizando-potenciais--transcricao-completa|transcrição completa — call 920999806]]
+- [[03-Reunioes/2026/12/2026-12-01--auditoria-jornada-youtube-dark-einerd|01/12/2026 — Auditoria da jornada do YouTube Dark — Ei Nerd]] · [[03-Reunioes/2026/12/2026-12-01--auditoria-jornada-youtube-dark-einerd--transcricao-compactada|transcrição compactada recebida]]
 - [[03-Reunioes/2026/11/2026-11-30--estrutura-organizacional-funil-crm-realizando-potenciais|30/11/2026 — Estrutura organizacional, funil de produtos e CRM — Realizando Potenciais]] · [[03-Reunioes/2026/11/2026-11-30--estrutura-organizacional-funil-crm-realizando-potenciais--transcricao-completa|transcrição completa — call 919223536]]
 - [[03-Reunioes/2026/11/2026-11-30--conteudo-zernio-ferramentas-patricia-de-lucca|30/11/2026 — Conteúdo, Zernio e estrutura de ferramentas — Patrícia de Lucca]] · [[03-Reunioes/2026/11/2026-11-30--conteudo-zernio-ferramentas-patricia-de-lucca--transcricao-completa|transcrição completa — call 918970425]]
 - [[03-Reunioes/2026/11/2026-11-30--roas-low-tickets-estrategia-testes-einerd|30/11/2026 — ROAS, reativação de low-tickets e estratégia de testes — Ei Nerd]] · [[03-Reunioes/2026/11/2026-11-30--roas-low-tickets-estrategia-testes-einerd--transcricao-compactada|transcrição compactada recebida]]

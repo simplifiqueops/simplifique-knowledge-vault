@@ -3,17 +3,27 @@ type: estado-de-clareza-canonico
 status: active
 cliente: "Realizando Potenciais"
 projeto: "Operação comercial, funis e Naia"
-atualizado_em: 2026-11-30T17:32:00-03:00
-ultima_reuniao_processada: "[[03-Reunioes/2026/11/2026-11-30--estrutura-organizacional-funil-crm-realizando-potenciais]]"
-fonte_atualizacao: "https://fathom.video/share/hZyVViys_8FaZZx624q3JUsd6qtoebE2"
+atualizado_em: 2026-12-01T16:34:39-03:00
+ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-01--combo-cashback-funil-vendas-realizando-potenciais]]"
+fonte_atualizacao: "https://fathom.video/share/dGKbNGndyfKSHDXJqDePgQ7a3aty_j_s"
 fonte_complementar: "Fechamento diário Notion → EDC — 2026-11-25; Fechamento diário Notion → EDC — 2026-11-23; [[03-Reunioes/2026/11/2026-11-13--estrategia-vendas-alicerce-realizando-potenciais]]; [[03-Reunioes/2026/11/2026-11-09--fechamento-executivo-meta-bf26-realizando-potenciais--892417486]]; [[03-Reunioes/2026/11/2026-11-02--fechamento-executivo-meta-bf26-realizando-potenciais--885873603]]; [[03-Reunioes/2026/11/2026-11-02--contratacao-onboarding-lucas-redes-sociais-realizando-potenciais]]; [[03-Reunioes/2026/11/2026-11-02--integracao-lucas-redes-sociais-realizando-potenciais]]; Fechamento diário Notion → EDC — 2026-10-28; [[03-Reunioes/2026/10/2026-10-26--estrutura-planilha-mensagens-whatsapp-bf26-realizando-potenciais]]; [[03-Reunioes/2026/10/2026-10-26--fechamento-executivo-meta-bf26-realizando-potenciais--complemento-876582098]]; [[03-Reunioes/2026/10/2026-10-26--fechamento-executivo-meta-bf26-realizando-potenciais]]; https://fathom.video/share/DQWtK6Pcrotd-yW53o2v6rFELyKWptrz; https://fathom.video/share/Wrr54mq2A5-UHJYTnTdfHzmQHM8Rvuu_; [[03-Reunioes/2026/10/2026-10-19--fechamento-executivo-meta-bf26-realizando-potenciais]]; Fechamento diário Notion → EDC — 2026-10-14; https://fathom.video/share/uJCBvcyyYfmjsugz_AGKM9id8PBxH3au; https://fathom.video/share/ayT6VZ_xMDKxQrp-zt7_3QVrxY_ixchu; https://fathom.video/share/SVUvKGCnnqBYJYdoKDxpzB7mbGZswCKe; https://fathom.video/share/XuYGkr71umxscdPYb9iQ4anYcyxFjAxP"
-confianca: "alta para a estrutura organizacional, a jornada de produtos, o CRM único e os papéis confirmados na transcrição completa de 30/11; responsáveis da migração dos CRMs e do dashboard permanecem não definidos; fontes compactadas anteriores mantêm as lacunas já registradas"
+confianca: "alta para o Combo como oferta principal de entrada, o teste inicial em R$ 77 com ancoragem de R$ 147, a concentração em cinco criativos evergreen, a jornada até o CSV e as demandas de Pablo, confirmados na transcrição completa da reunião mais recente de 01/12; percentual de cashback, preço final e eventual aumento de mídia permanecem em validação"
 canonical: true
 ---
 
 # Estado de Clareza Atual — Realizando Potenciais
 
 ## Delta da última atualização
+- O Combo passa a ser a oferta principal de entrada, com teste inicial em R$ 77 e ancoragem de R$ 147 na bio; a elevação para R$ 79 ou R$ 97 depende da validação dos próximos dias.
+- O teste de mídia passa a se concentrar em cinco criativos evergreen, mantendo R$ 150 por dia como orçamento vigente; R$ 300 por dia e até R$ 50 por criativo foram discutidos, mas não fechados como estado atual.
+- A jornada comercial parte do Combo, usa produtos de nicho conforme a necessidade identificada e conduz ao CSV de R$ 1.997; cashback foi aprovado como mecanismo, mas percentual e regra operacional permanecem em validação.
+- Mari permanece responsável pela progressão comercial dos compradores; Pablo assumiu desenhar e compartilhar o mapa do funil, revisar com Arcindo na quinta-feira às 15h30 e fechar a estratégia com Mari até sexta-feira.
+- O pedido de criativos a Vanessa foi acordado, mas o responsável individual pelo acionamento não foi explicitado.
+- A série de dependência emocional passa a ser produto pago de entrada; “Clareza sobre Dependência Emocional” foi definida como primeira entrada e “Três Níveis de Bloqueio de Prazer” como entrada seguinte.
+- Pablo assumiu finalizar a revisão das aulas, empacotar e subir o produto, transcrever as aulas para construir promessas e copy e avisar Vanessa após a preparação; nenhum prazo foi definido.
+- A operação decidiu continuar a “live muda” após o relato de três vendas, aproximadamente R$ 150 em receita e alcance de 10 mil pessoas; os números não foram auditados.
+- O preço de “Clareza sobre Dependência Emocional”, o preço do Método Vida e os pontos de transição posteriores do funil permanecem em validação; a chamada caiu durante essa discussão.
+- A localização do módulo “Contrato” permanece ambígua: o action item automático o vincula ao Método Vida, mas a transcrição não confirma essa associação com segurança.
 - A estrutura operacional principal foi fechada com Mari em vendas e ascensão, Thamyris em entrega, administrativo e monitoramento das objeções, Lucas em produção audiovisual e social media e a Naya em aquisição, testes e inteligência transversal.
 - A jornada de produtos passa a ser organizada como entrada → CSV → imersões → formação → mentoria → atendimento individualizado high-ticket.
 - O CRM único passa a ser o centro da jornada comercial; a migração deve preservar, por tags, o pipeline e o último estado conhecidos nos CRMs anteriores antes da entrada no pipeline central.
@@ -109,7 +119,7 @@ canonical: true
 - A fonte complementar recebida um segundo depois confirma o funil até a imersão de abril de 2027 e o primeiro lote dos workshops de 5 a 31 de dezembro, mas cria conflitos de responsável e prazo no calendário de aplicação, nas capas e na pesquisa de onboarding; esses campos permanecem explícitos para validação.
 
 ## 1. Objetivo atual
-Colocar em operação uma estrutura organizacional simples, uma jornada unificada de produtos e um CRM central que preserve a base existente, organize vendas e ascensão por produto e sustente a implantação dos funis perpétuos com foco em receita.
+Colocar em operação uma estrutura organizacional simples, uma jornada unificada de produtos e um CRM central que preserve a base existente, organize vendas e ascensão por produto e sustente a implantação dos funis perpétuos com foco em receita, usando o Combo como oferta principal de entrada e o CSV como oferta principal seguinte.
 
 ## 2. Resultado esperado
 - Equipe operando com papéis claros entre gestão, entrega, vendas, produção, aquisição e inteligência operacional.
@@ -126,32 +136,39 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Thamyris apta a executar ajustes de página pelo fluxo apresentado.
 
 ## 3. Prioridades
-1. Apresentar e validar com a equipe a nova estrutura organizacional em linguagem simples, com papéis e fluxo geral claros.
-2. Organizar o CRM único e planejar a migração dos CRMs anteriores sem perder leads, qualificação nem histórico.
-3. Simplificar o dashboard para leitura de vendas e investimento em mídia por produto.
-4. Definir os primeiros funis de aquisição a implantar e subir página, criativos e estrutura perpétua de forma sequenciada.
-5. Reativar o LABEX como frente ativa de conteúdo e comunidade antes de avaliar uma comunidade premium.
-6. Executar em 24/11 a oferta de R$ 2.497 até 23h59, sustentando os e-mails a partir das 19h, a revisão da automação e as lives mudas da tarde e da noite; depois, retornar ao preço de R$ 2.997 e usar R$ 2.497 como limite de negociação para vendas pendentes.
-7. Configurar a API com link do Zoom e os lembretes, criar a API da oferta pós-evento e inserir nas comunicações o link da live gerado por Thamyris.
-8. Produzir o novo compilado curto de depoimentos para a sala de espera.
-9. Executar a blitz manual de follow-up da Sala Secreta de amanhã até sexta-feira, com Mariane na condução das abordagens individuais.
-10. Recuperar os cinco carrinhos abandonados sem resposta por contato telefônico de Mariane.
-11. Executar o teste comparativo de entrega entre Hotmart Send e Fufunil e avaliar a causa da baixa entregabilidade.
-12. Corrigir a entrega dos contatos reais da Sala Secreta e de carrinho abandonado ao WhatsApp de Mari.
-13. Entregar diariamente, às 8h, o relatório comercial do dia anterior via WhatsApp ou, se necessário, Telegram.
-14. Remover as segundas perguntas das automações e verificar a ampliação do intervalo de cinco para oito horas.
-15. Monitorar a capacidade manual de cerca de 20 conversas por dia e evitar formação de fila até a Sala Secreta de 24/11.
-16. Ajustar a dashboard para a etapa de venda, com métricas de desempenho, origem, conteúdo acessado, horário e critérios de priorização usados por Mariane.
-17. Implementar a sinalização automática de novos carrinhos abandonados para reduzir o tempo entre a intenção de compra e o follow-up.
-18. Alimentar o grupo conversacional da Sala Secreta, usando as dores categorizadas por Mariane para manter os leads aquecidos até 24/11.
-19. Excluir contatos sem entrega dos próximos disparos.
-20. Sustentar os encontros diários até 27/11 com leitura dos resultados comerciais e correção rápida das ações.
-21. Concluir as atualizações de pagamento pendentes no 1Password e na conta de backup da Meta Ads.
-22. Acompanhar a aprovação da conta Itaú na Hotmart e iniciar a concentração dos recebimentos e da movimentação bancária no Itaú.
-23. Revisar a atualização enviada pelo Fufune.
-24. Regularizar os acessos após a mudança da plataforma identificada como Fwebner.
+1. Desenhar e fechar com Arcindo e Mari o funil do Combo até o CSV, incluindo produtos de nicho, cashback e passagem comercial.
+2. Validar o teste inicial do Combo em R$ 77, com ancoragem de R$ 147 na bio, antes de elevar preço ou investimento em mídia.
+3. Apresentar e validar com a equipe a nova estrutura organizacional em linguagem simples, com papéis e fluxo geral claros.
+4. Organizar o CRM único e planejar a migração dos CRMs anteriores sem perder leads, qualificação nem histórico.
+5. Simplificar o dashboard para leitura de vendas e investimento em mídia por produto.
+6. Reativar o LABEX como frente ativa de conteúdo e comunidade antes de avaliar uma comunidade premium.
+7. Executar em 24/11 a oferta de R$ 2.497 até 23h59, sustentando os e-mails a partir das 19h, a revisão da automação e as lives mudas da tarde e da noite; depois, retornar ao preço de R$ 2.997 e usar R$ 2.497 como limite de negociação para vendas pendentes.
+8. Configurar a API com link do Zoom e os lembretes, criar a API da oferta pós-evento e inserir nas comunicações o link da live gerado por Thamyris.
+9. Produzir o novo compilado curto de depoimentos para a sala de espera.
+10. Executar a blitz manual de follow-up da Sala Secreta de amanhã até sexta-feira, com Mariane na condução das abordagens individuais.
+11. Recuperar os cinco carrinhos abandonados sem resposta por contato telefônico de Mariane.
+12. Executar o teste comparativo de entrega entre Hotmart Send e Fufunil e avaliar a causa da baixa entregabilidade.
+13. Corrigir a entrega dos contatos reais da Sala Secreta e de carrinho abandonado ao WhatsApp de Mari.
+14. Entregar diariamente, às 8h, o relatório comercial do dia anterior via WhatsApp ou, se necessário, Telegram.
+15. Remover as segundas perguntas das automações e verificar a ampliação do intervalo de cinco para oito horas.
+16. Monitorar a capacidade manual de cerca de 20 conversas por dia e evitar formação de fila até a Sala Secreta de 24/11.
+17. Ajustar a dashboard para a etapa de venda, com métricas de desempenho, origem, conteúdo acessado, horário e critérios de priorização usados por Mariane.
+18. Implementar a sinalização automática de novos carrinhos abandonados para reduzir o tempo entre a intenção de compra e o follow-up.
+19. Alimentar o grupo conversacional da Sala Secreta, usando as dores categorizadas por Mariane para manter os leads aquecidos até 24/11.
+20. Excluir contatos sem entrega dos próximos disparos.
+21. Sustentar os encontros diários até 27/11 com leitura dos resultados comerciais e correção rápida das ações.
+22. Concluir as atualizações de pagamento pendentes no 1Password e na conta de backup da Meta Ads.
+23. Acompanhar a aprovação da conta Itaú na Hotmart e iniciar a concentração dos recebimentos e da movimentação bancária no Itaú.
+24. Revisar a atualização enviada pelo Fufune.
+25. Regularizar os acessos após a mudança da plataforma identificada como Fwebner.
 
 ## 4. Frentes ativas
+- Combo como entrada: testar R$ 77, manter R$ 147 como ancoragem na bio e concentrar a aquisição em cinco criativos evergreen com R$ 150 por dia enquanto preço e retorno são validados.
+- Jornada de ascensão: conduzir compradores do Combo por produtos de nicho conforme a necessidade identificada e depois ao CSV de R$ 1.997, usando cashback; percentual e regra operacional ainda precisam de fechamento.
+- Desenho e alinhamento do funil: Pablo deve desenhar e compartilhar o mapa, revisar com Arcindo na quinta-feira às 15h30 e fechar a estratégia com Mari até sexta-feira.
+- Produto de dependência emocional: finalizar a revisão, empacotar, subir e transcrever as aulas da série para transformá-la em oferta paga e construir promessas e copy; sua posição passa à camada de produtos de nicho do funil.
+- Produtos de nicho: “Clareza sobre Dependência Emocional”, “Três Níveis de Bloqueio de Prazer”, Método Vida, Algoritmo do Mundo, Energia Infinita e Intimidade Restaurada devem ser conectados à necessidade identificada de cada comprador; ordem, preço e regra de passagem ainda precisam de fechamento.
+- Live muda: continuar o formato após o relato de três vendas, aproximadamente R$ 150 em receita e alcance de 10 mil pessoas; indicadores relatados, sem auditoria independente.
 - Estrutura organizacional: Pablo e Arcindo no comando estratégico; Pablo no subcomando de operações; Mari em vendas e ascensão; Thamyris em entrega, administrativo e monitoramento de objeções; Lucas em produção audiovisual e social media; Naya em aquisição, testes e inteligência transversal.
 - Jornada de produtos: entrada → CSV → imersões → formação → mentoria → atendimento individualizado high-ticket; os tempos e gatilhos de ascensão ainda precisam de validação coletiva.
 - CRM único: consolidar os CRMs atuais no pipeline central, preservando por tags o pipeline e o último estado conhecidos e criando leitura separada por produto.
@@ -203,6 +220,10 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Migração Hotmart → Fofuna: concluir a migração do conteúdo e cancelar o plano da Hotmart até 15 de maio; o ano do prazo precisa de validação na fonte integral.
 
 ## 5. Responsáveis
+- Pablo Backstage: desenhar e compartilhar o mapa do funil e das ofertas, revisar o desenho com Arcindo na quinta-feira às 15h30 e fechar a estratégia com Arcindo e Mari até sexta-feira.
+- Mari: conduzir a progressão comercial dos compradores do Combo para as ofertas seguintes; cadência e critérios detalhados ainda precisam de fechamento.
+- Responsável não definido: solicitar a Dra. Vanessa Cesnik os criativos necessários para a nova estrutura.
+- Pablo Backstage: finalizar a revisão das aulas da série de dependência emocional; empacotar e subir as aulas como produto pago; transcrever as aulas para definir promessas e copy; avisar Vanessa após preparar o produto. Prazos não definidos.
 - Pablo: apresentar à equipe a nova estrutura em visão geral; enviar a Arcindo a avaliação de página feita pela Naya; reservar 30 minutos semanais para transferência de conhecimento e detalhamento do CRM. Prazos não definidos, exceto a recorrência semanal dos 30 minutos.
 - Mari: manter o CRM único organizado e atuar em vendas e ascensão; prazo não definido.
 - Thamyris Valentim: manter entrega, administrativo e monitoramento das objeções e reativar o LABEX; prazo não definido.
@@ -306,6 +327,14 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Thamyris Valentim: enviar prints dos grupos de WhatsApp à Naya para extrair contatos e aplicar tags.
 
 ## 6. Decisões vigentes
+- Usar o Combo como oferta principal de entrada, com teste inicial em R$ 77 e ancoragem de R$ 147 na bio durante a validação.
+- Concentrar o teste de mídia em cinco criativos evergreen, mantendo R$ 150 por dia como orçamento vigente nesta etapa.
+- Organizar a jornada comercial a partir do Combo, com produtos de nicho conforme a necessidade identificada e o CSV como oferta principal seguinte.
+- Aplicar cashback na ascensão dos compradores do Combo para ofertas de maior ticket, mantendo percentual e regra final para fechamento.
+- Manter Mari responsável pela progressão comercial dos compradores para as ofertas seguintes.
+- Continuar a “live muda” como formato de venda passiva.
+- Transformar a série de dependência emocional em produto pago de entrada, em vez de mantê-la apenas como conteúdo gratuito no YouTube.
+- Posicionar “Clareza sobre Dependência Emocional” como primeira entrada e “Três Níveis de Bloqueio de Prazer” como entrada seguinte do fluxo.
 - Manter Mari focada em vendas e ascensão; Thamyris em entrega, administrativo e monitoramento das objeções; Lucas em produção audiovisual e social media; e a Naya em aquisição, testes e inteligência transversal.
 - Organizar a jornada de produtos como entrada → CSV → imersões → formação → mentoria → atendimento individualizado high-ticket.
 - Adotar um CRM único e padronizado como centro da jornada comercial, com leitura por produto e preservação do histórico dos CRMs anteriores.
@@ -430,6 +459,9 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Distribuir 50 mensagens por grupo entre 4/11 e 27/11 conforme a cadência definida na reunião de 26/10/2026.
 
 ## 7. Gargalos
+- O preço final do Combo, o percentual e a regra do cashback e o eventual aumento da mídia ainda dependem da validação do teste; R$ 300 por dia foi discutido, mas não fechado como orçamento vigente.
+- O conteúdo que será empacotado como produto permanece disponível gratuitamente no YouTube; a transição ainda não foi definida e pode reduzir a percepção de valor da oferta.
+- A chamada caiu antes do fechamento dos preços e dos pontos de transição posteriores, mantendo o desenho completo do funil em aberto.
 - Os CRMs estão fragmentados, existem contatos fora das oportunidades e a centralização ainda não tem responsável definido, elevando o risco de perda de leads, qualificação e histórico.
 - O dashboard atual foi considerado complexo e ainda não separa de forma suficientemente simples vendas e investimento em mídia por produto.
 - A quantidade de produtos e frentes a colocar em operação pode dispersar a execução antes que a estrutura e o CRM estejam prontos.
@@ -513,6 +545,7 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - A ausência de integração entre Princípia e Hotmart impede reproduzir o fluxo anterior sem trabalho manual de liberação de acesso e emissão individual de notas fiscais.
 
 ## 9. Indicadores
+- “Live muda” em 01/12/2026: três vendas, aproximadamente R$ 150 em receita e alcance de 10 mil pessoas, conforme relato da reunião; números não auditados.
 - Base a preservar na centralização: cerca de 52 mil oportunidades, além de contatos fora das pipelines; número relatado na reunião, não auditado.
 - Recorte comercial exibido: 222 pessoas marcadas como interessadas e aproximadamente 48 a 50 vendas; a relação entre os números foi discutida e não auditada.
 - Lista de comunicação em 24/11: entre 173 e 177 pessoas, conforme números alternados na fala; retrato não auditado.
@@ -576,6 +609,8 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Tratar a Naia como substituta integral de estratégia humana, tráfego, aprovação editorial ou comunidade.
 
 ## 11. O que já não vale mais
+- Tratar “Clareza sobre Dependência Emocional” e “Três Níveis de Bloqueio de Prazer” como as duas entradas sequenciais vigentes do funil: na reunião mais recente de 01/12/2026, o Combo passou a concentrar a aquisição como oferta principal de entrada, com produtos de nicho usados na ascensão conforme a necessidade identificada.
+- Tratar os dois primeiros produtos de aquisição como não nomeados: em 01/12/2026, “Clareza sobre Dependência Emocional” foi definida como primeira entrada e “Três Níveis de Bloqueio de Prazer” como entrada seguinte.
 - Tratar a BF26 e a Sala Secreta de 24/11 como eixo organizador atual do projeto: em 30/11, o foco passou à estrutura organizacional, aos funis perpétuos, ao CRM único e à jornada de produtos; demandas comerciais antigas permanecem válidas somente quando ainda abertas e não contraditas.
 - Manter como ativa a geração do infográfico a partir da transcrição da live: o Notion registra a demanda como `Cancelado` desde 23/11/2026, às 20:22Z; o motivo do cancelamento não consta na fonte operacional.
 - Manter R$ 2.997 como preço público durante todo o evento e reservar R$ 2.497 somente à negociação individual: a reunião de 23/11/2026, às 20:11:20Z, definiu R$ 2.497 como oferta pública de 24/11 até 23h59.
@@ -616,6 +651,14 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Manter como aberta a configuração da integração da Principia com o Full Funnel para acionar a automação de boas-vindas após a venda: o Notion registra o item como `Finalizado`; o resultado técnico não consta na fonte operacional.
 
 ## 12. Próximo passo
+- Desenhar e compartilhar o mapa do funil e das ofertas — Responsável: Pablo Backstage — Prazo: não definido.
+- Revisar o desenho do funil — Responsável: Pablo Backstage e Arcindo Negreiros — Prazo: quinta-feira, às 15h30.
+- Fechar a estratégia do funil com Mari — Responsável: Pablo Backstage e Arcindo Negreiros — Prazo: sexta-feira.
+- Solicitar a Dra. Vanessa Cesnik os criativos necessários — Responsável: não definido — Prazo: não definido.
+- Finalizar a revisão das aulas da série de dependência emocional — Responsável: Pablo Backstage — Prazo: não definido.
+- Empacotar e subir as aulas da série de dependência emocional como produto pago — Responsável: Pablo Backstage — Prazo: não definido.
+- Transcrever as aulas para definir as promessas e a copy da página de vendas — Responsável: Pablo Backstage — Prazo: não definido.
+- Avisar Vanessa após preparar o produto de dependência emocional — Responsável: Pablo Backstage — Prazo: não definido.
 - Apresentar à equipe a nova estrutura em visão geral, com linguagem simples e papéis claros — Responsável: Pablo — Prazo: não definido.
 - Manter o CRM único organizado para sustentar vendas e ascensão — Responsável: Mari — Prazo: não definido.
 - Migrar os leads dos CRMs anteriores para o pipeline central, preservando por tags o pipeline e o último estado conhecidos — Responsável: não definido — Prazo: não definido.
@@ -800,8 +843,11 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Transferir os recursos do Inter para o Itaú, preservando cerca de R$ 4 mil no Inter — Responsável: Arcindo Negreiros — Prazo: amanhã de manhã, conforme reunião de 18/11/2026.
 
 ## 13. Próxima decisão
+- Validar se o Combo permanece em R$ 77 ou sobe para R$ 79 ou R$ 97 após o teste, preservando ou revendo a ancoragem de R$ 147 na bio.
+- Definir o percentual, a base de cálculo e a regra operacional do cashback usado na ascensão do Combo para ofertas de maior ticket.
+- Decidir se o orçamento de mídia permanece em R$ 150 por dia ou aumenta para R$ 300 por dia e até R$ 50 por criativo após a validação.
 - Validar com a equipe a estrutura organizacional apresentada antes da implantação integral.
-- Definir quais serão os primeiros funis de aquisição implantados; os dois produtos não foram nomeados de forma inequívoca no fechamento.
+- Validar os preços de “Clareza sobre Dependência Emocional” e Método Vida e fechar os pontos de transição posteriores do funil; a chamada de 01/12 caiu durante essa discussão.
 - Definir os tempos e gatilhos de ascensão por produto; os exemplos de 15 e 90 dias ainda dependem de validação coletiva.
 - Decidir se o portfólio migrará para produtos mais simples, acessíveis e orientados a volume; a reunião de 23/11 registrou a proposta, não uma decisão.
 - Avaliar o resultado do teste Hotmart Send versus Fufunil e decidir a correção da rota de envio; a hipótese de falha no Fufunil ainda não está confirmada.
@@ -829,6 +875,8 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Definir, após o primeiro lote, quais abordagens de mensagem devem continuar ou ser alteradas em cada grupo de WhatsApp.
 
 ## Fontes vigentes
+- [[03-Reunioes/2026/12/2026-12-01--combo-cashback-funil-vendas-realizando-potenciais|Combo, cashback e funil de vendas — Realizando Potenciais — 01/12/2026]] · [[03-Reunioes/2026/12/2026-12-01--combo-cashback-funil-vendas-realizando-potenciais--transcricao-completa|transcrição completa — call 921050601]] · Fathom: https://fathom.video/share/dGKbNGndyfKSHDXJqDePgQ7a3aty_j_s
+- [[03-Reunioes/2026/12/2026-12-01--produto-dependencia-emocional-funil-realizando-potenciais|Produto de dependência emocional e desenho do funil — Realizando Potenciais — 01/12/2026]] · [[03-Reunioes/2026/12/2026-12-01--produto-dependencia-emocional-funil-realizando-potenciais--transcricao-completa|transcrição completa — call 920999806]] · Fathom: https://fathom.video/share/FHUy1e1xSZ7e99szQd89D6ZpAiLoCxpU
 - [[03-Reunioes/2026/11/2026-11-30--estrutura-organizacional-funil-crm-realizando-potenciais|Estrutura organizacional, funil de produtos e CRM — Realizando Potenciais — 30/11/2026]] · [[03-Reunioes/2026/11/2026-11-30--estrutura-organizacional-funil-crm-realizando-potenciais--transcricao-completa|transcrição completa — call 919223536]] · Fathom: https://fathom.video/share/hZyVViys_8FaZZx624q3JUsd6qtoebE2
 - [[03-Reunioes/2026/11/2026-11-24--alinhamento-comercial-rp|Alinhamento Comercial RP — 24/11/2026]] · Fathom: https://fathom.video/share/RTXify1AD1yYxsGU-s-8UYJqRmLxFDMy
 - Fechamento diário Notion → EDC — 25/11/2026; fonte operacional: `Projetos e Clientes - Demandas Pablo`; `pull` sem delta, com verificação independente de 671 registros, 209 vinculados por `EDC Key` e reconciliação do prazo canônico de uma demanda ativa.

@@ -3,9 +3,9 @@ type: estado-de-clareza-canonico
 status: active
 cliente: "Ei Nerd"
 projeto: "Operação de Audiovisual"
-atualizado_em: 2026-11-30T17:16:22Z
-ultima_reuniao_processada: "[[03-Reunioes/2026/11/2026-11-30--roas-low-tickets-estrategia-testes-einerd]]"
-fonte_atualizacao: "Reunião de 30/11/2026 — ROAS, reativação de low-tickets e estratégia de testes"
+atualizado_em: 2026-12-01T18:01:35Z
+ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-01--auditoria-jornada-youtube-dark-einerd]]"
+fonte_atualizacao: "Reunião de 01/12/2026 — auditoria da jornada do YouTube Dark"
 confianca: "moderada para os itens citados; a transcrição recebida foi compactada e omite trechos intermediários"
 canonical: true
 ---
@@ -13,10 +13,10 @@ canonical: true
 # Estado de Clareza Atual — Ei Nerd
 
 ## Delta da última atualização
-- Mudanças confirmadas: nenhuma mudança material nas dimensões canônicas de Audiovisual; a reativação dos funis 7 Formatos e YouTube Dark Games, a remessa R37 e a definição da filosofia de testes ficaram no contexto externo de anúncios, funis e performance, sem nova responsabilidade confirmada para Pablo.
-- Confirmações sem mudança: produto, anúncios, funis e performance continuam tratados como contexto externo ao escopo canônico de Audiovisual quando não geram responsabilidade explícita para Pablo; as 47 demandas visíveis e as 8 decisões pendentes do EDC permanecem inalteradas.
-- Conflitos/lacunas: a transcrição recebida omite trechos intermediários; compromissos citados somente no resumo automático não foram promovidos, e o responsável pela revisão e subida dos dois funis não ficou definido no trecho disponível.
-- Fonte: [[03-Reunioes/2026/11/2026-11-30--roas-low-tickets-estrategia-testes-einerd|ROAS, reativação de low-tickets e estratégia de testes — Ei Nerd — 30/11/2026]].
+- Mudanças confirmadas: aberta a auditoria geral da jornada de compra e do produto do YouTube Dark, com mapeamento no Monday, compras de teste, abandono de carrinho, coleta de prints e revisão das comunicações e da área de membros; Pablo recebeu uma ação explícita de avisar Marcel quando o acesso pendente chegar.
+- Confirmações sem mudança: as demais prioridades e frentes de Audiovisual permanecem vigentes; as 8 decisões pendentes não foram alteradas.
+- Conflitos/lacunas: a transcrição recebida omite trechos intermediários; os nomes Alex, Alec, Alisson e “Alap” aparecem de forma inconsistente, e a previsão “acredito que até amanhã” não foi tratada como prazo acordado.
+- Fonte: [[03-Reunioes/2026/12/2026-12-01--auditoria-jornada-youtube-dark-einerd|Auditoria da jornada do YouTube Dark — Ei Nerd — 01/12/2026]].
 
 ## 1. Objetivo atual
 Centralizar e tornar rastreável a operação de Audiovisual, com visão consolidada de demandas, editores, cursos, links, ativos e pendências, sem transformar toda a inteligência de marketing do Ei Nerd em backlog de Pablo.
@@ -28,16 +28,18 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 - Aprendizados de YouTube Dark registrados na base de inteligência.
 
 ## 3. Prioridades
-1. Ajustar a VSL e os anúncios do Lead 2 com IA, instruções inequívocas e revisão humana.
-2. Corrigir o preço do downsell semestral do TubeClub na VSL e ajustar as copies de YouTube Dark e TubeClub.
-3. Concluir as fichas e a estrutura padronizada por produto no Google Drive, atualizar os links no Monday e alimentar o Sincra.
-4. Preservar o histórico e consolidar o Monday, começando pelo arquivamento de `Operação infoproduto` e pela migração de TBC-BF e Y.TD para `Produto`.
-5. Replicar no quadro `Infoprodutos` a automação demonstrada por Hallefy e validar o roteamento Fábrica–Monday até o Magnum.
-6. Conectar a visão do painel audiovisual ao Daily.
-7. Estudar o curso de YouTube Dark e extrair aprendizados estratégicos.
-8. Atualizar o SLA de edição e alinhá-lo com Hallefy.
+1. Executar a auditoria geral da jornada de compra e do produto do YouTube Dark e registrar o mapa no Monday.
+2. Ajustar a VSL e os anúncios do Lead 2 com IA, instruções inequívocas e revisão humana.
+3. Corrigir o preço do downsell semestral do TubeClub na VSL e ajustar as copies de YouTube Dark e TubeClub.
+4. Concluir as fichas e a estrutura padronizada por produto no Google Drive, atualizar os links no Monday e alimentar o Sincra.
+5. Preservar o histórico e consolidar o Monday, começando pelo arquivamento de `Operação infoproduto` e pela migração de TBC-BF e Y.TD para `Produto`.
+6. Replicar no quadro `Infoprodutos` a automação demonstrada por Hallefy e validar o roteamento Fábrica–Monday até o Magnum.
+7. Conectar a visão do painel audiovisual ao Daily.
+8. Estudar o curso de YouTube Dark e extrair aprendizados estratégicos.
+9. Atualizar o SLA de edição e alinhá-lo com Hallefy.
 
 ## 4. Frentes ativas
+- Auditoria da experiência do usuário: Pablo e Marcel executarão uma auditoria geral da jornada de compra e do produto do YouTube Dark, cobrindo páginas, checkouts, compras e abandonos de carrinho, comunicações e área de membros; Marcel mapeará a auditoria no Monday e coletará as evidências visuais.
 - Gestão do fluxo audiovisual: Hallefy Moraes iniciou o onboarding como gerente de projeto; Pablo mantém a operação vigente no Monday e atualizará o SLA para compartilhamento com Hallefy.
 - Black Friday e copies: manter a VSL atual do TubeClub com nove treinamentos durante a campanha; corrigir o downsell semestral para R$497; retirar o downsell de YouTube Dark do fluxo atual; explicitar o acesso anual do YouTube Dark e a renovação automática do TubeClub.
 - Painel audiovisual e de produtos: primeira versão funcional demonstrada por Marcel; a revisão por Pablo e a evolução a partir da prévia constam como finalizadas no Notion, enquanto preenchimento dos produtos e validação final da sincronização permanecem pendentes.
@@ -52,15 +54,16 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 - Estrutura operacional: Marcel disponibilizará no Google Drive as fichas com hiperlinks para os ativos; Hallefy usará esse material para alimentar o Sincra e migrar os projetos ativos do TubeClub. O acompanhamento de remessas e funis será organizado no Monday por Kanban, tags e status; Hallefy replicará o encaminhamento ao Magnum após o sinal de Marcel sem retirar o responsável original. Marcel concedeu acesso integral ao quadro `Infoprodutos`, mas a replicação e a validação no ambiente operacional continuam pendentes.
 
 ## 5. Responsáveis
-- Pablo: operação e revisão audiovisual, atualização e compartilhamento do SLA, envio do padrão de nomenclatura a Hallefy, painel audiovisual, integração com o Daily, estudo do curso de YouTube Dark, levantamento da internacionalização, desenho do pipeline de produção por IA e checklist de copy; reconciliará seu inventário do Monday, conferirá a aderência do Sincra ao processo audiovisual, arquivará `Operação infoproduto` e migrará TBC-BF e Y.TD para `Produto`; conferência da edição brasileira e aviso a Daniel constam como finalizados no Notion.
+- Pablo: operação e revisão audiovisual, atualização e compartilhamento do SLA, envio do padrão de nomenclatura a Hallefy, painel audiovisual, integração com o Daily, estudo do curso de YouTube Dark, levantamento da internacionalização, desenho do pipeline de produção por IA e checklist de copy; reconciliará seu inventário do Monday, conferirá a aderência do Sincra ao processo audiovisual, arquivará `Operação infoproduto` e migrará TBC-BF e Y.TD para `Produto`; avisará Marcel quando o acesso pendente chegar e participará das compras de teste com cupom; conferência da edição brasileira e aviso a Daniel constam como finalizados no Notion.
 - Hallefy Moraes: gerente de projeto em onboarding; reconciliará seu inventário do Monday, replicará no quadro `Infoprodutos` a automação demonstrada, alimentará o Sincra com as fichas recebidas, migrará os projetos ativos do TubeClub e deverá contatar membros da equipe para alinhar a organização das demandas.
-- Marcel: criar e enviar o acesso de Pablo, verificar a sincronização entre plataforma e Monday, concluir e subir no Google Drive as fichas dos produtos com hiperlinks para os ativos, centralizar aulas, testar a edição do Cash Call, retirar acessos da ferramenta de IA de vídeo, enviar documentos de copy e planejar o onboarding; prazos não definidos.
+- Marcel: criar e enviar o acesso de Pablo, verificar a sincronização entre plataforma e Monday, concluir e subir no Google Drive as fichas dos produtos com hiperlinks para os ativos, centralizar aulas, testar a edição do Cash Call, retirar acessos da ferramenta de IA de vídeo, enviar documentos de copy e planejar o onboarding; na auditoria do YouTube Dark, preparará o cupom, coletará prints, mapeará a jornada no Monday e participará das compras e abandonos de carrinho; prazos não definidos.
 - Arthur: levantar métricas de acesso inicial e consumo de aulas pelos alunos; prazo não definido.
 - Carla: governança das tasks e pastas do Monday conforme decisões anteriores.
 - Editores e demais responsáveis: execução das entregas registradas no Monday e na planilha; responsabilidades individuais dependem da reconciliação operacional.
 - Kayke Rocker: adicionar a legenda de instruções aos documentos de edição da VSL e dos anúncios do Lead 2; prazo não definido.
 
 ## 6. Decisões vigentes
+- Realizar uma auditoria geral da jornada de compra e do produto do YouTube Dark, incluindo páginas, checkouts, comunicações e área de membros, com mapeamento no Monday.
 - Retirar o downsell de YouTube Dark do fluxo atual da Black Friday e utilizá-lo no funil do Fórmula após a recusa do upsell de TubeClub.
 - Fixar em R$497 o downsell de seis meses do TubeClub e manter em R$397 o upsell “Mais um Ano”.
 - Diferenciar a comunicação dos produtos: YouTube Dark oferece um ano de acesso sem renovação automática; TubeClub é uma assinatura anual com renovação automática.
@@ -86,6 +89,7 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 - O acompanhamento de testes de remessas e funis no Monday usará visualização Kanban, tags e status, e a produção será considerada concluída somente quando o material estiver no ar.
 
 ## 7. Gargalos
+- O primeiro e-mail de acesso é genérico e não contextualiza o TubeClub, quebrando a continuidade da comunicação e aumentando o risco de confusão e reembolso.
 - A VSL do downsell semestral do TubeClub pode continuar exibindo R$597 até a correção para R$497.
 - A copy do YouTube Dark não informa o acesso anual, e a copy do TubeClub não explicita a renovação automática.
 - A redução dos spots orgânicos diminui o volume disponível para remarketing e pressiona o ROAS geral.
@@ -114,6 +118,7 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 - A campanha de bônus da Rochinger permanece com alcance limitado aos acessos da plataforma enquanto o e-mail não for enviado; o pop-up termina em 17/11/2026.
 
 ## 8. Bloqueios
+- As compras de teste com cupom dependem do recebimento do acesso pendente às páginas; a identidade do responsável pelo envio não pôde ser normalizada com segurança na transcrição compactada.
 - Materiais de imagem com IA dependem do envio das copies.
 - Algumas revisões audiovisuais dependem de materiais ou liberações de terceiros registrados no Monday.
 - A conclusão das fichas de produto depende da organização das aulas e da recuperação dos arquivos mantidos por editores.
@@ -205,6 +210,11 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 - Destravar a remessa 31 com Yá e deixá-la em produção — Responsável: Marcel Rodrigues — Prazo: hoje, conforme reunião de 16/11/2026.
 - Revisar a performance da remessa 30 — Responsável: não definido — Prazo: amanhã, conforme reunião de 16/11/2026.
 - Retomar com Daniel o envio do e-mail da campanha de bônus da Rochinger — Responsável: Hallefy Moraes — Prazo: não definido.
+- Preparar o cupom para as compras de teste — Responsável: Marcel Einerd — Prazo: não definido.
+- Avisar Marcel quando o acesso pendente for enviado para iniciar as compras com cupom — Responsável: Pablo — Prazo: não definido — Dependência: recebimento do acesso às páginas.
+- Coletar prints da plataforma e dos checkouts e compartilhar os achados — Responsável: Marcel Einerd — Prazo: não definido.
+- Mapear no Monday a auditoria geral, percorrendo cada ferramenta e etapa da jornada — Responsável: Marcel Einerd — Prazo: não definido.
+- Realizar compras de teste e abandonos de carrinho nas páginas para mapear a experiência e as comunicações — Responsável: Pablo e Marcel Einerd — Prazo: não definido — Dependências: acesso às páginas e cupom de teste.
 
 ## 13. Próxima decisão
 - Definir quais dados do painel audiovisual entram no Daily e com qual frequência de atualização.
@@ -224,6 +234,7 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 5. **Daily:** visão executiva das pendências e exceções relevantes.
 
 ## Fontes vigentes
+- [[03-Reunioes/2026/12/2026-12-01--auditoria-jornada-youtube-dark-einerd|Auditoria da jornada do YouTube Dark — Ei Nerd — 01/12/2026]] — abriu a auditoria geral da jornada de compra e do produto, com mapeamento no Monday, compras de teste, coleta de prints e risco ativo na comunicação do primeiro acesso ao TubeClub.
 - [[03-Reunioes/2026/11/2026-11-30--roas-low-tickets-estrategia-testes-einerd|ROAS, reativação de low-tickets e estratégia de testes — Ei Nerd — 30/11/2026]] — processada sem mudança material nas dimensões canônicas de Audiovisual; confirmou a reativação de 7 Formatos e YouTube Dark Games, a reunião de priorização de testes e o envio da R37, sem nova responsabilidade para Pablo.
 - [[03-Reunioes/2026/11/2026-11-24--programa-afiliados-pipeline-testes-oferta-anual-einerd|Programa de afiliados, pipeline de testes e oferta anual — Ei Nerd — 24/11/2026]] — refinou o acompanhamento de remessas e funis no Monday por Kanban, tags e status e confirmou o encaminhamento ao Magnum após o sinal de Marcel; não acrescentou responsabilidade para Pablo.
 - [[03-Reunioes/2026/11/2026-11-23--estrategia-produto-ferramentas-ia-einerd|Estratégia de produto e ferramentas de IA — Ei Nerd — 23/11/2026]] — processada sem mudança material nas dimensões canônicas de Audiovisual; definiu a direção de produto por ferramentas práticas de IA, o TubeClub Starter para o Google, um módulo aplicado com Claude e o teste gradual de nova VSL, além de registrar riscos de reembolso e aprovação externa.

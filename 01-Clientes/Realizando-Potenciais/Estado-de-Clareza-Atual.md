@@ -3,28 +3,34 @@ type: estado-de-clareza-canonico
 status: active
 cliente: "Realizando Potenciais"
 projeto: "Operação comercial, funis e Naia"
-atualizado_em: 2026-12-02T16:05:38-03:00
-ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-02--estrategia-criativos-jornada-comercial-realizando-potenciais]]"
-fonte_atualizacao: "https://fathom.video/share/gLzXeaBU1WrUEbzBb_Eg76PbXofsFAz2"
+atualizado_em: 2026-12-03T19:16:04Z
+ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-03--funil-ascensao-precificacao-realizando-potenciais]]"
+fonte_atualizacao: "https://fathom.video/share/1oC9Go-1ksxyPrsMpi1D4Uih7sYnmQP-"
 fonte_complementar: "Fechamento diário Notion → EDC — 2026-11-25; Fechamento diário Notion → EDC — 2026-11-23; [[03-Reunioes/2026/11/2026-11-13--estrategia-vendas-alicerce-realizando-potenciais]]; [[03-Reunioes/2026/11/2026-11-09--fechamento-executivo-meta-bf26-realizando-potenciais--892417486]]; [[03-Reunioes/2026/11/2026-11-02--fechamento-executivo-meta-bf26-realizando-potenciais--885873603]]; [[03-Reunioes/2026/11/2026-11-02--contratacao-onboarding-lucas-redes-sociais-realizando-potenciais]]; [[03-Reunioes/2026/11/2026-11-02--integracao-lucas-redes-sociais-realizando-potenciais]]; Fechamento diário Notion → EDC — 2026-10-28; [[03-Reunioes/2026/10/2026-10-26--estrutura-planilha-mensagens-whatsapp-bf26-realizando-potenciais]]; [[03-Reunioes/2026/10/2026-10-26--fechamento-executivo-meta-bf26-realizando-potenciais--complemento-876582098]]; [[03-Reunioes/2026/10/2026-10-26--fechamento-executivo-meta-bf26-realizando-potenciais]]; https://fathom.video/share/DQWtK6Pcrotd-yW53o2v6rFELyKWptrz; https://fathom.video/share/Wrr54mq2A5-UHJYTnTdfHzmQHM8Rvuu_; [[03-Reunioes/2026/10/2026-10-19--fechamento-executivo-meta-bf26-realizando-potenciais]]; Fechamento diário Notion → EDC — 2026-10-14; https://fathom.video/share/uJCBvcyyYfmjsugz_AGKM9id8PBxH3au; https://fathom.video/share/ayT6VZ_xMDKxQrp-zt7_3QVrxY_ixchu; https://fathom.video/share/SVUvKGCnnqBYJYdoKDxpzB7mbGZswCKe; https://fathom.video/share/XuYGkr71umxscdPYb9iQ4anYcyxFjAxP"
-confianca: "alta para a cadência de testes, a manutenção do teste vigente até segunda-feira e os encontros de fechamento; moderada para detalhes da jornada e da produção semanal registrados nos trechos compactados e corroborados pelo resumo e pelos action items; preços finais e regra de cashback permanecem em validação"
+confianca: "alta para a cadência mínima de 12 criativos semanais, a ascensão no CRM após 21 dias, os papéis de automação e as demandas explícitas; a transcrição integral do Fathom foi recuperada e reconciliada; preços finais e a viabilidade técnica das ofertas condicionais na Hotmart permanecem em validação"
 canonical: true
 ---
 
 # Estado de Clareza Atual — Realizando Potenciais
 
 ## Delta da última atualização
-- A operação passa a testar cinco novos criativos por ciclo de três dias, totalizando dez peças por semana; o apoio automático registra seis vídeos e quatro estáticos.
+- A transcrição integral do Fathom confirma que a produção mínima passa de dez para 12 criativos por semana, com testes de 72 horas ou até o consumo de 60% do valor de teste sem venda.
+- A aquisição passa a concentrar-se em produtos de baixo ticket; compradores devem migrar automaticamente no CRM para a etapa de ascensão após 21 dias, com Mariane conduzindo a abordagem comercial.
+- Fufunil permanece como parceiro principal de automação; Pablo assume automações estruturais e de alto risco, atua como contingência e deve treinar Mariane e Lucas nos fundamentos.
+- Pablo deve confirmar na Hotmart a viabilidade das ofertas condicionais por order bump, criar o playbook do funil e avaliar a estrutura do Typebot.
+- Mariane deve analisar a precificação dos produtos e workshops com Lucas e apresentar critérios para fechamento em 04/12/2026, às 16h.
+- Permanecem ativos os riscos de custo elevado por classificação de mensagens como marketing, atraso do Fufunil e inviabilidade técnica da lógica condicional na Hotmart.
+- A atualização de 02/12 havia registrado dez peças por semana; essa cadência foi substituída pelo mínimo de 12 criativos semanais confirmado na transcrição integral de 03/12.
 - A jornada comercial foi desenhada do produto de entrada “Entenda Suas Escolhas” até o CSV, imersões, formação e Cúpula da Decisão; os preços e regras finais ainda serão fechados com Mari.
 - Pablo deve desenhar o mapa completo da jornada e estruturar com Vanessa e Lucas/Ivano a produção semanal de criativos.
-- Pablo e Arcindo devem alinhar os preços com Mari amanhã, às 15h30, fechar checklist e responsáveis na sexta-feira e apresentar o novo fluxo à equipe na segunda-feira, das 15h às 16h.
+- O encontro de precificação com Mariane foi remarcado para 04/12/2026, às 16h; checklist, responsáveis e apresentação do novo fluxo permanecem na sequência de implantação.
 - Arcindo deve preparar o checklist e o mapa inicial de responsáveis; Pablo deve construir com Naya o dashboard ao longo do final de semana.
 - O teste vigente de criativos permanece rodando até segunda-feira.
 - A transcrição recebida está compactada; detalhes presentes apenas no resumo e nos action items foram promovidos somente quando corroborados pelo contexto visível.
 - O Combo passa a ser a oferta principal de entrada, com teste inicial em R$ 77 e ancoragem de R$ 147 na bio; a elevação para R$ 79 ou R$ 97 depende da validação dos próximos dias.
 - O teste de mídia passa a se concentrar em cinco criativos evergreen, mantendo R$ 150 por dia como orçamento vigente; R$ 300 por dia e até R$ 50 por criativo foram discutidos, mas não fechados como estado atual.
 - A jornada comercial parte do Combo, usa produtos de nicho conforme a necessidade identificada e conduz ao CSV de R$ 1.997; cashback foi aprovado como mecanismo, mas percentual e regra operacional permanecem em validação.
-- Mari permanece responsável pela progressão comercial dos compradores; Pablo assumiu desenhar e compartilhar o mapa do funil, revisar com Arcindo na quinta-feira às 15h30 e fechar a estratégia com Mari até sexta-feira.
+- Mariane permanece responsável pela progressão comercial dos compradores e deve apresentar a análise de preços em 04/12/2026, às 16h; Pablo continua responsável pelo mapa e pela documentação do funil.
 - O pedido de criativos a Vanessa foi acordado, mas o responsável individual pelo acionamento não foi explicitado.
 - A série de dependência emocional passa a ser produto pago de entrada; “Clareza sobre Dependência Emocional” foi definida como primeira entrada e “Três Níveis de Bloqueio de Prazer” como entrada seguinte.
 - Pablo assumiu finalizar a revisão das aulas, empacotar e subir o produto, transcrever as aulas para construir promessas e copy e avisar Vanessa após a preparação; nenhum prazo foi definido.
@@ -143,9 +149,9 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Thamyris apta a executar ajustes de página pelo fluxo apresentado.
 
 ## 3. Prioridades
-1. Desenhar e fechar com Arcindo e Mari a jornada de “Entenda Suas Escolhas” até o CSV, incluindo order bumps, preços, cashback e passagem comercial.
-2. Implantar a cadência de dez novos criativos por semana e o dashboard de acompanhamento, mantendo o teste vigente até segunda-feira.
-3. Fechar checklist, responsáveis e dependências na sexta-feira e apresentar o novo fluxo à equipe na segunda-feira, das 15h às 16h.
+1. Fechar com Mariane a precificação dos produtos, workshops, order bumps e upsell no encontro de 04/12/2026, às 16h, preservando a validação técnica do cashback e das ofertas condicionais.
+2. Implantar a cadência mínima de 12 novos criativos por semana e o dashboard de acompanhamento, mantendo ciclos de teste de 72 horas ou até 60% do valor sem venda.
+3. Configurar a ascensão automática no CRM após 21 dias, fechar checklist, responsáveis e dependências e apresentar o novo fluxo à equipe.
 4. Organizar o CRM único e planejar a migração dos CRMs anteriores sem perder leads, qualificação nem histórico.
 5. Simplificar o dashboard para leitura de vendas e investimento em mídia por produto.
 6. Reativar o LABEX como frente ativa de conteúdo e comunidade antes de avaliar uma comunidade premium.
@@ -170,12 +176,14 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 25. Regularizar os acessos após a mudança da plataforma identificada como Fwebner.
 
 ## 4. Frentes ativas
-- Teste e produção de criativos: operar ciclos de três dias com cinco peças novas por ciclo, totalizando dez criativos semanais; Pablo deve estruturar o pipeline com Vanessa e Lucas/Ivano e manter o teste vigente até segunda-feira.
+- Teste e produção de criativos: operar ciclos de 72 horas ou até 60% do valor sem venda, com no mínimo 12 criativos semanais; a divisão individual da produção ainda não foi fechada.
 - Jornada comercial: desenhar a passagem de “Entenda Suas Escolhas” para os order bumps, CSV, imersões, formação e Cúpula da Decisão; preços e regra de cashback ainda dependem do alinhamento com Mari.
+- Ascensão no CRM: mover automaticamente os compradores para a etapa de ascensão após 21 dias, mantendo aquecimento durante o período e Mariane na condução comercial; o responsável técnico pela configuração ainda não foi definido.
+- Automação: manter o Fufunil como parceiro principal, com Pablo nas automações estruturais e de alto risco e como contingência; validar a lógica condicional na Hotmart, treinar Mariane e Lucas e documentar o funil em playbook.
 - Implantação e dados: Arcindo prepara o checklist e o mapa inicial de responsáveis, Pablo e Arcindo revisam a implantação na sexta-feira e Pablo constrói com Naya o dashboard ao longo do fim de semana.
 - Combo como entrada: testar R$ 77, manter R$ 147 como ancoragem na bio e concentrar a aquisição em cinco criativos evergreen com R$ 150 por dia enquanto preço e retorno são validados.
 - Jornada de ascensão: conduzir compradores do Combo por produtos de nicho conforme a necessidade identificada e depois ao CSV de R$ 1.997, usando cashback; percentual e regra operacional ainda precisam de fechamento.
-- Desenho e alinhamento do funil: Pablo deve desenhar e compartilhar o mapa, revisar com Arcindo na quinta-feira às 15h30 e fechar a estratégia com Mari até sexta-feira.
+- Desenho e alinhamento do funil: Pablo deve desenhar e compartilhar o mapa e documentá-lo em playbook; Mariane deve apresentar a análise de preços para fechamento em 04/12/2026, às 16h.
 - Produto de dependência emocional: finalizar a revisão, empacotar, subir e transcrever as aulas da série para transformá-la em oferta paga e construir promessas e copy; sua posição passa à camada de produtos de nicho do funil.
 - Produtos de nicho: “Clareza sobre Dependência Emocional”, “Três Níveis de Bloqueio de Prazer”, Método Vida, Algoritmo do Mundo, Energia Infinita e Intimidade Restaurada devem ser conectados à necessidade identificada de cada comprador; ordem, preço e regra de passagem ainda precisam de fechamento.
 - Live muda: continuar o formato após o relato de três vendas, aproximadamente R$ 150 em receita e alcance de 10 mil pessoas; indicadores relatados, sem auditoria independente.
@@ -230,10 +238,13 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Migração Hotmart → Fofuna: concluir a migração do conteúdo e cancelar o plano da Hotmart até 15 de maio; o ano do prazo precisa de validação na fonte integral.
 
 ## 5. Responsáveis
-- Pablo Backstage: estruturar com Vanessa e Lucas/Ivano a produção de dez criativos por semana; desenhar o mapa completo da jornada; construir o dashboard com Naya ao longo do final de semana; e manter o teste vigente até segunda-feira.
+- Pablo Backstage: confirmar na Hotmart a viabilidade das ofertas condicionais por order bump; realizar treinamento básico de automação para Mariane e Lucas; criar o playbook do funil; entender a estrutura do Typebot; cuidar das automações estruturais e de alto risco; e atuar como contingência ao Fufunil. Prazos não definidos.
+- Mariane Oliveira: analisar com Lucas a precificação dos produtos e workshops e apresentar critérios para fechamento em 04/12/2026, às 16h; conduzir a ascensão comercial dos compradores após 21 dias.
+- Responsável não definido: configurar no CRM a movimentação automática dos compradores para a etapa de ascensão após 21 dias.
+- Responsável não definido: organizar a divisão individual da produção mínima de 12 criativos por semana.
 - Arcindo Negreiros: preparar o checklist de implementação e o mapa inicial de responsáveis para sexta-feira.
-- Pablo Backstage e Arcindo Negreiros: alinhar preços com Mari amanhã, às 15h30; revisar checklist, tarefas e responsáveis na sexta-feira; e apresentar o novo fluxo à equipe na segunda-feira, das 15h às 16h.
-- Pablo Backstage: desenhar e compartilhar o mapa do funil e das ofertas, revisar o desenho com Arcindo na quinta-feira às 15h30 e fechar a estratégia com Arcindo e Mari até sexta-feira.
+- Pablo Backstage e Arcindo Negreiros: revisar checklist, tarefas e responsáveis na sexta-feira e apresentar o novo fluxo à equipe na segunda-feira, das 15h às 16h.
+- Pablo Backstage: desenhar e compartilhar o mapa do funil e das ofertas e documentar a estrutura fechada em playbook; prazo não definido.
 - Mari: conduzir a progressão comercial dos compradores do Combo para as ofertas seguintes; cadência e critérios detalhados ainda precisam de fechamento.
 - Responsável não definido: solicitar a Dra. Vanessa Cesnik os criativos necessários para a nova estrutura.
 - Pablo Backstage: finalizar a revisão das aulas da série de dependência emocional; empacotar e subir as aulas como produto pago; transcrever as aulas para definir promessas e copy; avisar Vanessa após preparar o produto. Prazos não definidos.
@@ -340,7 +351,10 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Thamyris Valentim: enviar prints dos grupos de WhatsApp à Naya para extrair contatos e aplicar tags.
 
 ## 6. Decisões vigentes
-- Adotar ciclos de três dias para testar cinco novos criativos, totalizando dez novos criativos por semana.
+- Adotar ciclos de 72 horas ou até o consumo de 60% do valor de teste sem venda, com produção mínima de 12 novos criativos por semana.
+- Concentrar o tráfego de aquisição nos produtos de baixo ticket e conduzir os compradores por uma jornada de ascensão até ofertas de maior ticket.
+- Mover automaticamente no CRM os compradores para a etapa de ascensão após 21 dias, com Mariane conduzindo a abordagem comercial.
+- Manter o Fufunil como parceiro principal de automação, com Pablo responsável pelas automações estruturais e de alto risco e como contingência operacional.
 - Organizar a jornada comercial de “Entenda Suas Escolhas” até o CSV, as imersões, a formação e a Cúpula da Decisão, mantendo preços e regras finais em validação.
 - Manter o teste vigente de criativos rodando até segunda-feira.
 - Revisar a implantação na segunda-feira, das 14h às 15h, e apresentar o novo fluxo à equipe das 15h às 16h.
@@ -476,6 +490,9 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Distribuir 50 mensagens por grupo entre 4/11 e 27/11 conforme a cadência definida na reunião de 26/10/2026.
 
 ## 7. Gargalos
+- A lógica de páginas de obrigado e ofertas diferentes conforme a compra de order bump depende de confirmação técnica na Hotmart.
+- A classificação indevida das automações como marketing, em vez de utility, pode elevar significativamente o custo dos disparos.
+- A demora de resposta do Fufunil pode atrasar automações urgentes se a contingência de Pablo não for acionada.
 - Os preços finais dos order bumps e do upsell, a regra de cashback e os detalhes de passagem entre ofertas ainda dependem do alinhamento com Mari.
 - O dashboard e o mapa final de responsáveis precisam ser concluídos antes da apresentação do fluxo à equipe na segunda-feira.
 - O preço final do Combo, o percentual e a regra do cashback e o eventual aumento da mídia ainda dependem da validação do teste; R$ 300 por dia foi discutido, mas não fechado como orçamento vigente.
@@ -628,6 +645,8 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Tratar a Naia como substituta integral de estratégia humana, tráfego, aprovação editorial ou comunidade.
 
 ## 11. O que já não vale mais
+- Tratar dez criativos por semana como cadência vigente: em 03/12/2026, a transcrição integral confirmou o mínimo de 12 criativos semanais.
+- Tratar o encontro de fechamento da precificação como marcado para 15h30: Mariane confirmou 04/12/2026, às 16h, para apresentar a análise por critérios.
 - Tratar o desenho da jornada como limitado ao Combo e ao CSV: em 02/12/2026, o fluxo foi ampliado e nomeado de “Entenda Suas Escolhas” até order bumps, CSV, imersões, formação e Cúpula da Decisão; preços e regras finais permanecem em validação.
 - Tratar “Clareza sobre Dependência Emocional” e “Três Níveis de Bloqueio de Prazer” como as duas entradas sequenciais vigentes do funil: na reunião mais recente de 01/12/2026, o Combo passou a concentrar a aquisição como oferta principal de entrada, com produtos de nicho usados na ascensão conforme a necessidade identificada.
 - Tratar os dois primeiros produtos de aquisição como não nomeados: em 01/12/2026, “Clareza sobre Dependência Emocional” foi definida como primeira entrada e “Três Níveis de Bloqueio de Prazer” como entrada seguinte.
@@ -671,14 +690,19 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Manter como aberta a configuração da integração da Principia com o Full Funnel para acionar a automação de boas-vindas após a venda: o Notion registra o item como `Finalizado`; o resultado técnico não consta na fonte operacional.
 
 ## 12. Próximo passo
-- Estruturar com Vanessa e Lucas/Ivano a produção de dez criativos por semana, sendo seis vídeos e quatro estáticos — Responsável: Pablo Backstage — Prazo: não definido.
+- Estruturar a produção mínima de 12 criativos por semana e definir a divisão individual das entregas — Responsável: não definido — Prazo: não definido.
 - Desenhar o mapa completo da jornada do cliente, com produtos e preços — Responsável: Pablo Backstage — Prazo: não definido.
-- Alinhar com Mari e fechar os preços de order bump, upsell e cashback — Responsável: Pablo Backstage e Arcindo Negreiros — Prazo: amanhã, às 15h30.
+- Analisar com Lucas a precificação dos produtos e workshops e apresentar critérios para fechamento — Responsável: Mariane Oliveira — Prazo: amanhã, às 16h.
 - Preparar o checklist de implementação e o mapa inicial de responsáveis — Responsável: Arcindo Negreiros — Prazo: sexta-feira.
 - Revisar o checklist e fechar as tarefas, responsáveis e dependências da implantação — Responsável: Pablo Backstage e Arcindo Negreiros — Prazo: sexta-feira.
 - Construir com Naya o dashboard necessário para acompanhar os resultados — Responsável: Pablo Backstage — Prazo: ao longo do final de semana.
 - Apresentar à equipe o novo funil e a dinâmica de criativos — Responsável: Pablo Backstage e Arcindo Negreiros — Prazo: segunda-feira, das 15h às 16h.
 - Manter o teste vigente de criativos rodando — Responsável: Pablo Backstage — Prazo: até segunda-feira.
+- Confirmar com a Hotmart se é possível direcionar páginas de obrigado e ofertas diferentes conforme a compra de order bump — Responsável: Pablo Backstage — Prazo: não definido.
+- Configurar no CRM a movimentação automática dos compradores para a etapa de ascensão após 21 dias — Responsável: não definido — Prazo: não definido.
+- Realizar um treinamento básico de automação para Mariane e Lucas — Responsável: Pablo Backstage — Prazo: não definido.
+- Criar um playbook do novo funil e disponibilizá-lo à equipe após o fechamento da estrutura — Responsável: Pablo Backstage — Prazo: não definido.
+- Entender a estrutura do Typebot e trazê-la para avaliação da equipe — Responsável: Pablo Backstage — Prazo: não definido.
 - Solicitar a Dra. Vanessa Cesnik os criativos necessários — Responsável: não definido — Prazo: não definido.
 - Finalizar a revisão das aulas da série de dependência emocional — Responsável: Pablo Backstage — Prazo: não definido.
 - Empacotar e subir as aulas da série de dependência emocional como produto pago — Responsável: Pablo Backstage — Prazo: não definido.
@@ -868,7 +892,7 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Transferir os recursos do Inter para o Itaú, preservando cerca de R$ 4 mil no Inter — Responsável: Arcindo Negreiros — Prazo: amanhã de manhã, conforme reunião de 18/11/2026.
 
 ## 13. Próxima decisão
-- Fechar com Mari os preços do produto de entrada, dos order bumps e do CSV/upsell, além da regra de cashback.
+- Fechar com Mariane os preços dos produtos, workshops, order bumps e CSV/upsell, além da regra de cashback, após a apresentação de 04/12/2026, às 16h.
 - Validar, após os próximos ciclos, quais criativos entram na campanha principal e quais devem ser substituídos.
 - Decidir se o orçamento de mídia permanece em R$ 150 por dia ou aumenta para R$ 300 por dia e até R$ 50 por criativo após a validação.
 - Validar com a equipe a estrutura organizacional apresentada antes da implantação integral.
@@ -900,6 +924,7 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Definir, após o primeiro lote, quais abordagens de mensagem devem continuar ou ser alteradas em cada grupo de WhatsApp.
 
 ## Fontes vigentes
+- [[03-Reunioes/2026/12/2026-12-03--funil-ascensao-precificacao-realizando-potenciais|Funil, ascensão e precificação — Realizando Potenciais — 03/12/2026]] · [[03-Reunioes/2026/12/2026-12-03--funil-ascensao-precificacao-realizando-potenciais--transcricao-completa|transcrição completa — 143 segmentos, 0:07–42:41]] · Fathom: https://fathom.video/share/1oC9Go-1ksxyPrsMpi1D4Uih7sYnmQP-
 - [[03-Reunioes/2026/12/2026-12-02--estrategia-criativos-jornada-comercial-realizando-potenciais|Estratégia de criativos e jornada comercial — Realizando Potenciais — 02/12/2026]] · Fathom: https://fathom.video/share/gLzXeaBU1WrUEbzBb_Eg76PbXofsFAz2
 - [[03-Reunioes/2026/12/2026-12-01--combo-cashback-funil-vendas-realizando-potenciais|Combo, cashback e funil de vendas — Realizando Potenciais — 01/12/2026]] · [[03-Reunioes/2026/12/2026-12-01--combo-cashback-funil-vendas-realizando-potenciais--transcricao-completa|transcrição completa — call 921050601]] · Fathom: https://fathom.video/share/dGKbNGndyfKSHDXJqDePgQ7a3aty_j_s
 - [[03-Reunioes/2026/12/2026-12-01--produto-dependencia-emocional-funil-realizando-potenciais|Produto de dependência emocional e desenho do funil — Realizando Potenciais — 01/12/2026]] · [[03-Reunioes/2026/12/2026-12-01--produto-dependencia-emocional-funil-realizando-potenciais--transcricao-completa|transcrição completa — call 920999806]] · Fathom: https://fathom.video/share/FHUy1e1xSZ7e99szQd89D6ZpAiLoCxpU

@@ -19,6 +19,7 @@ Cliente ativo da Simplifique. Este documento é o índice canônico da estrutura
 
 ## Reunião mais recente processada
 
+- [[03-Reunioes/2026/12/2026-12-03--funil-ascensao-precificacao-realizando-potenciais|03/12/2026 — Funil, ascensão e precificação]] · [[03-Reunioes/2026/12/2026-12-03--funil-ascensao-precificacao-realizando-potenciais--transcricao-completa|transcrição completa — 143 segmentos]]
 - [[03-Reunioes/2026/12/2026-12-02--estrategia-criativos-jornada-comercial-realizando-potenciais|02/12/2026 — Estratégia de criativos e jornada comercial]]
 - [[03-Reunioes/2026/12/2026-12-01--combo-cashback-funil-vendas-realizando-potenciais|01/12/2026 — Combo, cashback e funil de vendas]] · [[03-Reunioes/2026/12/2026-12-01--combo-cashback-funil-vendas-realizando-potenciais--transcricao-completa|transcrição completa — call 921050601]]
 - [[03-Reunioes/2026/11/2026-11-30--estrutura-organizacional-funil-crm-realizando-potenciais|30/11/2026 — Estrutura organizacional, funil de produtos e CRM]] · [[03-Reunioes/2026/11/2026-11-30--estrutura-organizacional-funil-crm-realizando-potenciais--transcricao-completa|transcrição completa — call 919223536]]

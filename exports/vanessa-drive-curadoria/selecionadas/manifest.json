@@ -1,0 +1,54 @@
+[
+  {
+    "slot": "A",
+    "id": "1N_iIVIp1dpECtV1POfR4da785DvCrX_M",
+    "source": "BCK_9081.CR2",
+    "function": "dor-repeticao",
+    "raw_path": "/home/simplifique/vault/exports/vanessa-drive-curadoria/selecionadas/BCK_9081.CR2",
+    "jpg_path": "/home/simplifique/vault/exports/vanessa-drive-curadoria/selecionadas/EEV026-A--dor-repeticao--BCK_9081.jpg",
+    "width": 3360,
+    "height": 5040,
+    "raw_bytes": 19908534,
+    "jpg_bytes": 3810151,
+    "drive_link": "https://drive.google.com/file/d/1N_iIVIp1dpECtV1POfR4da785DvCrX_M/view?usp=drivesdk"
+  },
+  {
+    "slot": "B",
+    "id": "10L-xzQ-l4G12ydrJGy7zbiKU1DUEvWC_",
+    "source": "BCK_9084.CR2",
+    "function": "corpo-trava",
+    "raw_path": "/home/simplifique/vault/exports/vanessa-drive-curadoria/selecionadas/BCK_9084.CR2",
+    "jpg_path": "/home/simplifique/vault/exports/vanessa-drive-curadoria/selecionadas/EEV026-B--corpo-trava--BCK_9084.jpg",
+    "width": 5040,
+    "height": 3360,
+    "raw_bytes": 18598975,
+    "jpg_bytes": 3227539,
+    "drive_link": "https://drive.google.com/file/d/10L-xzQ-l4G12ydrJGy7zbiKU1DUEvWC_/view?usp=drivesdk"
+  },
+  {
+    "slot": "C",
+    "id": "1aYmR9m31macGP3eCYUsnY3-4Pn5FbKKV",
+    "source": "BCK_9101.CR2",
+    "function": "fracao-valor",
+    "raw_path": "/home/simplifique/vault/exports/vanessa-drive-curadoria/selecionadas/BCK_9101.CR2",
+    "jpg_path": "/home/simplifique/vault/exports/vanessa-drive-curadoria/selecionadas/EEV026-C--fracao-valor--BCK_9101.jpg",
+    "width": 3360,
+    "height": 5040,
+    "raw_bytes": 21526705,
+    "jpg_bytes": 2684623,
+    "drive_link": "https://drive.google.com/file/d/1aYmR9m31macGP3eCYUsnY3-4Pn5FbKKV/view?usp=drivesdk"
+  },
+  {
+    "slot": "D",
+    "id": "1F9rrueP5SlUtnRkN1JZ6sg_BaTl9lfdJ",
+    "source": "BCK_9090.CR2",
+    "function": "terapia-acolhimento",
+    "raw_path": "/home/simplifique/vault/exports/vanessa-drive-curadoria/selecionadas/BCK_9090.CR2",
+    "jpg_path": "/home/simplifique/vault/exports/vanessa-drive-curadoria/selecionadas/EEV026-D--terapia-acolhimento--BCK_9090.jpg",
+    "width": 5040,
+    "height": 3360,
+    "raw_bytes": 19130098,
+    "jpg_bytes": 2164118,
+    "drive_link": "https://drive.google.com/file/d/1F9rrueP5SlUtnRkN1JZ6sg_BaTl9lfdJ/view?usp=drivesdk"
+  }
+]

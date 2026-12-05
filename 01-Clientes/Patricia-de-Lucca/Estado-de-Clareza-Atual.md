@@ -3,9 +3,10 @@ type: estado-de-clareza-canonico
 status: active
 cliente: "Patrícia de Lucca"
 projeto: "Conteúdo, aquisição e estrutura comercial"
-atualizado_em: 2026-12-02T15:17:16-03:00
+atualizado_em: 2026-12-04T18:32:30-03:00
 ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-02--conteudo-campanha-mentoria-patricia-de-lucca]]"
 fonte_atualizacao: "Transcrição completa do Fathom — call 922595483"
+fonte_complementar: "Fechamento diário Notion → EDC — 2026-12-04"
 confianca: "alta para compromissos explícitos da reunião de 02/12; configuração do checkout, gasto por anúncio, correção do perfil e resultado posterior da campanha permanecem pendentes de validação"
 canonical: true
 ---
@@ -21,6 +22,7 @@ canonical: true
 - O questionário passa a ser pré-requisito para Dani encaminhar a pessoa a Patrícia; Dani também deve direcionar respostas ao conteúdo de dezembro para o agendamento do diagnóstico.
 - Patrícia informou entrevista com Aline amanhã e mais duas entrevistas na próxima semana; a conclusão ainda não foi comprovada.
 - CRM/API, bio/site, integração Adapta/Maestro e demais frentes não citadas não foram canceladas nem tiveram status atualizado nesta reunião.
+- O fechamento diário reconciliou no próximo passo da integração Adapta/Maestro o prazo canônico de 01/12/2026 registrado no Notion; o item permanece `Não iniciado`, sem conclusão, início ou reclassificação.
 
 ## 1. Objetivo atual
 Sustentar a rotina de conteúdo já programada, ampliar atração com carrosséis e conectar o conteúdo ao diagnóstico e à mentoria, enquanto a campanha paga é corrigida sem ampliar desperdício de verba.
@@ -131,7 +133,7 @@ Sustentar a rotina de conteúdo já programada, ampliar atração com carrosséi
 
 ## 12. Próximo passo
 - Questionar o gestor de anúncios sobre o gasto acima do combinado, a ausência de vendas e a divergência do checkout, solicitando revisão da promessa/oferta da página — Responsável: Patrícia — Prazo: não definido.
-- Investigar a integração do Adapta/Maestro com o agente, o Telegram e o Zernio — Responsável: Pablo — Prazo: amanhã.
+- Investigar a integração do Adapta/Maestro com o agente, o Telegram e o Zernio — Responsável: Pablo — Prazo: 01/12/2026 — Status no Notion: Não iniciado.
 - Corrigir o perfil de publicação de Adriane para garantir que o próximo post saia na conta correta — Responsável: Pablo — Prazo: hoje, mais tarde.
 - Enviar a Pablo os conteúdos já prontos dos carrosséis — Responsável: Patrícia — Prazo: não definido.
 - Criar as artes dos carrosséis, configurar o bot e incluí-los no agendamento — Responsável: Pablo — Prazo: não definido.
@@ -159,6 +161,7 @@ Sustentar a rotina de conteúdo já programada, ampliar atração com carrosséi
 - Reconciliar as frentes antigas de funil de R$5,90, sessão estratégica e audiocast com a nova estrutura de conteúdo e aquisição, definindo o que continua prioritário.
 
 ## Fontes vigentes
+- Fechamento diário Notion → EDC — 04/12/2026; fonte operacional: `Projetos e Clientes - Demandas Pablo`.
 - [[03-Reunioes/2026/12/2026-12-02--conteudo-campanha-mentoria-patricia-de-lucca|02/12/2026 — Conteúdo, campanha e funil de mentoria]].
 - [[03-Reunioes/2026/12/2026-12-02--conteudo-campanha-mentoria-patricia-de-lucca--transcricao-completa|Transcrição completa — call 922595483]].
 - [[03-Reunioes/2026/11/2026-11-30--conteudo-zernio-ferramentas-patricia-de-lucca|30/11/2026 — Conteúdo, Zernio e estrutura de ferramentas]].

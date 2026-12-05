@@ -1,0 +1,35 @@
+{
+  "page": {
+    "id": 5155,
+    "slug": "sessao-de-consciencia",
+    "status": "draft",
+    "template": "elementor_canvas",
+    "link": "https://patriciadeluccaterapias.com.br/?page_id=5155",
+    "modified": "2026-12-05T00:41:22",
+    "local_content_sha256": "f7be33678726a5cda71c4af562781d602f82e04a0f51557c20b4ee35ed349fd5",
+    "remote_content_sha256": "f7be33678726a5cda71c4af562781d602f82e04a0f51557c20b4ee35ed349fd5",
+    "content_exact_match": true
+  },
+  "media": {
+    "assets/patricia-hero.jpg": {
+      "id": 5151,
+      "source_url": "https://patriciadeluccaterapias.com.br/wp-content/uploads/2026/12/patricia-hero.jpg",
+      "slug": "patricia-hero-sessao-consciencia"
+    },
+    "assets/patricia-sobre.jpg": {
+      "id": 5152,
+      "source_url": "https://patriciadeluccaterapias.com.br/wp-content/uploads/2026/12/patricia-sobre.jpg",
+      "slug": "patricia-sobre-sessao-consciencia"
+    },
+    "assets/orbitas-desktop.png": {
+      "id": 5153,
+      "source_url": "https://patriciadeluccaterapias.com.br/wp-content/uploads/2026/12/orbitas-desktop.png",
+      "slug": "orbitas-consciencia-desktop"
+    },
+    "assets/orbitas-mobile.png": {
+      "id": 5154,
+      "source_url": "https://patriciadeluccaterapias.com.br/wp-content/uploads/2026/12/orbitas-mobile.png",
+      "slug": "orbitas-consciencia-mobile"
+    }
+  }
+}

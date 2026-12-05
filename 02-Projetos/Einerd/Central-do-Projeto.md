@@ -4,7 +4,7 @@ projeto: Ei Nerd
 status: active
 demandas_no_edc: 52
 decisoes_pendentes: 8
-edc_atualizado_em: 2026-12-01
+edc_atualizado_em: 2026-12-04
 reconciliado_em: 2026-08-31
 cssclasses: [simplifique-projetos]
 ---
@@ -29,6 +29,7 @@ cssclasses: [simplifique-projetos]
 ![[01-Clientes/Einerd/Estado-de-Clareza-Atual#13. Próxima decisão]]
 
 ## Preparação para DEP
+- Sinal externo ao escopo do EDC: a reunião de [[03-Reunioes/2026/12/2026-12-04--checkout-google-ads-remessa-ano-novo-einerd|04/12/2026]] priorizou a remessa “Ano Novo, Vida Nova”, o ajuste do Google Ads e o teste da remessa antes da nova página; não acrescentou demanda para Pablo, e a transcrição compactada deixou sem validação os compromissos citados apenas no resumo automático.
 - Sinal operacional: a reunião de [[03-Reunioes/2026/12/2026-12-01--auditoria-jornada-youtube-dark-einerd|01/12/2026]] abriu a auditoria geral da jornada de compra e do produto do YouTube Dark, com mapeamento no Monday, compras de teste e coleta de prints; o acesso às páginas e o cupom condicionam a etapa de compra, e o e-mail inicial sem contexto do TubeClub mantém ativo o risco de confusão e reembolso.
 - Sinal externo ao escopo do EDC: a reunião de [[03-Reunioes/2026/11/2026-11-30--roas-low-tickets-estrategia-testes-einerd|30/11/2026]] confirmou a reativação somente dos funis 7 Formatos e YouTube Dark Games, uma conversa de priorização de testes e o envio da R37; não acrescentou demanda para Pablo, e a transcrição compactada deixou sem validação os compromissos citados apenas no resumo automático.
 - Sinal operacional: a reunião de [[03-Reunioes/2026/11/2026-11-24--programa-afiliados-pipeline-testes-oferta-anual-einerd|24/11/2026]] refinou o acompanhamento de remessas e funis por Kanban, tags e status e confirmou que Hallefy encaminhará a tarefa ao Magnum após o sinal de Marcel sem retirar o responsável original; não acrescentou demanda para Pablo, e a validação do fluxo no quadro principal continua aberta.

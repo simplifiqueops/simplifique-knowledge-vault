@@ -1,0 +1,43 @@
+{
+  "figma_file_key": "6HKe17JTsittwyj2QQjPQu",
+  "section_node_id": "541:2",
+  "format": "png",
+  "scale": 1,
+  "status": "exported_unpublished",
+  "assets": [
+    {
+      "file": "EEV026-A--dor-da-repeticao.png",
+      "node_id": "541:3",
+      "source_photo": "BCK_9081.CR2",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 1744177
+    },
+    {
+      "file": "EEV026-B--corpo-e-reacao.png",
+      "node_id": "541:13",
+      "source_photo": "BCK_9084.CR2",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 1541340
+    },
+    {
+      "file": "EEV026-C--fracao-do-valor.png",
+      "node_id": "541:23",
+      "source_photo": "BCK_9101.CR2",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 1466449
+    },
+    {
+      "file": "EEV026-D--terapia-e-peca-faltante.png",
+      "node_id": "541:33",
+      "source_photo": "BCK_9090.CR2",
+      "width": 1080,
+      "height": 1350,
+      "bytes": 1378551
+    }
+  ],
+  "zip": "EEV026-4-estaticos-finais.zip",
+  "preview": "preview-EEV026-final.jpg"
+}

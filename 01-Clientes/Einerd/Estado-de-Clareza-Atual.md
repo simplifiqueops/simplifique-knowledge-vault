@@ -3,9 +3,9 @@ type: estado-de-clareza-canonico
 status: active
 cliente: "Ei Nerd"
 projeto: "Operação de Audiovisual"
-atualizado_em: 2026-12-01T18:01:35Z
-ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-01--auditoria-jornada-youtube-dark-einerd]]"
-fonte_atualizacao: "Reunião de 01/12/2026 — auditoria da jornada do YouTube Dark"
+atualizado_em: 2026-12-04T16:55:12Z
+ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-04--checkout-google-ads-remessa-ano-novo-einerd]]"
+fonte_atualizacao: "Reunião de 04/12/2026 — checkout, Google Ads e remessa Ano Novo"
 confianca: "moderada para os itens citados; a transcrição recebida foi compactada e omite trechos intermediários"
 canonical: true
 ---
@@ -13,10 +13,10 @@ canonical: true
 # Estado de Clareza Atual — Ei Nerd
 
 ## Delta da última atualização
-- Mudanças confirmadas: aberta a auditoria geral da jornada de compra e do produto do YouTube Dark, com mapeamento no Monday, compras de teste, abandono de carrinho, coleta de prints e revisão das comunicações e da área de membros; Pablo recebeu uma ação explícita de avisar Marcel quando o acesso pendente chegar.
-- Confirmações sem mudança: as demais prioridades e frentes de Audiovisual permanecem vigentes; as 8 decisões pendentes não foram alteradas.
-- Conflitos/lacunas: a transcrição recebida omite trechos intermediários; os nomes Alex, Alec, Alisson e “Alap” aparecem de forma inconsistente, e a previsão “acredito que até amanhã” não foi tratada como prazo acordado.
-- Fonte: [[03-Reunioes/2026/12/2026-12-01--auditoria-jornada-youtube-dark-einerd|Auditoria da jornada do YouTube Dark — Ei Nerd — 01/12/2026]].
+- Mudanças confirmadas: nenhuma mudança material nas dimensões canônicas de Audiovisual; a reunião priorizou a remessa “Ano Novo, Vida Nova”, o ajuste do Google Ads e o teste da remessa antes da nova página, sem nova responsabilidade confirmada para Pablo.
+- Confirmações sem mudança: a auditoria da jornada do YouTube Dark e as demais prioridades e frentes de Audiovisual permanecem vigentes; as 52 demandas visíveis e as 8 decisões pendentes não foram alteradas.
+- Conflitos/lacunas: a transcrição recebida omite trechos intermediários; checkout invisível, bloqueio da conta AC4, teste do upsell Fórmula e revisão de copy aparecem apenas no resumo automático ou em trechos omitidos e não foram promovidos ao EDC.
+- Fonte: [[03-Reunioes/2026/12/2026-12-04--checkout-google-ads-remessa-ano-novo-einerd|Checkout, Google Ads e remessa Ano Novo — Ei Nerd — 04/12/2026]].
 
 ## 1. Objetivo atual
 Centralizar e tornar rastreável a operação de Audiovisual, com visão consolidada de demandas, editores, cursos, links, ativos e pendências, sem transformar toda a inteligência de marketing do Ei Nerd em backlog de Pablo.
@@ -234,6 +234,7 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 5. **Daily:** visão executiva das pendências e exceções relevantes.
 
 ## Fontes vigentes
+- [[03-Reunioes/2026/12/2026-12-04--checkout-google-ads-remessa-ano-novo-einerd|Checkout, Google Ads e remessa Ano Novo — Ei Nerd — 04/12/2026]] — processada sem mudança material nas dimensões canônicas de Audiovisual; priorizou a remessa “Ano Novo, Vida Nova”, o ajuste do Google Ads e o teste da remessa antes da nova página, sem nova responsabilidade para Pablo.
 - [[03-Reunioes/2026/12/2026-12-01--auditoria-jornada-youtube-dark-einerd|Auditoria da jornada do YouTube Dark — Ei Nerd — 01/12/2026]] — abriu a auditoria geral da jornada de compra e do produto, com mapeamento no Monday, compras de teste, coleta de prints e risco ativo na comunicação do primeiro acesso ao TubeClub.
 - [[03-Reunioes/2026/11/2026-11-30--roas-low-tickets-estrategia-testes-einerd|ROAS, reativação de low-tickets e estratégia de testes — Ei Nerd — 30/11/2026]] — processada sem mudança material nas dimensões canônicas de Audiovisual; confirmou a reativação de 7 Formatos e YouTube Dark Games, a reunião de priorização de testes e o envio da R37, sem nova responsabilidade para Pablo.
 - [[03-Reunioes/2026/11/2026-11-24--programa-afiliados-pipeline-testes-oferta-anual-einerd|Programa de afiliados, pipeline de testes e oferta anual — Ei Nerd — 24/11/2026]] — refinou o acompanhamento de remessas e funis no Monday por Kanban, tags e status e confirmou o encaminhamento ao Magnum após o sinal de Marcel; não acrescentou responsabilidade para Pablo.

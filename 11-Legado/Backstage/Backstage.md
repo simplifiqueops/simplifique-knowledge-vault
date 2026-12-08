@@ -12,6 +12,7 @@ aliases:
 ## Contexto
 
 - Estado operacional vigente: [[11-Legado/Backstage/Estado-de-Clareza-Atual|Estado de Clareza Atual — Backstage]].
+- A reunião de 07/12/2026 registra nova atuação operacional de Pablo no audiovisual, mas a reativação comercial e o retorno à carteira ativa da Simplifique ainda precisam de validação.
 
 ## Projetos
 
@@ -22,5 +23,6 @@ aliases:
 
 ## Conhecimentos relacionados
 
+- [[03-Reunioes/2026/12/2026-12-07--onboarding-head-audiovisual-backstage|07/12/2026 — Onboarding do Head de Audiovisual]]
 - [[03-Reunioes/2026/09/2026-09-09--alinhamento-ia-csv-sanabria-mini-franquia-backstage|09/09/2026 — Alinhamento de IA do CSV, Clínica Sanabria e mini franquia Backstage]]
 - [[03-Reunioes/2026/09/2026-09-09--instalacao-naya-backstage-e-planejamento-rp|09/09/2026 — Instalação da Naya para Backstage e planejamento da agente de RP]]

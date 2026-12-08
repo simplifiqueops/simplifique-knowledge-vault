@@ -23,6 +23,9 @@ Fathom / transcrição recebida
 
 ## Registros recentes
 
+- [[03-Reunioes/2026/12/2026-12-07--funil-unico-nutricao-vsl-realizando-potenciais|07/12/2026 — Funil único, nutrição e VSL — Realizando Potenciais]] · [[03-Reunioes/2026/12/2026-12-07--funil-unico-nutricao-vsl-realizando-potenciais--transcricao-completa|transcrição completa — call 927812842]]
+- [[03-Reunioes/2026/12/2026-12-07--painel-governanca-pge-realizando-potenciais|07/12/2026 — Painel, governança e PGE — Realizando Potenciais]] · [[03-Reunioes/2026/12/2026-12-07--painel-governanca-pge-realizando-potenciais--transcricao-completa|transcrição completa — call 927762548]]
+- [[03-Reunioes/2026/12/2026-12-07--nomenclatura-g7f-jornada-cliente-einerd|07/12/2026 — Nomenclatura G7F e continuidade da jornada do cliente — Ei Nerd]]
 - [[03-Reunioes/2026/12/2026-12-04--precificacao-esteira-demandas-realizando-potenciais|04/12/2026 — Precificação da esteira e demandas — Realizando Potenciais]]
 - [[03-Reunioes/2026/12/2026-12-04--checkout-google-ads-remessa-ano-novo-einerd|04/12/2026 — Checkout, Google Ads e remessa Ano Novo — Ei Nerd]]
 - [[03-Reunioes/2026/12/2026-12-01--combo-cashback-funil-vendas-realizando-potenciais|01/12/2026 — Combo, cashback e funil de vendas — Realizando Potenciais]] · [[03-Reunioes/2026/12/2026-12-01--combo-cashback-funil-vendas-realizando-potenciais--transcricao-completa|transcrição completa — call 921050601]]

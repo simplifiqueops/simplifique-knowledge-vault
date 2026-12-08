@@ -25,6 +25,7 @@ Cliente da Simplifique.
 
 ### Reunião mais recente
 
+- [[03-Reunioes/2026/12/2026-12-07--nomenclatura-g7f-jornada-cliente-einerd|07/12/2026 — Nomenclatura G7F e continuidade da jornada do cliente]].
 - [[03-Reunioes/2026/12/2026-12-04--checkout-google-ads-remessa-ano-novo-einerd|04/12/2026 — Checkout, Google Ads e remessa Ano Novo]].
 - [[03-Reunioes/2026/12/2026-12-01--auditoria-jornada-youtube-dark-einerd|01/12/2026 — Auditoria da jornada do YouTube Dark]].
 - [[03-Reunioes/2026/11/2026-11-30--roas-low-tickets-estrategia-testes-einerd|30/11/2026 — ROAS, reativação de low-tickets e estratégia de testes]].

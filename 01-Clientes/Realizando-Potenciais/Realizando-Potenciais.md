@@ -19,6 +19,8 @@ Cliente ativo da Simplifique. Este documento é o índice canônico da estrutura
 
 ## Reunião mais recente processada
 
+- [[03-Reunioes/2026/12/2026-12-07--funil-unico-nutricao-vsl-realizando-potenciais|07/12/2026 — Funil único, nutrição e VSL]] · [[03-Reunioes/2026/12/2026-12-07--funil-unico-nutricao-vsl-realizando-potenciais--transcricao-completa|transcrição completa — 199 blocos]]
+- [[03-Reunioes/2026/12/2026-12-07--painel-governanca-pge-realizando-potenciais|07/12/2026 — Painel, governança e PGE]] · [[03-Reunioes/2026/12/2026-12-07--painel-governanca-pge-realizando-potenciais--transcricao-completa|transcrição completa — 172 blocos]]
 - [[03-Reunioes/2026/12/2026-12-04--precificacao-esteira-demandas-realizando-potenciais|04/12/2026 — Precificação da esteira e demandas]]
 - [[03-Reunioes/2026/12/2026-12-03--funil-ascensao-precificacao-realizando-potenciais|03/12/2026 — Funil, ascensão e precificação]] · [[03-Reunioes/2026/12/2026-12-03--funil-ascensao-precificacao-realizando-potenciais--transcricao-completa|transcrição completa — 143 segmentos]]
 - [[03-Reunioes/2026/12/2026-12-02--estrategia-criativos-jornada-comercial-realizando-potenciais|02/12/2026 — Estratégia de criativos e jornada comercial]]

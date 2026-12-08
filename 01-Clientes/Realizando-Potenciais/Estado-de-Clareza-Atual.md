@@ -3,17 +3,32 @@ type: estado-de-clareza-canonico
 status: active
 cliente: "Realizando Potenciais"
 projeto: "Operação comercial, funis e Naia"
-atualizado_em: 2026-12-04T20:35:08Z
-ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-04--precificacao-esteira-demandas-realizando-potenciais]]"
-fonte_atualizacao: "https://fathom.video/share/rzkih_s4Qwuzeyjsf8T8cytUR97rNyNG"
+atualizado_em: 2026-12-07T19:17:34Z
+ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-07--funil-unico-nutricao-vsl-realizando-potenciais]]"
+fonte_atualizacao: "https://fathom.video/share/co_UvmCvU-XBvWf7Ac_DLhGSzcYMabb1"
 fonte_complementar: "Fechamento diário Notion → EDC — 2026-11-25; Fechamento diário Notion → EDC — 2026-11-23; [[03-Reunioes/2026/11/2026-11-13--estrategia-vendas-alicerce-realizando-potenciais]]; [[03-Reunioes/2026/11/2026-11-09--fechamento-executivo-meta-bf26-realizando-potenciais--892417486]]; [[03-Reunioes/2026/11/2026-11-02--fechamento-executivo-meta-bf26-realizando-potenciais--885873603]]; [[03-Reunioes/2026/11/2026-11-02--contratacao-onboarding-lucas-redes-sociais-realizando-potenciais]]; [[03-Reunioes/2026/11/2026-11-02--integracao-lucas-redes-sociais-realizando-potenciais]]; Fechamento diário Notion → EDC — 2026-10-28; [[03-Reunioes/2026/10/2026-10-26--estrutura-planilha-mensagens-whatsapp-bf26-realizando-potenciais]]; [[03-Reunioes/2026/10/2026-10-26--fechamento-executivo-meta-bf26-realizando-potenciais--complemento-876582098]]; [[03-Reunioes/2026/10/2026-10-26--fechamento-executivo-meta-bf26-realizando-potenciais]]; https://fathom.video/share/DQWtK6Pcrotd-yW53o2v6rFELyKWptrz; https://fathom.video/share/Wrr54mq2A5-UHJYTnTdfHzmQHM8Rvuu_; [[03-Reunioes/2026/10/2026-10-19--fechamento-executivo-meta-bf26-realizando-potenciais]]; Fechamento diário Notion → EDC — 2026-10-14; https://fathom.video/share/uJCBvcyyYfmjsugz_AGKM9id8PBxH3au; https://fathom.video/share/ayT6VZ_xMDKxQrp-zt7_3QVrxY_ixchu; https://fathom.video/share/SVUvKGCnnqBYJYdoKDxpzB7mbGZswCKe; https://fathom.video/share/XuYGkr71umxscdPYb9iQ4anYcyxFjAxP"
-confianca: "alta para os preços dos workshops, o teste do CSV e as demandas explicitamente registradas; moderada para detalhes sustentados apenas pelo resumo automático, pois a transcrição recebida foi compactada e omite os trechos intermediários"
+confianca: "alta para o funil, a régua de 21 dias, as responsabilidades e os riscos confirmados na reunião de 07/12/2026, reconciliados com a transcrição integral de 00:00 a 01:15:30; datas não fechadas e preços ainda em teste permanecem explícitos"
 canonical: true
 ---
 
 # Estado de Clareza Atual — Realizando Potenciais
 
 ## Delta da última atualização
+- A transcrição integral confirmou um funil único com Entenda Suas Escolhas na entrada, Energia Infinita e Intimidade Restaurada como order bumps, VSL de upsell do CSV e progressão para ofertas de maior ticket.
+- Compradores que não adquirirem o CSV serão nutridos por até 21 dias: Thamyris coleta e registra dados; Mariane conduz a oferta comercial posterior com apoio de um playbook de ascensão.
+- O Fufunil/CRM passa a ser o centro de verdade da jornada; planilhas podem apoiar, mas progresso, qualificação e passagem comercial precisam estar no CRM.
+- A VSL deve ser gravada e editada até quinta-feira; a aula de transição de Entenda Suas Escolhas para o CSV ficou para a próxima semana.
+- Pablo deve formalizar o playbook, agendar a reunião da régua de 21 dias, habilitar as notificações de vendas de Mariane no Vigia e enviar a lista consolidada de demandas ao grupo.
+- Lucas assume ao menos seis novos vídeos de tráfego por semana, dentro das ondas de teste; Mariane deve revisar com Pablo e Vanessa a automação “deixa para depois”.
+- Palestras individuais passam a ser trabalhadas em R$ 10 mil para Arcindo e R$ 15 mil para Vanessa; a precificação para empresas continua aberta.
+- Permanecem ativos os riscos de atraso da VSL pela janela curta, fragmentação dos dados fora do CRM e abordagem inadequada de contatos prospectados pela automação vigente.
+- A fonte integral cobre 199 blocos de fala de 00:00 a 01:15:30 e substitui a lacuna da transcrição compactada recebida inicialmente.
+- O painel financeiro deve passar a exibir faturamento bruto e líquido, deduções, custos, impostos e taxas e recalcular os retornos global e de tráfego com o investimento total; o recorte discutido reduziu o ROI exibido de 1,86 para aproximadamente 1,44.
+- Pablo assumiu destravar o acesso de Arcindo ao painel, corrigir os indicadores financeiros e obter o registro da cobrança de mídia para aplicar a taxa efetiva citada de 13,83%; não houve prazo explícito.
+- A governança passa a exigir um único dono por tarefa, separado das pessoas envolvidas; Pablo deve ajustar o plano para refletir essa regra.
+- A operação adotará um Plano Geral de Execução anual, organizado por semana e contendo tarefa, início, entrega e responsável, para visualizar carga e gargalos; Pablo assumiu criá-lo com base no modelo de Arcindo.
+- Permanecem ativos os riscos de decisões apoiadas em indicadores financeiros incompletos, bloqueio do acesso de Arcindo, diluição de responsabilidade e sobrecarga de Pablo, que relatou 29 demandas.
+- A transcrição integral cobre 172 blocos de fala de 00:00 a 40:02; o metadado `duration_minutes: 15` do Fathom diverge dessa cobertura, embora o encerramento da conversa esteja presente.
 - A precificação dos workshops foi fechada em três lotes: R$ 347/R$ 447 no lote 0, R$ 447/R$ 547 no lote 1 e R$ 547/R$ 647 no lote 2, respectivamente para individual/combo.
 - O CSV passa a ser testado em R$ 2.497; diante de hesitação, a condição protegida é R$ 1.997, com R$ 500 adicionais somente se o cliente alcançar clareza após três meses.
 - A Formação foi fixada em R$ 6.000 e a Cúpula em R$ 12.000; o combo Alicerce e a mentoria individual continuam sem preço final inequívoco.
@@ -154,6 +169,16 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Thamyris apta a executar ajustes de página pelo fluxo apresentado.
 
 ## 3. Prioridades
+### Atualização de 07/12/2026
+- Colocar a VSL de upsell gravada e editada até quinta-feira.
+- Fechar a régua de nutrição de 21 dias e o playbook comercial de ascensão.
+- Centralizar no Fufunil/CRM o progresso, a qualificação e a passagem comercial dos compradores.
+- Corrigir a automação “deixa para depois” para não abordar contatos prospectados como se tivessem demonstrado busca ativa.
+- Restabelecer o acesso de Arcindo ao painel.
+- Corrigir a leitura financeira do painel antes de usar ROI e investimento como base de decisão.
+- Aplicar a regra de um único dono por tarefa no plano de governança.
+- Construir o PGE anual para visualizar cronograma, carga e gargalos.
+
 1. Aplicar os preços fechados dos workshops e o teste do CSV no documento, nas páginas de vendas e na pipeline, preservando como pendentes o combo Alicerce, a mentoria individual, os order bumps, a regra de cashback e os detalhes técnicos ainda não definidos.
 2. Implantar a cadência mínima de 12 novos criativos por semana e o dashboard de acompanhamento, mantendo ciclos de teste de 72 horas ou até 60% do valor sem venda.
 3. Configurar a ascensão automática no CRM após 21 dias, fechar checklist, responsáveis e dependências e apresentar o novo fluxo à equipe.
@@ -181,6 +206,14 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 25. Regularizar os acessos após a mudança da plataforma identificada como Fwebner.
 
 ## 4. Frentes ativas
+- Funil único: operar Entenda Suas Escolhas como entrada, com order bumps de Energia Infinita e Intimidade Restaurada, VSL de upsell do CSV e progressão para a esteira de maior ticket.
+- Nutrição de 21 dias: Thamyris acompanha e registra progresso e qualificação; Mariane prepara e conduz a oferta comercial posterior do CSV.
+- VSL e transição: Vanessa grava e Lucas edita a VSL até quinta-feira; Thamyris prepara a aula de transição para a próxima semana.
+- CRM como centro de verdade: consolidar no Fufunil os dados hoje distribuídos em planilhas e definir os campos, notas e automações necessários à passagem entre suporte e vendas.
+- Palestras: iniciar a oferta individual de Arcindo por R$ 10 mil e de Vanessa por R$ 15 mil; preço empresarial ainda precisa de definição.
+- Painel financeiro: corrigir faturamento bruto e líquido, deduções, custos, impostos e taxas e recalcular retornos com valores integrais.
+- Governança: substituir múltiplos donos por um único responsável por tarefa, mantendo os demais participantes como envolvidos.
+- PGE: estruturar visão anual por semana com tarefa, início, entrega e responsável para equalizar a carga de trabalho.
 - Precificação e implantação comercial: aplicar os lotes dos workshops, testar o CSV em R$ 2.497 com a condição protegida aprovada e atualizar documento, páginas e pipeline antes da entrada do novo modelo.
 - Conversão da base: Mariane deve retomar os 111 compradores de Entenda Suas Escolhas daqui a cerca de um mês para oferecer workshops e CSV.
 - Teste e produção de criativos: operar ciclos de 72 horas ou até 60% do valor sem venda, com no mínimo 12 criativos semanais; a divisão individual da produção ainda não foi fechada.
@@ -244,6 +277,7 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Migração Hotmart → Fofuna: concluir a migração do conteúdo e cancelar o plano da Hotmart até 15 de maio; o ano do prazo precisa de validação na fonte integral.
 
 ## 5. Responsáveis
+- Pablo Backstage: destravar o acesso de Arcindo ao painel, corrigir os indicadores financeiros, obter o registro da cobrança de mídia, ajustar o plano de governança e criar o PGE anual; prazos não definidos.
 - Mariane Oliveira: atualizar o documento de precificação e enviá-lo ao grupo hoje; realizar o follow-up com os 111 compradores de Entenda Suas Escolhas daqui a cerca de um mês; apoiar Pablo na reestruturação da pipeline.
 - Arcindo Negreiros: atualizar as páginas de vendas com os novos preços; prazo não definido.
 - Pablo Backstage: reestruturar com Mariane a pipeline de vendas perpétuas no CRM; prazo não definido.
@@ -360,6 +394,14 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Thamyris Valentim: enviar prints dos grupos de WhatsApp à Naya para extrair contatos e aplicar tags.
 
 ## 6. Decisões vigentes
+- Operar um funil único com Entenda Suas Escolhas como entrada, Energia Infinita e Intimidade Restaurada como order bumps, VSL de upsell do CSV e progressão posterior para ofertas de maior ticket.
+- Nutrir por até 21 dias quem comprar Entenda Suas Escolhas sem adquirir o CSV, com Thamyris na coleta e registro das informações e Mariane na oferta comercial posterior.
+- Tratar o Fufunil/CRM como centro de verdade da jornada, sem depender de planilhas paralelas para progresso, qualificação e passagem comercial.
+- Autorizar Energia Infinita e Intimidade Restaurada como alternativa quando o CSV não couber no orçamento e conceder cashback posterior na compra do CSV quando a oferta fizer sentido para o caso.
+- Trabalhar palestras individuais de Arcindo por R$ 10 mil e de Vanessa por R$ 15 mil; preço empresarial ainda não definido.
+- Exibir no painel faturamento bruto e líquido, deduções, custos, impostos e taxas e calcular os retornos global e de tráfego com o investimento total.
+- Atribuir um único dono a cada tarefa e registrar separadamente as pessoas envolvidas.
+- Adotar um Plano Geral de Execução anual por semana, com tarefa, data de início, data de entrega e responsável.
 - Adotar o funil de ascensão com anúncios de baixo custo para Entenda Suas Escolhas e progressão para workshops, CSV e ofertas de maior ticket.
 - Precificar os workshops em R$ 347 individual/R$ 447 combo no lote 0, R$ 447/R$ 547 no lote 1 e R$ 547/R$ 647 no lote 2.
 - Testar o CSV em R$ 2.497 e, diante de hesitação, oferecer R$ 1.997 com os R$ 500 restantes devidos somente se o cliente alcançar clareza após três meses.
@@ -503,6 +545,12 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Distribuir 50 mensagens por grupo entre 4/11 e 27/11 conforme a cadência definida na reunião de 26/10/2026.
 
 ## 7. Gargalos
+- A VSL depende de roteiro, gravação e edição em uma janela curta até quinta-feira, com disponibilidade limitada de Vanessa.
+- Dados de progresso e qualificação ainda distribuídos em planilhas podem comprometer a passagem entre Thamyris e Mariane enquanto não forem centralizados no Fufunil.
+- A automação “deixa para depois” usa uma pergunta incompatível com contatos apenas prospectados, que não demonstraram busca ativa.
+- O painel omite ou não confirma integralmente impostos, taxas e custos, produzindo leitura financeira e ROI potencialmente inflados.
+- Arcindo não consegue acessar diretamente o painel para acompanhar e validar a operação.
+- A concentração relatada de 29 demandas com Pablo ainda não está distribuída em uma visão consolidada de capacidade.
 - O modelo de aquisição direta do CSV apresentou CPL de R$ 200 a R$ 300 e permanece economicamente insustentável enquanto o funil de ascensão não estiver operando.
 - A pipeline de vendas perpétuas está desatualizada e não oferece clareza suficiente sobre o progresso dos leads e do funil.
 - A lógica de páginas de obrigado e ofertas diferentes conforme a compra de order bump depende de confirmação técnica na Hotmart.
@@ -585,6 +633,7 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - A limpeza automatizada da planilha pode atingir por engano o documento usado pelo Fufunel, em vez da área exclusiva dos grupos de WhatsApp.
 
 ## 8. Bloqueios
+- O acompanhamento direto de Arcindo está bloqueado até que o acesso ao painel seja restabelecido.
 - A migração dos recebíveis da Hotmart depende da aprovação do comprovante bancário e da liberação da conta Itaú.
 - A migração direta dos recebíveis da Princípia depende de acesso com permissão para alterar a conta ou de intervenção do suporte da plataforma.
 - A escolha das variações de tráfego a manter ou desativar depende da entrada de contatos e do feedback qualitativo de Mariane.
@@ -596,6 +645,8 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - A ausência de integração entre Princípia e Hotmart impede reproduzir o fluxo anterior sem trabalho manual de liberação de acesso e emissão individual de notas fiscais.
 
 ## 9. Indicadores
+- Recorte financeiro discutido em 07/12/2026: receita bruta de R$ 10.723,33, custos totais de R$ 7.418,93 e ROI aproximado de 1,44, contra 1,86 exibido no painel; valores relatados na reunião, sem auditoria independente.
+- Taxa efetiva de mídia citada: 13,83%; aplicação ainda depende do registro da cobrança da Meta.
 - “Live muda” em 01/12/2026: três vendas, aproximadamente R$ 150 em receita e alcance de 10 mil pessoas, conforme relato da reunião; números não auditados.
 - Base a preservar na centralização: cerca de 52 mil oportunidades, além de contatos fora das pipelines; número relatado na reunião, não auditado.
 - Recorte comercial exibido: 222 pessoas marcadas como interessadas e aproximadamente 48 a 50 vendas; a relação entre os números foi discutida e não auditada.
@@ -708,6 +759,23 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Manter como aberta a configuração da integração da Principia com o Full Funnel para acionar a automação de boas-vindas após a venda: o Notion registra o item como `Finalizado`; o resultado técnico não consta na fonte operacional.
 
 ## 12. Próximo passo
+- Formalizar o playbook do funil e fixá-lo na descrição do grupo — Responsável: Pablo Backstage — Prazo: não definido.
+- Consolidar e enviar ao grupo a lista de demandas da reunião — Responsável: Pablo Backstage — Prazo: após a reunião.
+- Agendar a reunião de desenho da régua de 21 dias e da estrutura de dados do CRM — Responsável: Pablo Backstage — Prazo: durante a manhã desta semana.
+- Desenhar as mensagens e o acompanhamento dos primeiros 21 dias — Responsável: Thamyris Valentim — Prazo: não definido.
+- Criar o playbook comercial de ascensão após os 21 dias — Responsável: Mariane Oliveira — Prazo: não definido.
+- Habilitar para Mariane as notificações de vendas em tempo real no Vigia — Responsável: Pablo Backstage — Prazo: não definido.
+- Solicitar e disponibilizar o roteiro curto da VSL — Responsável: Pablo Backstage — Prazo: não definido.
+- Gravar a VSL de upsell — Responsável: Vanessa — Prazo: até quinta-feira.
+- Editar a VSL de upsell — Responsável: Lucas — Prazo: até quinta-feira.
+- Gravar a aula de transição de Entenda Suas Escolhas para o CSV — Responsável: Thamyris Valentim — Prazo: na próxima semana.
+- Produzir ao menos seis novos vídeos de tráfego — Responsável: Lucas — Prazo: semanalmente.
+- Levar ao grupo o problema da mensagem “deixa para depois”, marcar Pablo e Vanessa e propor alternativas de abertura — Responsável: Mariane Oliveira — Prazo: não definido.
+- Desbloquear o acesso de Arcindo ao painel — Responsável: Pablo Backstage — Prazo: não definido.
+- Corrigir o painel para exibir faturamento bruto e líquido, deduções, todos os custos e impostos e os retornos global e de tráfego com valores reais — Responsável: Pablo Backstage — Prazo: não definido.
+- Obter a nota ou o registro da cobrança de mídia para aplicar a taxa efetiva de 13,83% ao investimento de tráfego — Responsável: Pablo Backstage — Prazo: não definido.
+- Ajustar o plano de governança para deixar um único dono por tarefa e separar as pessoas envolvidas — Responsável: Pablo Backstage — Prazo: não definido.
+- Criar o Plano Geral de Execução anual por semana usando o modelo compartilhado por Arcindo — Responsável: Pablo Backstage — Prazo: não definido.
 - Atualizar o documento de precificação e enviá-lo ao grupo — Responsável: Mariane Oliveira — Prazo: hoje.
 - Atualizar as páginas de vendas com os novos preços — Responsável: Arcindo Negreiros — Prazo: não definido.
 - Reestruturar com Mariane a pipeline de vendas perpétuas no CRM — Responsável: Pablo Backstage — Prazo: não definido.
@@ -914,6 +982,8 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Transferir os recursos do Inter para o Itaú, preservando cerca de R$ 4 mil no Inter — Responsável: Arcindo Negreiros — Prazo: amanhã de manhã, conforme reunião de 18/11/2026.
 
 ## 13. Próxima decisão
+- Definir a precificação das palestras para empresas.
+- Definir a data exata para aprofundar a nova estrutura; os dias 15 e 16 foram discutidos sem escolha inequívoca.
 - Definir o preço do combo Alicerce após os testes do CSV.
 - Fechar o preço da mentoria individual, cuja faixa discutida ainda não constitui decisão final.
 - Validar, após os próximos ciclos, quais criativos entram na campanha principal e quais devem ser substituídos.
@@ -947,6 +1017,8 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Definir, após o primeiro lote, quais abordagens de mensagem devem continuar ou ser alteradas em cada grupo de WhatsApp.
 
 ## Fontes vigentes
+- [[03-Reunioes/2026/12/2026-12-07--funil-unico-nutricao-vsl-realizando-potenciais|Funil único, nutrição e VSL — Realizando Potenciais — 07/12/2026]] · [[03-Reunioes/2026/12/2026-12-07--funil-unico-nutricao-vsl-realizando-potenciais--transcricao-completa|transcrição completa — 199 blocos, 00:00–01:15:30]] · Fathom: https://fathom.video/share/co_UvmCvU-XBvWf7Ac_DLhGSzcYMabb1
+- [[03-Reunioes/2026/12/2026-12-07--painel-governanca-pge-realizando-potenciais|Painel, governança e PGE — Realizando Potenciais — 07/12/2026]] · [[03-Reunioes/2026/12/2026-12-07--painel-governanca-pge-realizando-potenciais--transcricao-completa|transcrição completa — 172 blocos, 00:00–40:02]] · Fathom: https://fathom.video/share/xH4Z641y_PBWiihXuJVfGq4MXsdBnnzU
 - [[03-Reunioes/2026/12/2026-12-04--precificacao-esteira-demandas-realizando-potenciais|Precificação da esteira e demandas — Realizando Potenciais — 04/12/2026]] · transcrição compactada recebida · Fathom: https://fathom.video/share/rzkih_s4Qwuzeyjsf8T8cytUR97rNyNG
 - [[03-Reunioes/2026/12/2026-12-03--funil-ascensao-precificacao-realizando-potenciais|Funil, ascensão e precificação — Realizando Potenciais — 03/12/2026]] · [[03-Reunioes/2026/12/2026-12-03--funil-ascensao-precificacao-realizando-potenciais--transcricao-completa|transcrição completa — 143 segmentos, 0:07–42:41]] · Fathom: https://fathom.video/share/1oC9Go-1ksxyPrsMpi1D4Uih7sYnmQP-
 - [[03-Reunioes/2026/12/2026-12-02--estrategia-criativos-jornada-comercial-realizando-potenciais|Estratégia de criativos e jornada comercial — Realizando Potenciais — 02/12/2026]] · Fathom: https://fathom.video/share/gLzXeaBU1WrUEbzBb_Eg76PbXofsFAz2

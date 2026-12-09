@@ -21,10 +21,11 @@ Cliente da Simplifique.
 - [[01-Clientes/Einerd/Historico-de-Clareza/EDC-13-EIN-2026-08-22|Estado de Clareza — 22/08/2026]]
 
 > [!note] Estado atual
-> A auditoria geral da jornada de compra e do produto do YouTube Dark foi aberta em 01/12, com mapeamento no Monday, compras de teste, abandonos de carrinho, coleta de prints e revisão das comunicações e da área de membros. O acesso pendente e o cupom condicionam a etapa de compra; as frentes de automação, fichas, Sincra, taxonomia e materiais para afiliados continuam vigentes.
+> A Onda 1 prioriza recuperação de carrinho, acesso/onboarding e nutrição pós-compra. O novo formato será testado em YouTube Dark Games e G7F antes da replicação; e-mails duplicados deverão ser eliminados, enquanto a auditoria das aulas e da jornada continua vigente.
 
 ### Reunião mais recente
 
+- [[03-Reunioes/2026/12/2026-12-08--fluxos-comunicacao-auditoria-produto-einerd|08/12/2026 — Fluxos de comunicação e auditoria de produto]] · [[03-Reunioes/2026/12/2026-12-08--fluxos-comunicacao-auditoria-produto-einerd--transcricao-completa|transcrição completa — call 929468149]].
 - [[03-Reunioes/2026/12/2026-12-07--nomenclatura-g7f-jornada-cliente-einerd|07/12/2026 — Nomenclatura G7F e continuidade da jornada do cliente]].
 - [[03-Reunioes/2026/12/2026-12-04--checkout-google-ads-remessa-ano-novo-einerd|04/12/2026 — Checkout, Google Ads e remessa Ano Novo]].
 - [[03-Reunioes/2026/12/2026-12-01--auditoria-jornada-youtube-dark-einerd|01/12/2026 — Auditoria da jornada do YouTube Dark]].

@@ -23,6 +23,8 @@ Fathom / transcrição recebida
 
 ## Registros recentes
 
+- [[03-Reunioes/2026/12/2026-12-08--fluxos-comunicacao-auditoria-produto-einerd|08/12/2026 — Fluxos de comunicação e auditoria de produto — Ei Nerd]] · [[03-Reunioes/2026/12/2026-12-08--fluxos-comunicacao-auditoria-produto-einerd--transcricao-completa|transcrição completa — call 929468149]]
+- [[03-Reunioes/2026/12/2026-12-08--performance-funis-criativos-backstage|08/12/2026 — Performance dos funis e criativos — Backstage]]
 - [[03-Reunioes/2026/12/2026-12-07--funil-unico-nutricao-vsl-realizando-potenciais|07/12/2026 — Funil único, nutrição e VSL — Realizando Potenciais]] · [[03-Reunioes/2026/12/2026-12-07--funil-unico-nutricao-vsl-realizando-potenciais--transcricao-completa|transcrição completa — call 927812842]]
 - [[03-Reunioes/2026/12/2026-12-07--painel-governanca-pge-realizando-potenciais|07/12/2026 — Painel, governança e PGE — Realizando Potenciais]] · [[03-Reunioes/2026/12/2026-12-07--painel-governanca-pge-realizando-potenciais--transcricao-completa|transcrição completa — call 927762548]]
 - [[03-Reunioes/2026/12/2026-12-07--nomenclatura-g7f-jornada-cliente-einerd|07/12/2026 — Nomenclatura G7F e continuidade da jornada do cliente — Ei Nerd]]

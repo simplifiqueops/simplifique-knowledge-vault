@@ -3,20 +3,20 @@ type: estado-de-clareza-canonico
 status: active
 cliente: "Ei Nerd"
 projeto: "Operação de Audiovisual"
-atualizado_em: 2026-12-07T17:39:01Z
-ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-07--nomenclatura-g7f-jornada-cliente-einerd]]"
-fonte_atualizacao: "Reunião de 07/12/2026 — nomenclatura G7F e continuidade da jornada do cliente"
-confianca: "moderada para os itens citados; a transcrição recebida foi compactada e contém apenas o início e o encerramento"
+atualizado_em: 2026-12-08T18:48:05Z
+ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-08--fluxos-comunicacao-auditoria-produto-einerd]]"
+fonte_atualizacao: "Reunião de 08/12/2026 — fluxos de comunicação e auditoria de produto"
+confianca: "alta para os trechos citados; transcrição completa do Fathom recuperada, com cobertura de 00:00 a 32:55 de uma chamada de 33 minutos"
 canonical: true
 ---
 
 # Estado de Clareza Atual — Ei Nerd
 
 ## Delta da última atualização
-- Mudanças confirmadas: a decisão vigente de renomear VVSA para G7F passou a explicitar aplicação de ponta a ponta em criativos, páginas, VSLs e estrutura de pastas no Google Drive; Marcel assumiu atualizar a documentação no quadro `Central` e Hallefy informou que atualizaria a página com o slug G7F e a encaminharia ao Magnum.
-- Confirmações sem mudança: a auditoria da jornada do YouTube Dark e as demais prioridades e frentes de Audiovisual permanecem vigentes; as 52 demandas visíveis e as 8 decisões pendentes não foram alteradas, pois os novos compromissos confirmados pertencem à operação mais ampla de produto e funil e não acrescentam responsabilidade a Pablo.
-- Conflitos/lacunas: a transcrição recebida contém apenas o início e o encerramento; prioridades de campanhas, upsell e novo modelo de funil aparecem somente no resumo automático ou em trechos omitidos e não foram promovidas ao EDC.
-- Fonte: [[03-Reunioes/2026/12/2026-12-07--nomenclatura-g7f-jornada-cliente-einerd|Nomenclatura G7F e continuidade da jornada do cliente — Ei Nerd — 07/12/2026]].
+- Mudanças confirmadas: a Onda 1 passou a priorizar os fluxos de recuperação de carrinho, acesso/onboarding e nutrição pós-compra; o novo formato de recuperação será testado em YouTube Dark Games e G7F antes da replicação; e a comunicação de acesso deverá eliminar duplicidades e usar um único remetente do TubeClub com identificação do produto comprado.
+- Confirmações sem mudança: a auditoria da jornada e das aulas permanece vigente; Pablo continuará a revisão da plataforma, agora com registro explícito de lacunas, pontos de confusão e rupturas de expectativa.
+- Conflitos/lacunas: a divisão técnica definitiva entre plataforma TubeClub, GHL e WhatsApp e os responsáveis por todas as configurações ainda não foram fechados; a W6 está desativada por problema no WhatsApp e precisará ser recalibrada quando os fluxos mudarem.
+- Fonte: [[03-Reunioes/2026/12/2026-12-08--fluxos-comunicacao-auditoria-produto-einerd|Fluxos de comunicação e auditoria de produto — Ei Nerd — 08/12/2026]].
 
 ## 1. Objetivo atual
 Centralizar e tornar rastreável a operação de Audiovisual, com visão consolidada de demandas, editores, cursos, links, ativos e pendências, sem transformar toda a inteligência de marketing do Ei Nerd em backlog de Pablo.
@@ -28,17 +28,19 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 - Aprendizados de YouTube Dark registrados na base de inteligência.
 
 ## 3. Prioridades
-1. Executar a auditoria geral da jornada de compra e do produto do YouTube Dark e registrar o mapa no Monday.
-2. Ajustar a VSL e os anúncios do Lead 2 com IA, instruções inequívocas e revisão humana.
-3. Corrigir o preço do downsell semestral do TubeClub na VSL e ajustar as copies de YouTube Dark e TubeClub.
-4. Concluir as fichas e a estrutura padronizada por produto no Google Drive, atualizar os links no Monday e alimentar o Sincra.
-5. Preservar o histórico e consolidar o Monday, começando pelo arquivamento de `Operação infoproduto` e pela migração de TBC-BF e Y.TD para `Produto`.
-6. Replicar no quadro `Infoprodutos` a automação demonstrada por Hallefy e validar o roteamento Fábrica–Monday até o Magnum.
-7. Conectar a visão do painel audiovisual ao Daily.
-8. Estudar o curso de YouTube Dark e extrair aprendizados estratégicos.
-9. Atualizar o SLA de edição e alinhá-lo com Hallefy.
+1. Implementar a Onda 1 de comunicação com três fluxos: recuperação de carrinho, acesso/onboarding e nutrição pós-compra.
+2. Executar a auditoria geral da jornada de compra e do produto do YouTube Dark, revisar as aulas e registrar o mapa no Monday.
+3. Ajustar a VSL e os anúncios do Lead 2 com IA, instruções inequívocas e revisão humana.
+4. Corrigir o preço do downsell semestral do TubeClub na VSL e ajustar as copies de YouTube Dark e TubeClub.
+5. Concluir as fichas e a estrutura padronizada por produto no Google Drive, atualizar os links no Monday e alimentar o Sincra.
+6. Preservar o histórico e consolidar o Monday, começando pelo arquivamento de `Operação infoproduto` e pela migração de TBC-BF e Y.TD para `Produto`.
+7. Replicar no quadro `Infoprodutos` a automação demonstrada por Hallefy e validar o roteamento Fábrica–Monday até o Magnum.
+8. Conectar a visão do painel audiovisual ao Daily.
+9. Estudar o curso de YouTube Dark e extrair aprendizados estratégicos.
+10. Atualizar o SLA de edição e alinhá-lo com Hallefy.
 
 ## 4. Frentes ativas
+- Comunicação da jornada: Onda 1 com recuperação de carrinho, acesso/onboarding e nutrição pós-compra. O novo formato de recuperação será testado em YouTube Dark Games e G7F; a replicação como padrão depende da validação do teste. A comunicação de acesso deverá eliminar mensagens duplicadas e usar um único remetente do TubeClub com identificação do produto comprado.
 - Auditoria da experiência do usuário: Pablo e Marcel executarão uma auditoria geral da jornada de compra e do produto do YouTube Dark, cobrindo páginas, checkouts, compras e abandonos de carrinho, comunicações e área de membros; Marcel mapeará a auditoria no Monday e coletará as evidências visuais.
 - Gestão do fluxo audiovisual: Hallefy Moraes iniciou o onboarding como gerente de projeto; Pablo mantém a operação vigente no Monday e atualizará o SLA para compartilhamento com Hallefy.
 - Black Friday e copies: manter a VSL atual do TubeClub com nove treinamentos durante a campanha; corrigir o downsell semestral para R$497; retirar o downsell de YouTube Dark do fluxo atual; explicitar o acesso anual do YouTube Dark e a renovação automática do TubeClub.
@@ -54,15 +56,18 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 - Estrutura operacional: Marcel disponibilizará no Google Drive as fichas com hiperlinks para os ativos; Hallefy usará esse material para alimentar o Sincra e migrar os projetos ativos do TubeClub. O acompanhamento de remessas e funis será organizado no Monday por Kanban, tags e status; Hallefy replicará o encaminhamento ao Magnum após o sinal de Marcel sem retirar o responsável original. Marcel concedeu acesso integral ao quadro `Infoprodutos`, mas a replicação e a validação no ambiente operacional continuam pendentes.
 
 ## 5. Responsáveis
-- Pablo: operação e revisão audiovisual, atualização e compartilhamento do SLA, envio do padrão de nomenclatura a Hallefy, painel audiovisual, integração com o Daily, estudo do curso de YouTube Dark, levantamento da internacionalização, desenho do pipeline de produção por IA e checklist de copy; reconciliará seu inventário do Monday, conferirá a aderência do Sincra ao processo audiovisual, arquivará `Operação infoproduto` e migrará TBC-BF e Y.TD para `Produto`; avisará Marcel quando o acesso pendente chegar e participará das compras de teste com cupom; conferência da edição brasileira e aviso a Daniel constam como finalizados no Notion.
-- Hallefy Moraes: gerente de projeto em onboarding; reconciliará seu inventário do Monday, replicará no quadro `Infoprodutos` a automação demonstrada, alimentará o Sincra com as fichas recebidas, migrará os projetos ativos do TubeClub e deverá contatar membros da equipe para alinhar a organização das demandas.
-- Marcel: criar e enviar o acesso de Pablo, verificar a sincronização entre plataforma e Monday, concluir e subir no Google Drive as fichas dos produtos com hiperlinks para os ativos, centralizar aulas, testar a edição do Cash Call, retirar acessos da ferramenta de IA de vídeo, enviar documentos de copy e planejar o onboarding; na auditoria do YouTube Dark, preparará o cupom, coletará prints, mapeará a jornada no Monday e participará das compras e abandonos de carrinho; prazos não definidos.
+- Pablo: operação e revisão audiovisual, atualização e compartilhamento do SLA, envio do padrão de nomenclatura a Hallefy, painel audiovisual, integração com o Daily, estudo do curso de YouTube Dark, revisão das aulas e registro de lacunas e pontos de confusão, conferência dos bônus e e-mails com a ficha do produto, levantamento da internacionalização, desenho do pipeline de produção por IA e checklist de copy; reconciliará seu inventário do Monday, conferirá a aderência do Sincra ao processo audiovisual, arquivará `Operação infoproduto` e migrará TBC-BF e Y.TD para `Produto`; avisará Marcel quando o acesso pendente chegar e participará das compras de teste com cupom; conferência da edição brasileira e aviso a Daniel constam como finalizados no Notion.
+- Hallefy Moraes: gerente de projeto em onboarding; incluirá o novo formato de recuperação no briefing de YouTube Dark Games e G7F; reconciliará seu inventário do Monday, replicará no quadro `Infoprodutos` a automação demonstrada, alimentará o Sincra com as fichas recebidas, migrará os projetos ativos do TubeClub e deverá contatar membros da equipe para alinhar a organização das demandas.
+- Marcel: criar e enviar o acesso de Pablo, verificar a sincronização entre plataforma e Monday, concluir e subir no Google Drive as fichas dos produtos com hiperlinks para os ativos, centralizar aulas, testar a edição do Cash Call, retirar acessos da ferramenta de IA de vídeo, enviar documentos de copy e planejar o onboarding; na auditoria do YouTube Dark, preparará o cupom, coletará prints, mapeará a jornada no Monday, participará das compras e abandonos de carrinho, capturará um print do fluxo vigente de e-mails, compartilhará o feedback do suporte e incluirá o suporte na próxima reunião; prazos não definidos.
 - Arthur: levantar métricas de acesso inicial e consumo de aulas pelos alunos; prazo não definido.
 - Carla: governança das tasks e pastas do Monday conforme decisões anteriores.
 - Editores e demais responsáveis: execução das entregas registradas no Monday e na planilha; responsabilidades individuais dependem da reconciliação operacional.
 - Kayke Rocker: adicionar a legenda de instruções aos documentos de edição da VSL e dos anúncios do Lead 2; prazo não definido.
 
 ## 6. Decisões vigentes
+- A Onda 1 priorizará três fluxos de comunicação: recuperação de carrinho, acesso/onboarding e nutrição pós-compra.
+- O novo formato de recuperação de carrinho será testado em YouTube Dark Games e G7F antes de ser replicado como padrão.
+- A comunicação de acesso eliminará e-mails duplicados e usará um único remetente do TubeClub, identificando o produto comprado no assunto e no corpo.
 - Realizar uma auditoria geral da jornada de compra e do produto do YouTube Dark, incluindo páginas, checkouts, comunicações e área de membros, com mapeamento no Monday.
 - Retirar o downsell de YouTube Dark do fluxo atual da Black Friday e utilizá-lo no funil do Fórmula após a recusa do upsell de TubeClub.
 - Fixar em R$497 o downsell de seis meses do TubeClub e manter em R$397 o upsell “Mais um Ano”.
@@ -89,6 +94,8 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 - O acompanhamento de testes de remessas e funis no Monday usará visualização Kanban, tags e status, e a produção será considerada concluída somente quando o material estiver no ar.
 
 ## 7. Gargalos
+- E-mails de acesso duplicados, enviados por remetentes diferentes e com informações divergentes, confundem a identificação do produto e quebram a continuidade do onboarding.
+- Os três fluxos da Onda 1 ainda não têm responsáveis definidos para todas as configurações e tarefas.
 - O primeiro e-mail de acesso é genérico e não contextualiza o TubeClub, quebrando a continuidade da comunicação e aumentando o risco de confusão e reembolso.
 - A VSL do downsell semestral do TubeClub pode continuar exibindo R$597 até a correção para R$497.
 - A copy do YouTube Dark não informa o acesso anual, e a copy do TubeClub não explicita a renovação automática.
@@ -118,6 +125,7 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 - A campanha de bônus da Rochinger permanece com alcance limitado aos acessos da plataforma enquanto o e-mail não for enviado; o pop-up termina em 17/11/2026.
 
 ## 8. Bloqueios
+- A W6 está desativada por problema no WhatsApp; quando voltar, dependerá de atualização das mensagens e promessas para refletir os novos fluxos de onboarding.
 - As compras de teste com cupom dependem do recebimento do acesso pendente às páginas; a identidade do responsável pelo envio não pôde ser normalizada com segurança na transcrição compactada.
 - Materiais de imagem com IA dependem do envio das copies.
 - Algumas revisões audiovisuais dependem de materiais ou liberações de terceiros registrados no Monday.
@@ -163,6 +171,15 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 - Tratar a falta de acesso de Hallefy ao quadro `Infoprodutos` como bloqueio vigente: Marcel concedeu acesso integral durante a reunião de 16/11/2026.
 
 ## 12. Próximo passo
+- Incluir o novo formato de recuperação de carrinho no briefing de YouTube Dark Games e G7F — Responsável: Hallefy Moraes — Prazo: não definido.
+- Capturar um print do fluxo vigente de cinco e-mails — Responsável: Marcel Rodrigues — Prazo: não definido.
+- Atualizar o documento da auditoria com o fluxo vigente — Responsável: não definido — Prazo: não definido.
+- Gerar o documento-padrão do fluxo de recuperação após a validação do teste — Responsável: não definido — Prazo: não definido.
+- Conferir os bônus e o conteúdo dos e-mails com a ficha do produto — Responsável: Pablo — Prazo: não definido.
+- Enviar ao grupo de produto o print com o feedback do suporte — Responsável: Marcel Rodrigues — Prazo: não definido.
+- Incluir o time de suporte na próxima reunião de produto — Responsável: Marcel Rodrigues — Prazo: não definido.
+- Transformar os três fluxos da Onda 1 em tarefas no Monday — Responsável: não definido — Prazo: não definido.
+- Atualizar a W6 quando houver mudanças nos fluxos e nas mensagens de onboarding — Responsável: não definido — Prazo: não definido.
 - Corrigir para R$497 o preço do downsell semestral do TubeClub na VSL usando IA — Responsável: Hallefy Moraes — Prazo: não definido.
 - Atualizar a copy do YouTube Dark e regravar a oferta para informar o acesso anual — Responsável: não definido — Prazo: não definido.
 - Explicitar a renovação automática nas copies do TubeClub — Responsável: não definido — Prazo: não definido.
@@ -176,7 +193,7 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 - Concluir e subir no Google Drive as fichas de todos os produtos com aulas, resumos, resultados esperados e hiperlinks para os materiais brutos, editados e demais ativos — Responsável: Marcel Rodrigues — Prazo: não definido.
 - Verificar a sincronização de tarefas e status entre a plataforma e o Monday — Responsável: Marcel Rodrigues — Prazo: não definido.
 - Conectar os dados relevantes do painel audiovisual ao Daily — Responsável: Pablo — Prazo: não definido — Status no Notion: Em progresso — Dependência: estrutura mínima do painel validada.
-- Estudar o curso de YouTube Dark, mapear os pontos relevantes e registrar o aprendizado estratégico — Responsável: Pablo — Prazo: não definido — Critério de conclusão: mapa de estratégia, operação, monetização, métricas e aplicações possíveis registrado na base de inteligência.
+- Estudar o curso de YouTube Dark, assistir às aulas da plataforma e registrar pontos relevantes, lacunas, pontos de confusão e rupturas de expectativa — Responsável: Pablo — Prazo: não definido — Critério de conclusão: mapa de estratégia, operação, monetização, métricas, lacunas e aplicações possíveis registrado na base de inteligência.
 - Gravar aulas curtas de quick win para o checklist inicial do aluno — Responsável: Marcel Rodrigues — Prazo: não definido.
 - Remover com IA, em uma segunda etapa, promessas de aulas futuras presentes nos materiais — Responsável: Marcel Rodrigues — Prazo: não definido.
 - Criar o banco de ativos visuais, efeitos sonoros e templates de formatos audiovisuais — Responsável: Marcel Rodrigues — Prazo: não definido.
@@ -217,6 +234,8 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 - Realizar compras de teste e abandonos de carrinho nas páginas para mapear a experiência e as comunicações — Responsável: Pablo e Marcel Einerd — Prazo: não definido — Dependências: acesso às páginas e cupom de teste.
 
 ## 13. Próxima decisão
+- Definir qual sistema e qual responsável governarão cada um dos três fluxos da Onda 1.
+- Confirmar a reativação da W6 e o protocolo de atualização das mensagens quando os fluxos mudarem.
 - Definir quais dados do painel audiovisual entram no Daily e com qual frequência de atualização.
 - Validar a primeira versão da plataforma após o acesso de Pablo e definir quais ajustes entram no escopo imediato.
 - Validar a primeira implementação do onboarding e os critérios de conclusão dos checklists.
@@ -234,6 +253,7 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 5. **Daily:** visão executiva das pendências e exceções relevantes.
 
 ## Fontes vigentes
+- [[03-Reunioes/2026/12/2026-12-08--fluxos-comunicacao-auditoria-produto-einerd|Fluxos de comunicação e auditoria de produto — Ei Nerd — 08/12/2026]] — priorizou a Onda 1 de recuperação, acesso/onboarding e nutrição; definiu o teste em YouTube Dark Games e G7F, a eliminação de e-mails duplicados e a continuidade da auditoria das aulas.
 - [[03-Reunioes/2026/12/2026-12-07--nomenclatura-g7f-jornada-cliente-einerd|Nomenclatura G7F e continuidade da jornada do cliente — Ei Nerd — 07/12/2026]] — ampliou a aplicação da nomenclatura G7F para criativos, páginas, VSLs e estrutura de pastas no Google Drive; não acrescentou responsabilidade confirmada para Pablo.
 - [[03-Reunioes/2026/12/2026-12-04--checkout-google-ads-remessa-ano-novo-einerd|Checkout, Google Ads e remessa Ano Novo — Ei Nerd — 04/12/2026]] — processada sem mudança material nas dimensões canônicas de Audiovisual; priorizou a remessa “Ano Novo, Vida Nova”, o ajuste do Google Ads e o teste da remessa antes da nova página, sem nova responsabilidade para Pablo.
 - [[03-Reunioes/2026/12/2026-12-01--auditoria-jornada-youtube-dark-einerd|Auditoria da jornada do YouTube Dark — Ei Nerd — 01/12/2026]] — abriu a auditoria geral da jornada de compra e do produto, com mapeamento no Monday, compras de teste, coleta de prints e risco ativo na comunicação do primeiro acesso ao TubeClub.

@@ -3,20 +3,20 @@ type: estado-de-clareza-canonico
 status: active
 cliente: "Ei Nerd"
 projeto: "Operação de Audiovisual"
-atualizado_em: 2026-12-08T18:48:05Z
-ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-08--fluxos-comunicacao-auditoria-produto-einerd]]"
-fonte_atualizacao: "Reunião de 08/12/2026 — fluxos de comunicação e auditoria de produto"
-confianca: "alta para os trechos citados; transcrição completa do Fathom recuperada, com cobertura de 00:00 a 32:55 de uma chamada de 33 minutos"
+atualizado_em: 2026-12-09T17:34:28Z
+ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-09--arquitetura-produtos-funis-einerd]]"
+fonte_atualizacao: "Reunião de 09/12/2026 — arquitetura de produtos, funis e contingência de anúncios"
+confianca: "alta para os trechos citados; transcrição completa do Fathom recuperada, com cobertura de 00:54 a 1:13:34 de uma chamada indicada como de 74 minutos"
 canonical: true
 ---
 
 # Estado de Clareza Atual — Ei Nerd
 
 ## Delta da última atualização
-- Mudanças confirmadas: a Onda 1 passou a priorizar os fluxos de recuperação de carrinho, acesso/onboarding e nutrição pós-compra; o novo formato de recuperação será testado em YouTube Dark Games e G7F antes da replicação; e a comunicação de acesso deverá eliminar duplicidades e usar um único remetente do TubeClub com identificação do produto comprado.
-- Confirmações sem mudança: a auditoria da jornada e das aulas permanece vigente; Pablo continuará a revisão da plataforma, agora com registro explícito de lacunas, pontos de confusão e rupturas de expectativa.
-- Conflitos/lacunas: a divisão técnica definitiva entre plataforma TubeClub, GHL e WhatsApp e os responsáveis por todas as configurações ainda não foram fechados; a W6 está desativada por problema no WhatsApp e precisará ser recalibrada quando os fluxos mudarem.
-- Fonte: [[03-Reunioes/2026/12/2026-12-08--fluxos-comunicacao-auditoria-produto-einerd|Fluxos de comunicação e auditoria de produto — Ei Nerd — 08/12/2026]].
+- Mudanças confirmadas: a conta do Google Ads foi suspensa por suposta falsificação de identidade de figura pública; a R42 sofreu bloqueios parciais e o anúncio R16H1C4 permaneceu bloqueado de forma permanente, com revisões e testes alternativos em andamento.
+- Confirmações sem mudança: a direção de onboarding por vitória rápida foi reforçada para os primeiros 25% do YouTube Dark; ideias de agentes, gerador de canal, programa de afiliados e extensão universitária permanecem fora do backlog canônico de Audiovisual; nenhuma nova responsabilidade de Pablo foi confirmada.
+- Conflitos/lacunas: a oferta low-ticket dos novos funis ainda não foi fechada; o contato responsável pela reversão no Google aparece como Bruno e Isabela; a reunião às 14h a partir de segunda-feira ainda depende da conferência da disponibilidade de Mara.
+- Fonte: [[03-Reunioes/2026/12/2026-12-09--arquitetura-produtos-funis-einerd|Arquitetura de produtos, funis e contingência de anúncios — Ei Nerd — 09/12/2026]].
 
 ## 1. Objetivo atual
 Centralizar e tornar rastreável a operação de Audiovisual, com visão consolidada de demandas, editores, cursos, links, ativos e pendências, sem transformar toda a inteligência de marketing do Ei Nerd em backlog de Pablo.
@@ -125,7 +125,9 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 - A campanha de bônus da Rochinger permanece com alcance limitado aos acessos da plataforma enquanto o e-mail não for enviado; o pop-up termina em 17/11/2026.
 
 ## 8. Bloqueios
-- A W6 está desativada por problema no WhatsApp; quando voltar, dependerá de atualização das mensagens e promessas para refletir os novos fluxos de onboarding.
+- A conta do Google Ads está suspensa por suposta falsificação de identidade de figura pública; a retomada depende da reversão conduzida com o contato do Google.
+- A R42 sofreu bloqueios parciais e o anúncio R16H1C4 permaneceu bloqueado permanentemente; os testes dependem das revisões ou da substituição por criativos alternativos.
+- A W6 está desativada por problema no WhatsApp, comprometendo onboarding, recuperação e a operação do webinar; quando voltar, dependerá de atualização das mensagens e promessas para refletir os novos fluxos de onboarding.
 - As compras de teste com cupom dependem do recebimento do acesso pendente às páginas; a identidade do responsável pelo envio não pôde ser normalizada com segurança na transcrição compactada.
 - Materiais de imagem com IA dependem do envio das copies.
 - Algumas revisões audiovisuais dependem de materiais ou liberações de terceiros registrados no Monday.
@@ -253,6 +255,7 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 5. **Daily:** visão executiva das pendências e exceções relevantes.
 
 ## Fontes vigentes
+- [[03-Reunioes/2026/12/2026-12-09--arquitetura-produtos-funis-einerd|Arquitetura de produtos, funis e contingência de anúncios — Ei Nerd — 09/12/2026]] — confirmou o YouTube Dark como front-end, reforçou a vitória rápida nos primeiros 25% e registrou a suspensão do Google Ads e os bloqueios da R42 e do R16H1C4, sem nova responsabilidade para Pablo.
 - [[03-Reunioes/2026/12/2026-12-08--fluxos-comunicacao-auditoria-produto-einerd|Fluxos de comunicação e auditoria de produto — Ei Nerd — 08/12/2026]] — priorizou a Onda 1 de recuperação, acesso/onboarding e nutrição; definiu o teste em YouTube Dark Games e G7F, a eliminação de e-mails duplicados e a continuidade da auditoria das aulas.
 - [[03-Reunioes/2026/12/2026-12-07--nomenclatura-g7f-jornada-cliente-einerd|Nomenclatura G7F e continuidade da jornada do cliente — Ei Nerd — 07/12/2026]] — ampliou a aplicação da nomenclatura G7F para criativos, páginas, VSLs e estrutura de pastas no Google Drive; não acrescentou responsabilidade confirmada para Pablo.
 - [[03-Reunioes/2026/12/2026-12-04--checkout-google-ads-remessa-ano-novo-einerd|Checkout, Google Ads e remessa Ano Novo — Ei Nerd — 04/12/2026]] — processada sem mudança material nas dimensões canônicas de Audiovisual; priorizou a remessa “Ano Novo, Vida Nova”, o ajuste do Google Ads e o teste da remessa antes da nova página, sem nova responsabilidade para Pablo.

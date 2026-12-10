@@ -23,6 +23,9 @@ Fathom / transcrição recebida
 
 ## Registros recentes
 
+- [[03-Reunioes/2026/12/2026-12-09--fluxo-edicao-ia-backstage|09/12/2026 — Fluxo de edição audiovisual com IA — Backstage]] · [[03-Reunioes/2026/12/2026-12-09--fluxo-edicao-ia-backstage--transcricao-completa|transcrição completa — call 931126899]]
+- [[03-Reunioes/2026/12/2026-12-09--arquitetura-produtos-funis-einerd|09/12/2026 — Arquitetura de produtos, funis e contingência de anúncios — Ei Nerd]] · [[03-Reunioes/2026/12/2026-12-09--arquitetura-produtos-funis-einerd--transcricao-completa|transcrição completa — call 930971862]]
+- [[03-Reunioes/2026/12/2026-12-09--pipeline-onboarding-precificacao-realizando-potenciais|09/12/2026 — Pipeline unificado, onboarding e precificação — Realizando Potenciais]] · [[03-Reunioes/2026/12/2026-12-09--pipeline-onboarding-precificacao-realizando-potenciais--transcricao-completa|transcrição completa — call 930873347]]
 - [[03-Reunioes/2026/12/2026-12-08--fluxos-comunicacao-auditoria-produto-einerd|08/12/2026 — Fluxos de comunicação e auditoria de produto — Ei Nerd]] · [[03-Reunioes/2026/12/2026-12-08--fluxos-comunicacao-auditoria-produto-einerd--transcricao-completa|transcrição completa — call 929468149]]
 - [[03-Reunioes/2026/12/2026-12-08--performance-funis-criativos-backstage|08/12/2026 — Performance dos funis e criativos — Backstage]]
 - [[03-Reunioes/2026/12/2026-12-07--funil-unico-nutricao-vsl-realizando-potenciais|07/12/2026 — Funil único, nutrição e VSL — Realizando Potenciais]] · [[03-Reunioes/2026/12/2026-12-07--funil-unico-nutricao-vsl-realizando-potenciais--transcricao-completa|transcrição completa — call 927812842]]

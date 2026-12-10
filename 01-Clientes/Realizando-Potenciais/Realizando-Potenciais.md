@@ -19,6 +19,7 @@ Cliente ativo da Simplifique. Este documento é o índice canônico da estrutura
 
 ## Reunião mais recente processada
 
+- [[03-Reunioes/2026/12/2026-12-09--pipeline-onboarding-precificacao-realizando-potenciais|09/12/2026 — Pipeline unificado, onboarding e precificação]] · [[03-Reunioes/2026/12/2026-12-09--pipeline-onboarding-precificacao-realizando-potenciais--transcricao-completa|transcrição completa — call 930873347 — 133 blocos]]
 - [[03-Reunioes/2026/12/2026-12-07--funil-unico-nutricao-vsl-realizando-potenciais|07/12/2026 — Funil único, nutrição e VSL]] · [[03-Reunioes/2026/12/2026-12-07--funil-unico-nutricao-vsl-realizando-potenciais--transcricao-completa|transcrição completa — 199 blocos]]
 - [[03-Reunioes/2026/12/2026-12-07--painel-governanca-pge-realizando-potenciais|07/12/2026 — Painel, governança e PGE]] · [[03-Reunioes/2026/12/2026-12-07--painel-governanca-pge-realizando-potenciais--transcricao-completa|transcrição completa — 172 blocos]]
 - [[03-Reunioes/2026/12/2026-12-04--precificacao-esteira-demandas-realizando-potenciais|04/12/2026 — Precificação da esteira e demandas]]

@@ -3,17 +3,24 @@ type: estado-de-clareza-canonico
 status: active
 cliente: "Realizando Potenciais"
 projeto: "Operação comercial, funis e Naia"
-atualizado_em: 2026-12-07T19:17:34Z
-ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-07--funil-unico-nutricao-vsl-realizando-potenciais]]"
-fonte_atualizacao: "https://fathom.video/share/co_UvmCvU-XBvWf7Ac_DLhGSzcYMabb1"
+atualizado_em: 2026-12-09T15:50:03Z
+ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-09--pipeline-onboarding-precificacao-realizando-potenciais]]"
+fonte_atualizacao: "https://fathom.video/share/gsZRMF547LEyTeNsi_3TfL5FiEE6XidN"
 fonte_complementar: "Fechamento diário Notion → EDC — 2026-11-25; Fechamento diário Notion → EDC — 2026-11-23; [[03-Reunioes/2026/11/2026-11-13--estrategia-vendas-alicerce-realizando-potenciais]]; [[03-Reunioes/2026/11/2026-11-09--fechamento-executivo-meta-bf26-realizando-potenciais--892417486]]; [[03-Reunioes/2026/11/2026-11-02--fechamento-executivo-meta-bf26-realizando-potenciais--885873603]]; [[03-Reunioes/2026/11/2026-11-02--contratacao-onboarding-lucas-redes-sociais-realizando-potenciais]]; [[03-Reunioes/2026/11/2026-11-02--integracao-lucas-redes-sociais-realizando-potenciais]]; Fechamento diário Notion → EDC — 2026-10-28; [[03-Reunioes/2026/10/2026-10-26--estrutura-planilha-mensagens-whatsapp-bf26-realizando-potenciais]]; [[03-Reunioes/2026/10/2026-10-26--fechamento-executivo-meta-bf26-realizando-potenciais--complemento-876582098]]; [[03-Reunioes/2026/10/2026-10-26--fechamento-executivo-meta-bf26-realizando-potenciais]]; https://fathom.video/share/DQWtK6Pcrotd-yW53o2v6rFELyKWptrz; https://fathom.video/share/Wrr54mq2A5-UHJYTnTdfHzmQHM8Rvuu_; [[03-Reunioes/2026/10/2026-10-19--fechamento-executivo-meta-bf26-realizando-potenciais]]; Fechamento diário Notion → EDC — 2026-10-14; https://fathom.video/share/uJCBvcyyYfmjsugz_AGKM9id8PBxH3au; https://fathom.video/share/ayT6VZ_xMDKxQrp-zt7_3QVrxY_ixchu; https://fathom.video/share/SVUvKGCnnqBYJYdoKDxpzB7mbGZswCKe; https://fathom.video/share/XuYGkr71umxscdPYb9iQ4anYcyxFjAxP"
-confianca: "alta para o funil, a régua de 21 dias, as responsabilidades e os riscos confirmados na reunião de 07/12/2026, reconciliados com a transcrição integral de 00:00 a 01:15:30; datas não fechadas e preços ainda em teste permanecem explícitos"
+confianca: "alta para o pipeline único, a régua de 21 dias, a integração Hotmart → Naya → Fufunil e as faixas de preço confirmadas na reunião de 09/12/2026, reconciliados com a transcrição integral de 00:01 a 43:22; frequência final da cadência, critérios de qualificação e prazos de implantação permanecem explícitos como lacunas"
 canonical: true
 ---
 
 # Estado de Clareza Atual — Realizando Potenciais
 
 ## Delta da última atualização
+- A reunião de 09/12 confirmou um único pipeline no Fufunil para todos os produtos, com tags e visualizações filtradas por produto.
+- A jornada de compradores de Entenda Suas Escolhas será operada por até 21 dias, com Thamyris na ativação e no registro e handoff dos contatos qualificados para Mariane.
+- Pablo assumiu construir o pipeline e integrar a Naya diretamente à Hotmart para atualizar um campo de progresso no Fufunil e eliminar a etapa manual por planilha.
+- O CSV passa a ter R$ 2.997 como referência, negociação a R$ 2.497 e piso de R$ 997 para leads expostos a ofertas anteriores; o Alicerce passa a R$ 3.497 com imersões e R$ 2.997 sem as imersões.
+- Thamyris deve concluir o piloto das mensagens, perguntas de progresso e pesquisa; Mariane deve testar o pipeline após a liberação por Pablo.
+- Permanecem ativos os riscos de fragmentação enquanto a integração não estiver pronta, baixa adoção do Fufunil e incômodo ou baixa resposta à cadência ainda não validada.
+- A transcrição integral cobre 133 blocos de fala de 00:01 a 43:22; o metadado `duration_minutes: 15` do Fathom diverge da gravação indicada como 44 minutos, embora o encerramento esteja presente.
 - A transcrição integral confirmou um funil único com Entenda Suas Escolhas na entrada, Energia Infinita e Intimidade Restaurada como order bumps, VSL de upsell do CSV e progressão para ofertas de maior ticket.
 - Compradores que não adquirirem o CSV serão nutridos por até 21 dias: Thamyris coleta e registra dados; Mariane conduz a oferta comercial posterior com apoio de um playbook de ascensão.
 - O Fufunil/CRM passa a ser o centro de verdade da jornada; planilhas podem apoiar, mas progresso, qualificação e passagem comercial precisam estar no CRM.
@@ -169,6 +176,12 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Thamyris apta a executar ajustes de página pelo fluxo apresentado.
 
 ## 3. Prioridades
+### Atualização de 09/12/2026
+- Construir e colocar em teste o pipeline único no Fufunil, com visualizações filtradas por produto.
+- Automatizar o fluxo Hotmart → Naya → campo de progresso no Fufunil e retirar a dependência da planilha manual.
+- Concluir e testar o piloto das mensagens, perguntas de progresso e pesquisa da jornada de 21 dias.
+- Garantir que progresso, qualificação e notas de acompanhamento estejam no CRM antes do handoff para Mariane.
+
 ### Atualização de 07/12/2026
 - Colocar a VSL de upsell gravada e editada até quinta-feira.
 - Fechar a régua de nutrição de 21 dias e o playbook comercial de ascensão.
@@ -206,6 +219,10 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 25. Regularizar os acessos após a mudança da plataforma identificada como Fwebner.
 
 ## 4. Frentes ativas
+- Pipeline unificado: Pablo deve construir no Fufunil uma única sequência de pré-venda, onboarding, qualificação, negociação e encerramento, com tags e visualizações por produto; Mariane testa após a liberação.
+- Jornada de 21 dias: Thamyris conclui o piloto de mensagens e pesquisa, acompanha ativação e registra dados; contatos prontos passam a Mariane entre D15 e D21, conforme a prontidão observada.
+- Integração de progresso: Naya deve buscar diretamente na Hotmart e atualizar um campo no Fufunil, substituindo extração, comandinho e planilha manual.
+- Precificação comercial: trabalhar Alicerce a R$ 3.497 com imersões e R$ 2.997 sem imersões; trabalhar CSV a R$ 2.997, com negociação a R$ 2.497 e piso de R$ 997 para leads expostos a ofertas anteriores.
 - Funil único: operar Entenda Suas Escolhas como entrada, com order bumps de Energia Infinita e Intimidade Restaurada, VSL de upsell do CSV e progressão para a esteira de maior ticket.
 - Nutrição de 21 dias: Thamyris acompanha e registra progresso e qualificação; Mariane prepara e conduz a oferta comercial posterior do CSV.
 - VSL e transição: Vanessa grava e Lucas edita a VSL até quinta-feira; Thamyris prepara a aula de transição para a próxima semana.
@@ -277,6 +294,9 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Migração Hotmart → Fofuna: concluir a migração do conteúdo e cancelar o plano da Hotmart até 15 de maio; o ano do prazo precisa de validação na fonte integral.
 
 ## 5. Responsáveis
+- Thamyris: concluir o piloto das mensagens, perguntas de progresso e pesquisa da jornada de 21 dias; prazo não definido.
+- Pablo Backstage: construir o pipeline unificado no Fufunil, avisar Mariane quando estiver pronto e integrar a Naya à Hotmart com campo automático de progresso; prazos não definidos.
+- Mariane Oliveira: testar o pipeline unificado após a liberação e conduzir a abordagem comercial dos contatos qualificados; prazo não definido.
 - Pablo Backstage: destravar o acesso de Arcindo ao painel, corrigir os indicadores financeiros, obter o registro da cobrança de mídia, ajustar o plano de governança e criar o PGE anual; prazos não definidos.
 - Mariane Oliveira: atualizar o documento de precificação e enviá-lo ao grupo hoje; realizar o follow-up com os 111 compradores de Entenda Suas Escolhas daqui a cerca de um mês; apoiar Pablo na reestruturação da pipeline.
 - Arcindo Negreiros: atualizar as páginas de vendas com os novos preços; prazo não definido.
@@ -394,6 +414,10 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Thamyris Valentim: enviar prints dos grupos de WhatsApp à Naya para extrair contatos e aplicar tags.
 
 ## 6. Decisões vigentes
+- Consolidar todos os produtos em um único pipeline no Fufunil, usando tags e visualizações filtradas por produto.
+- Operar uma jornada de onboarding e qualificação de até 21 dias para compradores de Entenda Suas Escolhas, com Thamyris na ativação e no registro e Mariane na abordagem dos contatos qualificados.
+- Substituir a extração manual e a planilha de progresso pela integração direta Hotmart → Naya → campo de progresso no Fufunil.
+- Adotar R$ 2.997 como referência do CSV, com negociação a R$ 2.497 e piso de R$ 997 para leads expostos a ofertas anteriores; adotar R$ 3.497 para o Alicerce com imersões e R$ 2.997 sem as imersões.
 - Operar um funil único com Entenda Suas Escolhas como entrada, Energia Infinita e Intimidade Restaurada como order bumps, VSL de upsell do CSV e progressão posterior para ofertas de maior ticket.
 - Nutrir por até 21 dias quem comprar Entenda Suas Escolhas sem adquirir o CSV, com Thamyris na coleta e registro das informações e Mariane na oferta comercial posterior.
 - Tratar o Fufunil/CRM como centro de verdade da jornada, sem depender de planilhas paralelas para progresso, qualificação e passagem comercial.
@@ -404,7 +428,7 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Adotar um Plano Geral de Execução anual por semana, com tarefa, data de início, data de entrega e responsável.
 - Adotar o funil de ascensão com anúncios de baixo custo para Entenda Suas Escolhas e progressão para workshops, CSV e ofertas de maior ticket.
 - Precificar os workshops em R$ 347 individual/R$ 447 combo no lote 0, R$ 447/R$ 547 no lote 1 e R$ 547/R$ 647 no lote 2.
-- Testar o CSV em R$ 2.497 e, diante de hesitação, oferecer R$ 1.997 com os R$ 500 restantes devidos somente se o cliente alcançar clareza após três meses.
+- Usar R$ 2.997 como referência do CSV, negociar a R$ 2.497 quando necessário e preservar R$ 997 como piso para leads que já viram ofertas anteriores; a condição protegida de R$ 1.997 mais R$ 500 deixou de ser a regra vigente após a reunião de 09/12/2026.
 - Fixar a Formação em R$ 6.000 e a Cúpula em R$ 12.000.
 - Preservar a operação vigente até a quinta-feira da semana seguinte enquanto a mudança é estruturada a partir de segunda-feira.
 - Adotar ciclos de 72 horas ou até o consumo de 60% do valor de teste sem venda, com produção mínima de 12 novos criativos por semana.
@@ -545,6 +569,9 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Distribuir 50 mensagens por grupo entre 4/11 e 27/11 conforme a cadência definida na reunião de 26/10/2026.
 
 ## 7. Gargalos
+- O progresso ainda depende de extração manual da Hotmart e passagem por planilha enquanto a integração direta com a Naya não estiver implementada.
+- Mariane prefere operar pelo WhatsApp Web e considera o Fufunil lento e confuso, o que pode manter informações comerciais fora do CRM.
+- A frequência e as mensagens da jornada de 21 dias ainda são piloto; excesso de contato ou baixa resposta pode exigir ajuste antes de comunicar a jornada como benefício.
 - A VSL depende de roteiro, gravação e edição em uma janela curta até quinta-feira, com disponibilidade limitada de Vanessa.
 - Dados de progresso e qualificação ainda distribuídos em planilhas podem comprometer a passagem entre Thamyris e Mariane enquanto não forem centralizados no Fufunil.
 - A automação “deixa para depois” usa uma pergunta incompatível com contatos apenas prospectados, que não demonstraram busca ativa.
@@ -645,6 +672,7 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - A ausência de integração entre Princípia e Hotmart impede reproduzir o fluxo anterior sem trabalho manual de liberação de acesso e emissão individual de notas fiscais.
 
 ## 9. Indicadores
+- Recorte exibido em 09/12/2026: 669 oportunidades com interesse registrado e 177 vendas de Entenda Suas Escolhas catalogadas no Fufunil; números apresentados na reunião, sem auditoria independente.
 - Recorte financeiro discutido em 07/12/2026: receita bruta de R$ 10.723,33, custos totais de R$ 7.418,93 e ROI aproximado de 1,44, contra 1,86 exibido no painel; valores relatados na reunião, sem auditoria independente.
 - Taxa efetiva de mídia citada: 13,83%; aplicação ainda depende do registro da cobrança da Meta.
 - “Live muda” em 01/12/2026: três vendas, aproximadamente R$ 150 em receita e alcance de 10 mil pessoas, conforme relato da reunião; números não auditados.
@@ -711,6 +739,8 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Tratar a Naia como substituta integral de estratégia humana, tráfego, aprovação editorial ou comunidade.
 
 ## 11. O que já não vale mais
+- Tratar R$ 2.497 como preço único de teste vigente do CSV e R$ 1.997 mais R$ 500 condicionados como regra protegida: em 09/12/2026, a referência passou a R$ 2.997, com negociação a R$ 2.497 e piso de R$ 997 para leads expostos a ofertas anteriores.
+- Tratar R$ 2.997 como preço vigente do Alicerce com imersões: em 09/12/2026, o valor com imersões passou a R$ 3.497; R$ 2.997 fica para a venda sem imersões.
 - Tratar a precificação dos workshops e do CSV como decisão pendente: a reunião de 04/12/2026 fechou os três lotes dos workshops e o teste do CSV em R$ 2.497 com condição protegida.
 - Manter como aberta a demanda de Mariane de analisar com Lucas a precificação e apresentar critérios em 04/12/2026, às 16h: a análise foi apresentada e deu origem às decisões de preço registradas na reunião.
 - Tratar o Combo como única oferta principal de entrada da jornada vigente: em 04/12/2026, o funil de ascensão foi fechado com Entenda Suas Escolhas como produto de entrada para condução aos workshops, CSV e ofertas de maior ticket.
@@ -759,6 +789,10 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Manter como aberta a configuração da integração da Principia com o Full Funnel para acionar a automação de boas-vindas após a venda: o Notion registra o item como `Finalizado`; o resultado técnico não consta na fonte operacional.
 
 ## 12. Próximo passo
+- Concluir o piloto das mensagens, perguntas de progresso e pesquisa da jornada de 21 dias — Responsável: Thamyris — Prazo: não definido.
+- Construir o pipeline unificado no Fufunil e avisar Mariane quando estiver pronto para teste — Responsável: Pablo Backstage — Prazo: não definido.
+- Integrar a Naya à Hotmart e criar no Fufunil o campo de progresso atualizado automaticamente — Responsável: Pablo Backstage — Prazo: não definido.
+- Testar o uso do pipeline unificado após a liberação — Responsável: Mariane Oliveira — Prazo: não definido.
 - Formalizar o playbook do funil e fixá-lo na descrição do grupo — Responsável: Pablo Backstage — Prazo: não definido.
 - Consolidar e enviar ao grupo a lista de demandas da reunião — Responsável: Pablo Backstage — Prazo: após a reunião.
 - Agendar a reunião de desenho da régua de 21 dias e da estrutura de dados do CRM — Responsável: Pablo Backstage — Prazo: durante a manhã desta semana.
@@ -982,6 +1016,8 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Transferir os recursos do Inter para o Itaú, preservando cerca de R$ 4 mil no Inter — Responsável: Arcindo Negreiros — Prazo: amanhã de manhã, conforme reunião de 18/11/2026.
 
 ## 13. Próxima decisão
+- Validar a frequência das mensagens, os critérios de qualificação e o ponto de handoff da jornada de 21 dias após o piloto, antes de comunicá-la como benefício do produto.
+- Confirmar se o desconto de “comandante”, citado de forma incerta como aproximadamente R$ 1.258, integra a política comercial vigente.
 - Definir a precificação das palestras para empresas.
 - Definir a data exata para aprofundar a nova estrutura; os dias 15 e 16 foram discutidos sem escolha inequívoca.
 - Definir o preço do combo Alicerce após os testes do CSV.
@@ -1017,6 +1053,7 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Definir, após o primeiro lote, quais abordagens de mensagem devem continuar ou ser alteradas em cada grupo de WhatsApp.
 
 ## Fontes vigentes
+- [[03-Reunioes/2026/12/2026-12-09--pipeline-onboarding-precificacao-realizando-potenciais|Pipeline unificado, onboarding e precificação — Realizando Potenciais — 09/12/2026]] · [[03-Reunioes/2026/12/2026-12-09--pipeline-onboarding-precificacao-realizando-potenciais--transcricao-completa|transcrição completa — call 930873347 — 133 blocos, 00:01–43:22]] · Fathom: https://fathom.video/share/gsZRMF547LEyTeNsi_3TfL5FiEE6XidN
 - [[03-Reunioes/2026/12/2026-12-07--funil-unico-nutricao-vsl-realizando-potenciais|Funil único, nutrição e VSL — Realizando Potenciais — 07/12/2026]] · [[03-Reunioes/2026/12/2026-12-07--funil-unico-nutricao-vsl-realizando-potenciais--transcricao-completa|transcrição completa — 199 blocos, 00:00–01:15:30]] · Fathom: https://fathom.video/share/co_UvmCvU-XBvWf7Ac_DLhGSzcYMabb1
 - [[03-Reunioes/2026/12/2026-12-07--painel-governanca-pge-realizando-potenciais|Painel, governança e PGE — Realizando Potenciais — 07/12/2026]] · [[03-Reunioes/2026/12/2026-12-07--painel-governanca-pge-realizando-potenciais--transcricao-completa|transcrição completa — 172 blocos, 00:00–40:02]] · Fathom: https://fathom.video/share/xH4Z641y_PBWiihXuJVfGq4MXsdBnnzU
 - [[03-Reunioes/2026/12/2026-12-04--precificacao-esteira-demandas-realizando-potenciais|Precificação da esteira e demandas — Realizando Potenciais — 04/12/2026]] · transcrição compactada recebida · Fathom: https://fathom.video/share/rzkih_s4Qwuzeyjsf8T8cytUR97rNyNG

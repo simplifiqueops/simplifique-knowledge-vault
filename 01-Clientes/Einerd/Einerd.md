@@ -21,10 +21,11 @@ Cliente da Simplifique.
 - [[01-Clientes/Einerd/Historico-de-Clareza/EDC-13-EIN-2026-08-22|Estado de Clareza — 22/08/2026]]
 
 > [!note] Estado atual
-> A Onda 1 de comunicação e a auditoria da jornada continuam vigentes. Em 09/12, a equipe reforçou a vitória rápida nos primeiros 25% do YouTube Dark e registrou a suspensão do Google Ads, bloqueios na R42 e no R16H1C4 e a indisponibilidade da W6, sem nova responsabilidade confirmada para Pablo.
+> A Onda 1 de comunicação e a auditoria da jornada continuam vigentes. Em 14/12, a reunião de marketing definiu uma área gratuita para afiliados e registrou queda do ROAS e das vendas orgânicas; no escopo audiovisual, Hallefy selecionará depoimentos em inglês e Pablo traduzirá os áudios restantes para as páginas internacionais.
 
 ### Reunião mais recente
 
+- [[03-Reunioes/2026/12/2026-12-14--estrategia-afiliados-campanhas-roas-einerd|14/12/2026 — Estratégia de afiliados, campanhas e queda de ROAS]] · [[03-Reunioes/2026/12/2026-12-14--estrategia-afiliados-campanhas-roas-einerd--transcricao-completa|transcrição completa — call 936293447]].
 - [[03-Reunioes/2026/12/2026-12-09--arquitetura-produtos-funis-einerd|09/12/2026 — Arquitetura de produtos, funis e contingência de anúncios]] · [[03-Reunioes/2026/12/2026-12-09--arquitetura-produtos-funis-einerd--transcricao-completa|transcrição completa — call 930971862]].
 - [[03-Reunioes/2026/12/2026-12-08--fluxos-comunicacao-auditoria-produto-einerd|08/12/2026 — Fluxos de comunicação e auditoria de produto]] · [[03-Reunioes/2026/12/2026-12-08--fluxos-comunicacao-auditoria-produto-einerd--transcricao-completa|transcrição completa — call 929468149]].
 - [[03-Reunioes/2026/12/2026-12-07--nomenclatura-g7f-jornada-cliente-einerd|07/12/2026 — Nomenclatura G7F e continuidade da jornada do cliente]].

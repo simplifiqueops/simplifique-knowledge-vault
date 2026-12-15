@@ -3,20 +3,20 @@ type: estado-de-clareza-canonico
 status: active
 cliente: "Ei Nerd"
 projeto: "Operação de Audiovisual"
-atualizado_em: 2026-12-09T17:34:28Z
-ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-09--arquitetura-produtos-funis-einerd]]"
-fonte_atualizacao: "Reunião de 09/12/2026 — arquitetura de produtos, funis e contingência de anúncios"
-confianca: "alta para os trechos citados; transcrição completa do Fathom recuperada, com cobertura de 00:54 a 1:13:34 de uma chamada indicada como de 74 minutos"
+atualizado_em: 2026-12-14T17:12:39Z
+ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-14--estrategia-afiliados-campanhas-roas-einerd]]"
+fonte_atualizacao: "Reunião de 14/12/2026 — estratégia de afiliados, campanhas e queda de ROAS"
+confianca: "alta para os trechos citados; transcrição completa do Fathom recuperada, com cobertura de 00:02 a 28:14 de uma chamada indicada como de 28 minutos"
 canonical: true
 ---
 
 # Estado de Clareza Atual — Ei Nerd
 
 ## Delta da última atualização
-- Mudanças confirmadas: a conta do Google Ads foi suspensa por suposta falsificação de identidade de figura pública; a R42 sofreu bloqueios parciais e o anúncio R16H1C4 permaneceu bloqueado de forma permanente, com revisões e testes alternativos em andamento.
-- Confirmações sem mudança: a direção de onboarding por vitória rápida foi reforçada para os primeiros 25% do YouTube Dark; ideias de agentes, gerador de canal, programa de afiliados e extensão universitária permanecem fora do backlog canônico de Audiovisual; nenhuma nova responsabilidade de Pablo foi confirmada.
-- Conflitos/lacunas: a oferta low-ticket dos novos funis ainda não foi fechada; o contato responsável pela reversão no Google aparece como Bruno e Isabela; a reunião às 14h a partir de segunda-feira ainda depende da conferência da disponibilidade de Mara.
-- Fonte: [[03-Reunioes/2026/12/2026-12-09--arquitetura-produtos-funis-einerd|Arquitetura de produtos, funis e contingência de anúncios — Ei Nerd — 09/12/2026]].
+- Mudanças confirmadas: Hallefy selecionará os depoimentos já disponíveis em inglês e Pablo traduzirá os áudios restantes para uso nas páginas internacionais; o indicador de ROAS foi atualizado com a queda mensal reportada na reunião.
+- Confirmações sem mudança: a estratégia da área gratuita de afiliados, a reativação do YouTube Dark Games, a campanha internacional e a análise de mídia permanecem externas ao backlog canônico de Audiovisual, exceto pela tradução dos depoimentos atribuída a Pablo.
+- Conflitos/lacunas: a causa e a direção da influência entre a queda do tráfego pago e a redução das vendas orgânicas ainda estão em validação; a entrada recebida diverge do Fathom quanto ao horário inicial da reunião.
+- Fonte: [[03-Reunioes/2026/12/2026-12-14--estrategia-afiliados-campanhas-roas-einerd|Estratégia de afiliados, campanhas e queda de ROAS — Ei Nerd — 14/12/2026]].
 
 ## 1. Objetivo atual
 Centralizar e tornar rastreável a operação de Audiovisual, com visão consolidada de demandas, editores, cursos, links, ativos e pendências, sem transformar toda a inteligência de marketing do Ei Nerd em backlog de Pablo.
@@ -46,7 +46,7 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 - Black Friday e copies: manter a VSL atual do TubeClub com nove treinamentos durante a campanha; corrigir o downsell semestral para R$497; retirar o downsell de YouTube Dark do fluxo atual; explicitar o acesso anual do YouTube Dark e a renovação automática do TubeClub.
 - Painel audiovisual e de produtos: primeira versão funcional demonstrada por Marcel; a revisão por Pablo e a evolução a partir da prévia constam como finalizadas no Notion, enquanto preenchimento dos produtos e validação final da sincronização permanecem pendentes.
 - Governança de demandas: reconciliação entre Monday, planilha de cursos e Google Drive finalizada no Notion; conexão do painel ao Daily em progresso.
-- Demais remessas e internacionalização de materiais ainda não conciliadas como concluídas; os spots comerciais e a revisão do material do VVSA, agora G7F, foram finalizados no Notion.
+- Demais remessas e internacionalização de materiais ainda não conciliadas como concluídas; para as páginas internacionais, Hallefy selecionará os depoimentos já disponíveis em inglês e Pablo traduzirá os áudios restantes. Os spots comerciais e a revisão do material do VVSA, agora G7F, foram finalizados no Notion.
 - Aprendizado estratégico: estudo do curso de YouTube Dark.
 - Documentação de produtos e ativos: cada infoproduto concentrará fichas, ativos e materiais relacionados em sua própria pasta no Google Drive; documentos transversais ficarão separados. Marcel centralizará materiais brutos/editados e estruturará bancos de ativos visuais e provas de alunos, com os links atualizados gradualmente no Monday.
 - Onboarding do aluno: direção definida por checklists e três trilhas predefinidas; Marcel planejará as aulas e consultará os desenvolvedores sobre a primeira implementação.
@@ -56,8 +56,8 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 - Estrutura operacional: Marcel disponibilizará no Google Drive as fichas com hiperlinks para os ativos; Hallefy usará esse material para alimentar o Sincra e migrar os projetos ativos do TubeClub. O acompanhamento de remessas e funis será organizado no Monday por Kanban, tags e status; Hallefy replicará o encaminhamento ao Magnum após o sinal de Marcel sem retirar o responsável original. Marcel concedeu acesso integral ao quadro `Infoprodutos`, mas a replicação e a validação no ambiente operacional continuam pendentes.
 
 ## 5. Responsáveis
-- Pablo: operação e revisão audiovisual, atualização e compartilhamento do SLA, envio do padrão de nomenclatura a Hallefy, painel audiovisual, integração com o Daily, estudo do curso de YouTube Dark, revisão das aulas e registro de lacunas e pontos de confusão, conferência dos bônus e e-mails com a ficha do produto, levantamento da internacionalização, desenho do pipeline de produção por IA e checklist de copy; reconciliará seu inventário do Monday, conferirá a aderência do Sincra ao processo audiovisual, arquivará `Operação infoproduto` e migrará TBC-BF e Y.TD para `Produto`; avisará Marcel quando o acesso pendente chegar e participará das compras de teste com cupom; conferência da edição brasileira e aviso a Daniel constam como finalizados no Notion.
-- Hallefy Moraes: gerente de projeto em onboarding; incluirá o novo formato de recuperação no briefing de YouTube Dark Games e G7F; reconciliará seu inventário do Monday, replicará no quadro `Infoprodutos` a automação demonstrada, alimentará o Sincra com as fichas recebidas, migrará os projetos ativos do TubeClub e deverá contatar membros da equipe para alinhar a organização das demandas.
+- Pablo: operação e revisão audiovisual, atualização e compartilhamento do SLA, envio do padrão de nomenclatura a Hallefy, painel audiovisual, integração com o Daily, estudo do curso de YouTube Dark, revisão das aulas e registro de lacunas e pontos de confusão, conferência dos bônus e e-mails com a ficha do produto, levantamento da internacionalização, tradução para o inglês dos áudios de depoimentos selecionados, desenho do pipeline de produção por IA e checklist de copy; reconciliará seu inventário do Monday, conferirá a aderência do Sincra ao processo audiovisual, arquivará `Operação infoproduto` e migrará TBC-BF e Y.TD para `Produto`; avisará Marcel quando o acesso pendente chegar e participará das compras de teste com cupom; conferência da edição brasileira e aviso a Daniel constam como finalizados no Notion.
+- Hallefy Moraes: gerente de projeto em onboarding; incluirá o novo formato de recuperação no briefing de YouTube Dark Games e G7F; selecionará e enviará os depoimentos já disponíveis em inglês; reconciliará seu inventário do Monday, replicará no quadro `Infoprodutos` a automação demonstrada, alimentará o Sincra com as fichas recebidas, migrará os projetos ativos do TubeClub e deverá contatar membros da equipe para alinhar a organização das demandas.
 - Marcel: criar e enviar o acesso de Pablo, verificar a sincronização entre plataforma e Monday, concluir e subir no Google Drive as fichas dos produtos com hiperlinks para os ativos, centralizar aulas, testar a edição do Cash Call, retirar acessos da ferramenta de IA de vídeo, enviar documentos de copy e planejar o onboarding; na auditoria do YouTube Dark, preparará o cupom, coletará prints, mapeará a jornada no Monday, participará das compras e abandonos de carrinho, capturará um print do fluxo vigente de e-mails, compartilhará o feedback do suporte e incluirá o suporte na próxima reunião; prazos não definidos.
 - Arthur: levantar métricas de acesso inicial e consumo de aulas pelos alunos; prazo não definido.
 - Carla: governança das tasks e pastas do Monday conforme decisões anteriores.
@@ -139,7 +139,7 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 
 ## 9. Indicadores
 - Remessas da Black Friday: duas com Fernando, previstas para conclusão no final do dia de 23/10/2026; entrega ainda não comprovada no Vault.
-- ROAS geral da operação: queda declarada de cerca de 4 para 3,6–3,7; relação com menor volume orgânico apresentada na reunião, sem série histórica consolidada no Vault.
+- ROAS mensal da operação entre 1º e 14/12/2026: aproximadamente 1,9, ante 2,2–2,3 no mês anterior, queda estimada de 15% a 20%; as vendas orgânicas também recuaram perto de 20%, mas a direção causal ainda está em validação.
 - SLA de edição: atualização assumida por Pablo; prazo não definido.
 - Edição brasileira do YouTube Dark: conferência e aviso a Daniel finalizados no Notion em 27/10/2026; resultado da conferência não documentado na fonte operacional.
 - Material do VVSA, agora G7F: revisão finalizada no Notion em 27/10/2026; conteúdo da revisão não documentado na fonte operacional.
@@ -173,6 +173,8 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 - Tratar a falta de acesso de Hallefy ao quadro `Infoprodutos` como bloqueio vigente: Marcel concedeu acesso integral durante a reunião de 16/11/2026.
 
 ## 12. Próximo passo
+- Selecionar e enviar os depoimentos já disponíveis em inglês — Responsável: Hallefy Moraes — Prazo: não definido.
+- Traduzir para o inglês os áudios dos depoimentos selecionados para as páginas internacionais — Responsável: Pablo — Prazo: não definido — Dependência: seleção dos depoimentos.
 - Incluir o novo formato de recuperação de carrinho no briefing de YouTube Dark Games e G7F — Responsável: Hallefy Moraes — Prazo: não definido.
 - Capturar um print do fluxo vigente de cinco e-mails — Responsável: Marcel Rodrigues — Prazo: não definido.
 - Atualizar o documento da auditoria com o fluxo vigente — Responsável: não definido — Prazo: não definido.
@@ -255,6 +257,7 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 5. **Daily:** visão executiva das pendências e exceções relevantes.
 
 ## Fontes vigentes
+- [[03-Reunioes/2026/12/2026-12-14--estrategia-afiliados-campanhas-roas-einerd|Estratégia de afiliados, campanhas e queda de ROAS — Ei Nerd — 14/12/2026]] — definiu a área gratuita de afiliados, registrou a queda de ROAS e de vendas orgânicas e acrescentou a seleção e tradução de depoimentos internacionais ao escopo audiovisual.
 - [[03-Reunioes/2026/12/2026-12-09--arquitetura-produtos-funis-einerd|Arquitetura de produtos, funis e contingência de anúncios — Ei Nerd — 09/12/2026]] — confirmou o YouTube Dark como front-end, reforçou a vitória rápida nos primeiros 25% e registrou a suspensão do Google Ads e os bloqueios da R42 e do R16H1C4, sem nova responsabilidade para Pablo.
 - [[03-Reunioes/2026/12/2026-12-08--fluxos-comunicacao-auditoria-produto-einerd|Fluxos de comunicação e auditoria de produto — Ei Nerd — 08/12/2026]] — priorizou a Onda 1 de recuperação, acesso/onboarding e nutrição; definiu o teste em YouTube Dark Games e G7F, a eliminação de e-mails duplicados e a continuidade da auditoria das aulas.
 - [[03-Reunioes/2026/12/2026-12-07--nomenclatura-g7f-jornada-cliente-einerd|Nomenclatura G7F e continuidade da jornada do cliente — Ei Nerd — 07/12/2026]] — ampliou a aplicação da nomenclatura G7F para criativos, páginas, VSLs e estrutura de pastas no Google Drive; não acrescentou responsabilidade confirmada para Pablo.

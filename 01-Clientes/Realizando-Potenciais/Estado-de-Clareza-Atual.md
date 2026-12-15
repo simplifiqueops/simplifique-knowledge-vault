@@ -3,17 +3,27 @@ type: estado-de-clareza-canonico
 status: active
 cliente: "Realizando Potenciais"
 projeto: "Operação comercial, funis e Naia"
-atualizado_em: 2026-12-09T15:50:03Z
-ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-09--pipeline-onboarding-precificacao-realizando-potenciais]]"
-fonte_atualizacao: "https://fathom.video/share/gsZRMF547LEyTeNsi_3TfL5FiEE6XidN"
-fonte_complementar: "Fechamento diário Notion → EDC — 2026-11-25; Fechamento diário Notion → EDC — 2026-11-23; [[03-Reunioes/2026/11/2026-11-13--estrategia-vendas-alicerce-realizando-potenciais]]; [[03-Reunioes/2026/11/2026-11-09--fechamento-executivo-meta-bf26-realizando-potenciais--892417486]]; [[03-Reunioes/2026/11/2026-11-02--fechamento-executivo-meta-bf26-realizando-potenciais--885873603]]; [[03-Reunioes/2026/11/2026-11-02--contratacao-onboarding-lucas-redes-sociais-realizando-potenciais]]; [[03-Reunioes/2026/11/2026-11-02--integracao-lucas-redes-sociais-realizando-potenciais]]; Fechamento diário Notion → EDC — 2026-10-28; [[03-Reunioes/2026/10/2026-10-26--estrutura-planilha-mensagens-whatsapp-bf26-realizando-potenciais]]; [[03-Reunioes/2026/10/2026-10-26--fechamento-executivo-meta-bf26-realizando-potenciais--complemento-876582098]]; [[03-Reunioes/2026/10/2026-10-26--fechamento-executivo-meta-bf26-realizando-potenciais]]; https://fathom.video/share/DQWtK6Pcrotd-yW53o2v6rFELyKWptrz; https://fathom.video/share/Wrr54mq2A5-UHJYTnTdfHzmQHM8Rvuu_; [[03-Reunioes/2026/10/2026-10-19--fechamento-executivo-meta-bf26-realizando-potenciais]]; Fechamento diário Notion → EDC — 2026-10-14; https://fathom.video/share/uJCBvcyyYfmjsugz_AGKM9id8PBxH3au; https://fathom.video/share/ayT6VZ_xMDKxQrp-zt7_3QVrxY_ixchu; https://fathom.video/share/SVUvKGCnnqBYJYdoKDxpzB7mbGZswCKe; https://fathom.video/share/XuYGkr71umxscdPYb9iQ4anYcyxFjAxP"
-confianca: "alta para o pipeline único, a régua de 21 dias, a integração Hotmart → Naya → Fufunil e as faixas de preço confirmadas na reunião de 09/12/2026, reconciliados com a transcrição integral de 00:01 a 43:22; frequência final da cadência, critérios de qualificação e prazos de implantação permanecem explícitos como lacunas"
+atualizado_em: 2026-12-14T21:33:25Z
+ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-14--fechamento-executivo-meta-bf26-realizando-potenciais--936351968]]"
+fonte_atualizacao: "Fechamento diário Notion → EDC — 2026-12-14"
+fonte_complementar: "https://fathom.video/share/zdcWmj8mu9NLGzH7XRsjsDnPyBgUcrD1; Fechamento diário Notion → EDC — 2026-11-25; Fechamento diário Notion → EDC — 2026-11-23; [[03-Reunioes/2026/11/2026-11-13--estrategia-vendas-alicerce-realizando-potenciais]]; [[03-Reunioes/2026/11/2026-11-09--fechamento-executivo-meta-bf26-realizando-potenciais--892417486]]; [[03-Reunioes/2026/11/2026-11-02--fechamento-executivo-meta-bf26-realizando-potenciais--885873603]]; [[03-Reunioes/2026/11/2026-11-02--contratacao-onboarding-lucas-redes-sociais-realizando-potenciais]]; [[03-Reunioes/2026/11/2026-11-02--integracao-lucas-redes-sociais-realizando-potenciais]]; Fechamento diário Notion → EDC — 2026-10-28; [[03-Reunioes/2026/10/2026-10-26--estrutura-planilha-mensagens-whatsapp-bf26-realizando-potenciais]]; [[03-Reunioes/2026/10/2026-10-26--fechamento-executivo-meta-bf26-realizando-potenciais--complemento-876582098]]; [[03-Reunioes/2026/10/2026-10-26--fechamento-executivo-meta-bf26-realizando-potenciais]]; https://fathom.video/share/DQWtK6Pcrotd-yW53o2v6rFELyKWptrz; https://fathom.video/share/Wrr54mq2A5-UHJYTnTdfHzmQHM8Rvuu_; [[03-Reunioes/2026/10/2026-10-19--fechamento-executivo-meta-bf26-realizando-potenciais]]; Fechamento diário Notion → EDC — 2026-10-14; https://fathom.video/share/uJCBvcyyYfmjsugz_AGKM9id8PBxH3au; https://fathom.video/share/ayT6VZ_xMDKxQrp-zt7_3QVrxY_ixchu; https://fathom.video/share/SVUvKGCnnqBYJYdoKDxpzB7mbGZswCKe; https://fathom.video/share/XuYGkr71umxscdPYb9iQ4anYcyxFjAxP"
+confianca: "alta para as três finalizações recuperadas diretamente do Notion e para o delta da call 936351968 de 14/12/2026; o resultado detalhado das três entregas finalizadas não consta na fonte operacional e o responsável pela construção da página de aplicação não foi explicitado"
 canonical: true
 ---
 
 # Estado de Clareza Atual — Realizando Potenciais
 
 ## Delta da última atualização
+- A verificação independente do Notion recuperou três finalizações que o `pull` não mostrou porque o snapshot já havia sido avançado: fixar o carrossel de oferta, trocar a thumbnail da live e revisar os dashboards. As três ações saem dos próximos passos ativos; o resultado detalhado das entregas não consta na fonte operacional.
+- A mesma verificação reconciliou para 07/12/2026 o prazo canônico da reunião de desenho da régua de 21 dias e da estrutura de dados do CRM; a demanda permanece `Não iniciado` no Notion e a data está vencida.
+- A call 936351968 de 14/12 confirmou a continuidade de Entenda Suas Escolhas em tráfego e disparos, com meta de ROAS 1,0 e monetização posterior por upsell.
+- A venda das três imersões e do combo será concentrada em uma página de aplicação, com ofertas individuais, ancoragem e destaque do combo; Mari fará o fechamento.
+- A captação da imersão começará por rede social e disparos, sem tráfego nesta etapa.
+- A comunicação orgânica migrará para “Projeto Fora da Gaveta”, preservando conteúdo profundo e combinando publicações com CTA e sem CTA.
+- A definição do público, do ICP e das personas passa a anteceder a oferta e a copy; Lucas assumiu concluir benchmark e mapa até amanhã à noite.
+- Pablo classificou como P0 o ajuste do pipeline para entregar oportunamente a Mari os cliques de alta intenção em Alicerce/CSV.
+- Pablo deve estruturar o termo de abertura e o brief até quarta-feira; o responsável pela construção da página de aplicação não foi explicitado.
+- A transcrição integral da call 936351968 cobre 208 blocos de fala de 00:13 a 01:37:46 e encerra a lacuna de evidência desta fonte.
 - A reunião de 09/12 confirmou um único pipeline no Fufunil para todos os produtos, com tags e visualizações filtradas por produto.
 - A jornada de compradores de Entenda Suas Escolhas será operada por até 21 dias, com Thamyris na ativação e no registro e handoff dos contatos qualificados para Mariane.
 - Pablo assumiu construir o pipeline e integrar a Naya diretamente à Hotmart para atualizar um campo de progresso no Fufunil e eliminar a etapa manual por planilha.
@@ -176,6 +186,13 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Thamyris apta a executar ajustes de página pelo fluxo apresentado.
 
 ## 3. Prioridades
+### Atualização de 14/12/2026
+- Corrigir como P0 o fluxo do pipeline para que cliques de alta intenção em Alicerce/CSV cheguem oportunamente a Mari.
+- Concluir o benchmark e o mapa de público para definir ICP e personas antes do ajuste da oferta e da copy.
+- Redigir o termo de abertura e o brief e construir a página de aplicação única das três imersões, com estrutura de precificação em colunas.
+- Configurar na Hotmart as três ofertas individuais, o combo, o order bump e o cashback.
+- Reorientar a comunicação orgânica para “Projeto Fora da Gaveta” sem abandonar o conteúdo profundo de retenção.
+
 ### Atualização de 09/12/2026
 - Construir e colocar em teste o pipeline único no Fufunil, com visualizações filtradas por produto.
 - Automatizar o fluxo Hotmart → Naya → campo de progresso no Fufunil e retirar a dependência da planilha manual.
@@ -219,6 +236,9 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 25. Regularizar os acessos após a mudança da plataforma identificada como Fwebner.
 
 ## 4. Frentes ativas
+- Imersões BF26: estruturar uma landing page única com opções individuais e combo, ancoragem de preço e destaque visual do combo; o responsável final pela construção da página precisa ser reconciliado.
+- Hotmart e order bump: Arcindo deve cadastrar as três opções individuais e o combo, configurar a imersão como order bump e habilitar o cashback.
+- ICP e comunicação: Lucas conclui benchmark e mapa de público; a equipe define ICP e personas antes da oferta e da copy; a comunicação orgânica migra para “Projeto Fora da Gaveta”, preservando conteúdo profundo.
 - Pipeline unificado: Pablo deve construir no Fufunil uma única sequência de pré-venda, onboarding, qualificação, negociação e encerramento, com tags e visualizações por produto; Mariane testa após a liberação.
 - Jornada de 21 dias: Thamyris conclui o piloto de mensagens e pesquisa, acompanha ativação e registra dados; contatos prontos passam a Mariane entre D15 e D21, conforme a prontidão observada.
 - Integração de progresso: Naya deve buscar diretamente na Hotmart e atualizar um campo no Fufunil, substituindo extração, comandinho e planilha manual.
@@ -294,6 +314,12 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Migração Hotmart → Fofuna: concluir a migração do conteúdo e cancelar o plano da Hotmart até 15 de maio; o ano do prazo precisa de validação na fonte integral.
 
 ## 5. Responsáveis
+- Pablo Backstage: corrigir como P0 o fluxo do pipeline para que cliques de alta intenção em Alicerce/CSV cheguem a Mari; revisar o documento da jornada preparado por Thamyris. Prazos não definidos.
+- Arcindo Negreiros: configurar na Hotmart a estrutura de order bump das imersões, cadastrar as três ofertas individuais e o combo e habilitar o cashback; prazo não definido.
+- Lucas: concluir a análise de benchmark e o mapa de público até amanhã à noite; preparar e enviar ao grupo a lista de demandas, sem prazo definido.
+- Pablo: estruturar o termo de abertura e o brief da imersão Projeto Fora da Gaveta até quarta-feira.
+- Mari: compartilhar o documento de ICP da Cúpula/CSB com a equipe; prazo não definido.
+- Responsável não definido: construir até quarta-feira a página de aplicação das três imersões e do combo, com estrutura de precificação em colunas.
 - Thamyris: concluir o piloto das mensagens, perguntas de progresso e pesquisa da jornada de 21 dias; prazo não definido.
 - Pablo Backstage: construir o pipeline unificado no Fufunil, avisar Mariane quando estiver pronto e integrar a Naya à Hotmart com campo automático de progresso; prazos não definidos.
 - Mariane Oliveira: testar o pipeline unificado após a liberação e conduzir a abordagem comercial dos contatos qualificados; prazo não definido.
@@ -414,6 +440,10 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Thamyris Valentim: enviar prints dos grupos de WhatsApp à Naya para extrair contatos e aplicar tags.
 
 ## 6. Decisões vigentes
+- Concentrar as três imersões em uma única landing page, com ofertas individuais e combo em colunas, preço de ancoragem e destaque para o combo.
+- Usar a imersão como order bump no checkout de Entenda Suas Escolhas.
+- Migrar a comunicação orgânica para o tema “Projeto Fora da Gaveta”, preservando conteúdo profundo e alternando publicações com CTA e sem CTA.
+- Definir ICP e personas antes da copy, seguindo a ordem público → oferta → copy.
 - Consolidar todos os produtos em um único pipeline no Fufunil, usando tags e visualizações filtradas por produto.
 - Operar uma jornada de onboarding e qualificação de até 21 dias para compradores de Entenda Suas Escolhas, com Thamyris na ativação e no registro e Mariane na abordagem dos contatos qualificados.
 - Substituir a extração manual e a planilha de progresso pela integração direta Hotmart → Naya → campo de progresso no Fufunil.
@@ -569,6 +599,9 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Distribuir 50 mensagens por grupo entre 4/11 e 27/11 conforme a cadência definida na reunião de 26/10/2026.
 
 ## 7. Gargalos
+- Cliques de alta intenção em Alicerce/CSV não estão chegando oportunamente a Mari, podendo perder a janela emocional de compra até a correção P0 do pipeline.
+- O vídeo de upsell registra 32% de play e nenhuma venda direta de CSV; a headline ainda precisa ser ajustada para aumentar o início da reprodução.
+- A comunicação vigente pode continuar atraindo um público sem aderência aos produtos de maior valor enquanto ICP, personas e oferta não forem definidos.
 - O progresso ainda depende de extração manual da Hotmart e passagem por planilha enquanto a integração direta com a Naya não estiver implementada.
 - Mariane prefere operar pelo WhatsApp Web e considera o Fufunil lento e confuso, o que pode manter informações comerciais fora do CRM.
 - A frequência e as mensagens da jornada de 21 dias ainda são piloto; excesso de contato ou baixa resposta pode exigir ajuste antes de comunicar a jornada como benefício.
@@ -739,6 +772,7 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Tratar a Naia como substituta integral de estratégia humana, tráfego, aprovação editorial ou comunidade.
 
 ## 11. O que já não vale mais
+- Manter como abertas as ações de fixar no perfil o carrossel de oferta, trocar a thumbnail da live e revisar os dashboards: o Notion registra as três como `Finalizado`; o resultado detalhado das entregas não consta na fonte operacional.
 - Tratar R$ 2.497 como preço único de teste vigente do CSV e R$ 1.997 mais R$ 500 condicionados como regra protegida: em 09/12/2026, a referência passou a R$ 2.997, com negociação a R$ 2.497 e piso de R$ 997 para leads expostos a ofertas anteriores.
 - Tratar R$ 2.997 como preço vigente do Alicerce com imersões: em 09/12/2026, o valor com imersões passou a R$ 3.497; R$ 2.997 fica para a venda sem imersões.
 - Tratar a precificação dos workshops e do CSV como decisão pendente: a reunião de 04/12/2026 fechou os três lotes dos workshops e o teste do CSV em R$ 2.497 com condição protegida.
@@ -789,13 +823,23 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Manter como aberta a configuração da integração da Principia com o Full Funnel para acionar a automação de boas-vindas após a venda: o Notion registra o item como `Finalizado`; o resultado técnico não consta na fonte operacional.
 
 ## 12. Próximo passo
+- Corrigir como P0 o fluxo do pipeline para que cliques de alta intenção em Alicerce/CSV cheguem oportunamente a Mari — Responsável: Pablo Backstage — Prazo: não definido.
+- Melhorar a headline da página para aumentar o início da reprodução do vídeo de upsell — Responsável: não definido — Prazo: não definido.
+- Configurar na Hotmart a estrutura de order bump das imersões, cadastrar as três opções individuais e o combo e habilitar o cashback — Responsável: Arcindo Negreiros — Prazo: não definido.
+- Concluir a análise de benchmark e o mapa de público, ICP e personas — Responsável: Lucas — Prazo: amanhã à noite.
+- Estruturar o termo de abertura e o brief da imersão Projeto Fora da Gaveta — Responsável: Pablo Backstage — Prazo: até quarta-feira.
+- Construir a página de aplicação das três imersões e do combo, com estrutura de precificação em colunas — Responsável: não definido — Prazo: até quarta-feira.
+- Revisar o documento da jornada preparado por Thamyris — Responsável: Pablo Backstage — Prazo: não definido.
+- Entrar em contato com compradores que não iniciarem o curso até o terceiro dia — Responsável: Thamyris — Prazo: no terceiro dia após a compra.
+- Preparar e enviar ao grupo a lista de demandas desta reunião — Responsável: Lucas — Prazo: não definido.
+- Compartilhar o documento de ICP da Cúpula/CSB com a equipe — Responsável: Mari — Prazo: não definido.
 - Concluir o piloto das mensagens, perguntas de progresso e pesquisa da jornada de 21 dias — Responsável: Thamyris — Prazo: não definido.
 - Construir o pipeline unificado no Fufunil e avisar Mariane quando estiver pronto para teste — Responsável: Pablo Backstage — Prazo: não definido.
 - Integrar a Naya à Hotmart e criar no Fufunil o campo de progresso atualizado automaticamente — Responsável: Pablo Backstage — Prazo: não definido.
 - Testar o uso do pipeline unificado após a liberação — Responsável: Mariane Oliveira — Prazo: não definido.
 - Formalizar o playbook do funil e fixá-lo na descrição do grupo — Responsável: Pablo Backstage — Prazo: não definido.
 - Consolidar e enviar ao grupo a lista de demandas da reunião — Responsável: Pablo Backstage — Prazo: após a reunião.
-- Agendar a reunião de desenho da régua de 21 dias e da estrutura de dados do CRM — Responsável: Pablo Backstage — Prazo: durante a manhã desta semana.
+- Agendar a reunião de desenho da régua de 21 dias e da estrutura de dados do CRM — Responsável: Pablo Backstage — Prazo: 07/12/2026 — Status no Notion: Não iniciado.
 - Desenhar as mensagens e o acompanhamento dos primeiros 21 dias — Responsável: Thamyris Valentim — Prazo: não definido.
 - Criar o playbook comercial de ascensão após os 21 dias — Responsável: Mariane Oliveira — Prazo: não definido.
 - Habilitar para Mariane as notificações de vendas em tempo real no Vigia — Responsável: Pablo Backstage — Prazo: não definido.
@@ -905,13 +949,13 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Preparar a comunicação da live de 16/11 nos grupos — Responsável: Thamyris Valentim — Prazo: idealmente domingo, 15/11/2026.
 - Enviar à equipe a planilha com os melhores depoimentos do Alicerce — Responsável: Dra. Vanessa Cesnik — Prazo: não definido.
 - Transformar os depoimentos em conteúdo com formato de história — Responsável: Pablo Backstage — Prazo: não definido.
-- Fixar no perfil o carrossel de oferta — Responsável: Pablo Backstage — Prazo: hoje, 13/11/2026.
+
 - Criar a lista de templates utility necessários e encaminhá-la para testes — Responsável: Dra. Vanessa Cesnik e Pablo Backstage — Prazo: até segunda ou terça-feira.
 - Criar e testar de cinco a seis variações de templates utility e submetê-las à aprovação — Responsável: Maria — Prazo: até segunda ou terça-feira.
 - Publicar o corte de vulnerabilidade já selecionado — Responsável: Lucas — Prazo: amanhã, 14/11/2026.
 - Assistir à live do Alicerce e selecionar novos cortes sobre vulnerabilidade — Responsável: Lucas — Prazo: até segunda-feira, 16/11/2026.
 - Levantar o custo e a viabilidade do Ligue Leads — Responsável: Pablo Backstage — Prazo: até segunda-feira, 16/11/2026.
-- Trocar a thumbnail da live, retirando a data e usando título mais chamativo — Responsável: Pablo Backstage — Prazo: hoje, 13/11/2026.
+
 - Construir o fluxo do chatbot direto para o WhatsApp — Responsável: Pablo Backstage e Maria — Prazo: até amanhã, 14/11/2026.
 - Programar o chatbot para os quatro grupos e iniciar o aquecimento até o evento — Responsável: não definido — Prazo: de 14/11 a 18/11/2026.
 - Publicar no grupo o resumo da reunião com os responsáveis marcados — Responsável: Pablo Backstage — Prazo: após a reunião.
@@ -1012,7 +1056,7 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Participar da reunião sobre a Black November — Responsável: Lucas — Prazo: 02/11/2026, às 17h.
 - Alinhar com Vanessa o fluxo de trabalho e o cronograma de posts — Responsável: Lucas — Prazo: 02/11/2026, na reunião das 17h, ou por mensagem.
 - Pagar Lucas pelo trabalho anterior no projeto citado como “Coronel Neg” — Responsável: Arcindo Negreiros — Prazo: daqui a pouco, conforme expressão da reunião de 02/11/2026.
-- Revisar os dashboards — Responsável: Arcindo Negreiros e Pablo Backstage — Prazo: 02/11/2026, às 16h30.
+
 - Transferir os recursos do Inter para o Itaú, preservando cerca de R$ 4 mil no Inter — Responsável: Arcindo Negreiros — Prazo: amanhã de manhã, conforme reunião de 18/11/2026.
 
 ## 13. Próxima decisão
@@ -1053,6 +1097,8 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Definir, após o primeiro lote, quais abordagens de mensagem devem continuar ou ser alteradas em cada grupo de WhatsApp.
 
 ## Fontes vigentes
+- Fechamento diário Notion → EDC — 14/12/2026; fonte operacional: `Projetos e Clientes - Demandas Pablo`; o `pull` retornou vazio, mas a verificação independente de 743 registros, 275 vinculados por `EDC Key`, recuperou três finalizações materiais e reconciliou um prazo canônico já presentes no snapshot.
+- [[03-Reunioes/2026/12/2026-12-14--fechamento-executivo-meta-bf26-realizando-potenciais|RP | BF26 — Fechamento executivo da meta — 14/12/2026]] · transcrição compactada recebida · Fathom: https://fathom.video/share/t1xoJAaU3RmTaZCUaNWztR7U5xce73wo
 - [[03-Reunioes/2026/12/2026-12-09--pipeline-onboarding-precificacao-realizando-potenciais|Pipeline unificado, onboarding e precificação — Realizando Potenciais — 09/12/2026]] · [[03-Reunioes/2026/12/2026-12-09--pipeline-onboarding-precificacao-realizando-potenciais--transcricao-completa|transcrição completa — call 930873347 — 133 blocos, 00:01–43:22]] · Fathom: https://fathom.video/share/gsZRMF547LEyTeNsi_3TfL5FiEE6XidN
 - [[03-Reunioes/2026/12/2026-12-07--funil-unico-nutricao-vsl-realizando-potenciais|Funil único, nutrição e VSL — Realizando Potenciais — 07/12/2026]] · [[03-Reunioes/2026/12/2026-12-07--funil-unico-nutricao-vsl-realizando-potenciais--transcricao-completa|transcrição completa — 199 blocos, 00:00–01:15:30]] · Fathom: https://fathom.video/share/co_UvmCvU-XBvWf7Ac_DLhGSzcYMabb1
 - [[03-Reunioes/2026/12/2026-12-07--painel-governanca-pge-realizando-potenciais|Painel, governança e PGE — Realizando Potenciais — 07/12/2026]] · [[03-Reunioes/2026/12/2026-12-07--painel-governanca-pge-realizando-potenciais--transcricao-completa|transcrição completa — 172 blocos, 00:00–40:02]] · Fathom: https://fathom.video/share/xH4Z641y_PBWiihXuJVfGq4MXsdBnnzU

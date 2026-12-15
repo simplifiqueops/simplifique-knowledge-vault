@@ -2,16 +2,16 @@
 type: central-do-projeto
 projeto: Ei Nerd
 status: active
-demandas_no_edc: 61
+demandas_no_edc: 63
 decisoes_pendentes: 10
-edc_atualizado_em: 2026-12-08
+edc_atualizado_em: 2026-12-14
 reconciliado_em: 2026-08-31
 cssclasses: [simplifique-projetos]
 ---
 # Central do Projeto — Ei Nerd
 
 > [!simp] Agora
-> **P1 · Onda 1 de comunicação:** implementar recuperação de carrinho, acesso/onboarding e nutrição pós-compra; testar o novo formato em YouTube Dark Games e G7F, eliminar e-mails duplicados e manter a auditoria das aulas. **61 demandas visíveis** e **10 decisões pendentes** no EDC.
+> **P1 · Onda 1 de comunicação:** implementar recuperação de carrinho, acesso/onboarding e nutrição pós-compra; testar o novo formato em YouTube Dark Games e G7F, eliminar e-mails duplicados e manter a auditoria das aulas. **63 demandas visíveis** e **10 decisões pendentes** no EDC.
 
 [[02-Projetos/Projetos|← Central de Projetos]] · [[01-Clientes/Einerd/Einerd|Índice]] · [[01-Clientes/Einerd/Estado-de-Clareza-Atual|EDC completo]]
 
@@ -22,13 +22,14 @@ cssclasses: [simplifique-projetos]
 ![[01-Clientes/Einerd/Estado-de-Clareza-Atual#7. Gargalos]]
 ![[01-Clientes/Einerd/Estado-de-Clareza-Atual#8. Bloqueios]]
 
-## Demandas visíveis — 61
+## Demandas visíveis — 63
 ![[01-Clientes/Einerd/Estado-de-Clareza-Atual#12. Próximo passo]]
 
 ## Decisões pendentes — 10
 ![[01-Clientes/Einerd/Estado-de-Clareza-Atual#13. Próxima decisão]]
 
 ## Preparação para DEP
+- Sinal operacional: a reunião de [[03-Reunioes/2026/12/2026-12-14--estrategia-afiliados-campanhas-roas-einerd|14/12/2026]] definiu uma área gratuita para afiliados e registrou queda de ROAS e vendas orgânicas; no escopo audiovisual, Hallefy selecionará depoimentos em inglês e Pablo traduzirá os áudios restantes para as páginas internacionais.
 - Sinal operacional: a reunião de [[03-Reunioes/2026/12/2026-12-08--fluxos-comunicacao-auditoria-produto-einerd|08/12/2026]] priorizou recuperação, acesso/onboarding e nutrição como Onda 1, definiu o teste em YouTube Dark Games e G7F e a eliminação de e-mails duplicados; os responsáveis técnicos e a recalibração da W6 ainda precisam ser fechados.
 - Sinal operacional: a reunião de [[03-Reunioes/2026/12/2026-12-07--nomenclatura-g7f-jornada-cliente-einerd|07/12/2026]] confirmou a aplicação da nomenclatura G7F de ponta a ponta em criativos, páginas, VSLs e estrutura de pastas no Google Drive; Marcel atualizará a documentação no quadro `Central`, Hallefy atualizará a página e a encaminhará ao Magnum, e não houve nova responsabilidade confirmada para Pablo.
 - Sinal externo ao escopo do EDC: a reunião de [[03-Reunioes/2026/12/2026-12-04--checkout-google-ads-remessa-ano-novo-einerd|04/12/2026]] priorizou a remessa “Ano Novo, Vida Nova”, o ajuste do Google Ads e o teste da remessa antes da nova página; não acrescentou demanda para Pablo, e a transcrição compactada deixou sem validação os compromissos citados apenas no resumo automático.

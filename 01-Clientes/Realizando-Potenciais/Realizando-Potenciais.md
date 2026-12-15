@@ -19,6 +19,8 @@ Cliente ativo da Simplifique. Este documento é o índice canônico da estrutura
 
 ## Reunião mais recente processada
 
+- [[03-Reunioes/2026/12/2026-12-14--fechamento-executivo-meta-bf26-realizando-potenciais--936351968|14/12/2026 — RP | BF26 — Fechamento executivo da meta — call 936351968]] · [[03-Reunioes/2026/12/2026-12-14--fechamento-executivo-meta-bf26-realizando-potenciais--936351968--transcricao-completa|transcrição completa — 208 blocos — 00:13 a 01:37:46]]
+- [[03-Reunioes/2026/12/2026-12-14--fechamento-executivo-meta-bf26-realizando-potenciais|14/12/2026 — RP | BF26 — Fechamento executivo da meta]] · transcrição compactada recebida; reconciliação integral pendente
 - [[03-Reunioes/2026/12/2026-12-09--pipeline-onboarding-precificacao-realizando-potenciais|09/12/2026 — Pipeline unificado, onboarding e precificação]] · [[03-Reunioes/2026/12/2026-12-09--pipeline-onboarding-precificacao-realizando-potenciais--transcricao-completa|transcrição completa — call 930873347 — 133 blocos]]
 - [[03-Reunioes/2026/12/2026-12-07--funil-unico-nutricao-vsl-realizando-potenciais|07/12/2026 — Funil único, nutrição e VSL]] · [[03-Reunioes/2026/12/2026-12-07--funil-unico-nutricao-vsl-realizando-potenciais--transcricao-completa|transcrição completa — 199 blocos]]
 - [[03-Reunioes/2026/12/2026-12-07--painel-governanca-pge-realizando-potenciais|07/12/2026 — Painel, governança e PGE]] · [[03-Reunioes/2026/12/2026-12-07--painel-governanca-pge-realizando-potenciais--transcricao-completa|transcrição completa — 172 blocos]]

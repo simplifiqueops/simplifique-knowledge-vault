@@ -23,6 +23,7 @@ aliases:
 
 ## Conhecimentos relacionados
 
+- [[03-Reunioes/2026/12/2026-12-15--analise-criativos-vencedores-backstage|15/12/2026 — Análise de criativos vencedores]]
 - [[03-Reunioes/2026/12/2026-12-09--fluxo-edicao-ia-backstage|09/12/2026 — Fluxo de edição audiovisual com IA]]
 - [[03-Reunioes/2026/12/2026-12-09--estrategia-funis-producao-audiovisual-backstage|09/12/2026 — Estratégia de funis e produção audiovisual]]
 - [[03-Reunioes/2026/12/2026-12-08--performance-funis-criativos-backstage|08/12/2026 — Performance dos funis e criativos]]

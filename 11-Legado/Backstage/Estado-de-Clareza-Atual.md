@@ -4,19 +4,19 @@ status: legacy
 relationship_stage: legacy
 cliente: "Backstage"
 projeto: "Backstage — operação audiovisual com reativação de carteira não confirmada"
-atualizado_em: 2026-12-09T15:51:27-03:00
-ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-09--fluxo-edicao-ia-backstage]]"
-fonte: "https://fathom.video/share/zf9HgEDuYshZ1hot-hi8cbnELHHvzmvV"
-confianca: "alta para decisões e compromissos recuperados da transcrição completa; infraestrutura do servidor, rótulos genéricos de Equipe e reativação comercial permanecem como pontos de validação"
+atualizado_em: 2026-12-15T12:36:24-03:00
+ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-15--analise-criativos-vencedores-backstage]]"
+fonte: "https://fathom.video/share/wY2qnjekywaVj_yVP6JsvdEzGaigz1yw"
+confianca: "alta para os compromissos e o risco presentes nos trechos recebidos; a transcrição foi compactada, portanto itens presentes apenas no resumo automático não foram promovidos; reativação comercial permanece como ponto de validação"
 canonical: false
 ---
 
 # Estado de Clareza Atual — Backstage
 
 ## Delta da última reunião
-- Mudanças confirmadas: o alinhamento do agente foi realizado; edições repetitivas e de performance serão direcionadas ao agente, enquanto trabalhos novos ou criativamente complexos permanecem com editores humanos; o agente será estruturado por fichas de formato e ativos categorizados; a revisão audiovisual será feita em tela com vídeo incorporado e anotações, mantendo o Drive como banco; o primeiro teste usará as remessas pendentes do dia.
-- Confirmações sem mudança: Pablo permanece responsável pela liderança e revisão; a organização dos ativos continua necessária; a reunião não confirma reativação comercial nem retorno à carteira ativa da Simplifique.
-- Conflitos/lacunas: disponibilidade, capacidade e armazenamento do Mac Mini do Duda ainda precisam de confirmação; a implementação técnica da tela de revisão não recebeu responsável nesta reunião; várias falas estão atribuídas apenas a `Equipe`; `status: legacy` e `canonical: false` foram preservados.
+- Mudanças confirmadas: Lari assumiu criar o conteúdo “Veredito da Disney”, e Brian assumiu adaptá-lo para anúncio com CTA; o CPC alto e inconsistente dos criativos foi registrado como risco ativo à escala.
+- Confirmações sem mudança: a produção e os testes de criativos para Fly e Miles continuam ativos; a reunião não confirma reativação comercial nem retorno à carteira ativa da Simplifique.
+- Conflitos/lacunas: a transcrição recebida omite os trechos intermediários; os próximos passos atribuídos a Pablo, Lucas, Samuca, Brian e Lari apenas no resumo automático não foram promovidos sem confirmação na fonte principal; `status: legacy` e `canonical: false` foram preservados.
 - Estado anterior preservado em [[11-Legado/Backstage/Historico-de-Clareza/Estado-de-Clareza-2026-12-07-pre-audiovisual]].
 
 ## 1. Objetivo atual
@@ -29,20 +29,23 @@ Estruturar a operação audiovisual sob liderança de Pablo, preservando o Backs
 - Processos, links, ativos, habilidades e custos mapeados antes de mudanças estruturais adicionais, com acervo preparado para reaproveitamento e automação por IA.
 
 ## 3. Prioridades
-1. Revisar hoje as remessas 717 e 716 e liberar a 717.
-2. Executar o primeiro teste do agente com as remessas pendentes, a partir das descrições de Lucas e do fluxo desenhado por Pablo.
-3. Confirmar com Duda se o Mac Mini pode operar como servidor local do agente.
-4. Estruturar fichas de formato e categorizar os ativos necessários ao agente.
-5. Integrar ao processo a revisão por vídeo incorporado e anotações por timestamp.
-6. Preparar para quinta-feira o reteste dos anúncios da Miles com CPI saudável e gasto mínimo de um CPA.
-7. Inserir hoje o bot qualificatório na página do Luiz.
-8. Produzir as novas remessas e testes definidos para Fly e Miles.
-9. Organizar o fluxo audiovisual no ClickUp e implantar revisão final de qualidade.
-10. Validar separadamente se a nova atuação reativa formalmente Backstage na carteira da Simplifique.
+1. Criar o conteúdo “Veredito da Disney” com a experiência e as avaliações de Lari.
+2. Adaptar o conteúdo “Veredito da Disney” para anúncio com CTA.
+3. Revisar hoje as remessas 717 e 716 e liberar a 717.
+4. Executar o primeiro teste do agente com as remessas pendentes, a partir das descrições de Lucas e do fluxo desenhado por Pablo.
+5. Confirmar com Duda se o Mac Mini pode operar como servidor local do agente.
+6. Estruturar fichas de formato e categorizar os ativos necessários ao agente.
+7. Integrar ao processo a revisão por vídeo incorporado e anotações por timestamp.
+8. Preparar para quinta-feira o reteste dos anúncios da Miles com CPI saudável e gasto mínimo de um CPA.
+9. Inserir hoje o bot qualificatório na página do Luiz.
+10. Produzir as novas remessas e testes definidos para Fly e Miles.
+11. Organizar o fluxo audiovisual no ClickUp e implantar revisão final de qualidade.
+12. Validar separadamente se a nova atuação reativa formalmente Backstage na carteira da Simplifique.
 
 ## 4. Frentes ativas
 - Onboarding de Pablo como Head de Audiovisual.
 - Produção e teste de novas remessas de Miles e Fly.
+- Desenvolvimento de conteúdos de experiência para conversão em anúncios, começando pelo “Veredito da Disney”.
 - Qualificação da página do Luiz e cobrança das entregas do produto.
 - Acompanhamento do teste horizontal da Marta e correção da atribuição de gastos.
 - Implementação do agente de IA para edições repetitivas e de performance, orientado por fichas de formato e banco categorizado de ativos.
@@ -52,6 +55,8 @@ Estruturar a operação audiovisual sob liderança de Pablo, preservando o Backs
 - Revisão final e melhoria do padrão de qualidade.
 
 ## 5. Responsáveis
+- Lari: criar o conteúdo “Veredito da Disney” com suas experiências, notas e descrições.
+- Brian: adaptar o conteúdo “Veredito da Disney” para anúncio e acrescentar o CTA.
 - Pablo Backstage: liderar o audiovisual; liberar a remessa 717 e revisar a 716 hoje; desenhar e enviar ao grupo de tráfego o fluxo de edição com IA; enviar a transcrição da reunião ao grupo; confirmar com Duda a disponibilidade e a capacidade do Mac Mini; mapear processos, links e ativos; organizar o ClickUp; orientar Drica e Malu; realizar a revisão final e desenvolver a capacidade de revisão do time.
 - Drica: editar duas remessas, começando pela Miles Remessa Bride.
 - Malu: editar duas remessas.
@@ -81,6 +86,7 @@ Estruturar a operação audiovisual sob liderança de Pablo, preservando o Backs
 - O primeiro teste do fluxo será feito com as remessas pendentes no dia da reunião.
 
 ## 7. Gargalos
+- O CPC alto e inconsistente dos criativos limita a escala mesmo quando as ofertas e VSLs validam.
 - Não existe uma etapa consistente de revisão no fluxo atual.
 - Habilidades e custos dos freelancers ainda não estão consolidados para orientar a distribuição de trabalho.
 - A organização de links e ativos precisa ser mapeada antes de mudanças estruturais.
@@ -116,6 +122,8 @@ Estruturar a operação audiovisual sob liderança de Pablo, preservando o Backs
 - Tratar o alinhamento do agente de IA e do fluxo de edição como pendente: ele foi realizado nesta reunião e gerou decisões e demandas de implementação.
 
 ## 12. Próximo passo
+- Criar o conteúdo “Veredito da Disney” com a experiência, as notas e a descrição das Disneys visitadas — Responsável: Lari — Prazo: não definido — Sincronização externa: não, projeto legado.
+- Adaptar o conteúdo “Veredito da Disney” para anúncio e acrescentar o CTA — Responsável: Brian — Prazo: não definido — Sincronização externa: não, projeto legado.
 - Verificar se Lidia gravou os anúncios e localizar os arquivos correspondentes — Responsável: Pablo Backstage — Prazo: não definido — Sincronização externa: não, projeto legado.
 - Criar seis variações de background para a VSL V65 da Fly — Responsável: não definido — Prazo: sexta-feira — Sincronização externa: não, projeto legado.
 - Selecionar e encaminhar a Pablo três leads de quiz com melhor desempenho — Responsável: Paulo — Prazo: não definido — Sincronização externa: não, projeto legado.
@@ -147,6 +155,8 @@ Estruturar a operação audiovisual sob liderança de Pablo, preservando o Backs
 - Definir a alocação permanente de Drica e Malu conforme velocidade, tipo de edição e necessidade de resposta direta.
 
 ## Fontes vigentes
+- [[03-Reunioes/2026/12/2026-12-15--analise-criativos-vencedores-backstage|Análise de criativos vencedores — Backstage — 15/12/2026]].
+- [[03-Reunioes/2026/12/2026-12-15--analise-criativos-vencedores-backstage--transcricao-compactada|Transcrição compactada — 15/12/2026]].
 - [[03-Reunioes/2026/12/2026-12-09--fluxo-edicao-ia-backstage|Fluxo de edição audiovisual com IA — Backstage — 09/12/2026]].
 - [[03-Reunioes/2026/12/2026-12-09--fluxo-edicao-ia-backstage--transcricao-completa|Transcrição completa do fluxo de edição com IA — 09/12/2026]].
 - [[03-Reunioes/2026/12/2026-12-09--estrategia-funis-producao-audiovisual-backstage|Estratégia de funis e produção audiovisual — Backstage — 09/12/2026]].

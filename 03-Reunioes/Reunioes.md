@@ -23,6 +23,7 @@ Fathom / transcrição recebida
 
 ## Registros recentes
 
+- [[03-Reunioes/2026/12/2026-12-15--analise-criativos-vencedores-backstage|15/12/2026 — Análise de criativos vencedores — Backstage]] · [[03-Reunioes/2026/12/2026-12-15--analise-criativos-vencedores-backstage--transcricao-compactada|transcrição compactada recebida]]
 - [[03-Reunioes/2026/12/2026-12-14--fechamento-executivo-meta-bf26-realizando-potenciais--936351968|14/12/2026 — RP | BF26 — Fechamento executivo da meta — Realizando Potenciais]] · [[03-Reunioes/2026/12/2026-12-14--fechamento-executivo-meta-bf26-realizando-potenciais--936351968--transcricao-completa|transcrição completa — call 936351968 — 208 blocos]]
 - [[03-Reunioes/2026/12/2026-12-14--estrategia-afiliados-campanhas-roas-einerd|14/12/2026 — Estratégia de afiliados, campanhas e queda de ROAS — Ei Nerd]] · [[03-Reunioes/2026/12/2026-12-14--estrategia-afiliados-campanhas-roas-einerd--transcricao-completa|transcrição completa — call 936293447]]
 - [[03-Reunioes/2026/12/2026-12-09--fluxo-edicao-ia-backstage|09/12/2026 — Fluxo de edição audiovisual com IA — Backstage]] · [[03-Reunioes/2026/12/2026-12-09--fluxo-edicao-ia-backstage--transcricao-completa|transcrição completa — call 931126899]]

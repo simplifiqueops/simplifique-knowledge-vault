@@ -3,20 +3,20 @@ type: estado-de-clareza-canonico
 status: active
 cliente: "Ei Nerd"
 projeto: "Operação de Audiovisual"
-atualizado_em: 2026-12-14T17:12:39Z
-ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-14--estrategia-afiliados-campanhas-roas-einerd]]"
-fonte_atualizacao: "Reunião de 14/12/2026 — estratégia de afiliados, campanhas e queda de ROAS"
-confianca: "alta para os trechos citados; transcrição completa do Fathom recuperada, com cobertura de 00:02 a 28:14 de uma chamada indicada como de 28 minutos"
+atualizado_em: 2026-12-16T17:03:58Z
+ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-16--pre-escala-testes-criativos-einerd]]"
+fonte_atualizacao: "Reunião de 16/12/2026 — pré-escala, testes e criativos"
+confianca: "alta para os trechos citados; transcrição completa do Fathom recuperada, com 181 segmentos e cobertura de 00:00 a 01:08:49"
 canonical: true
 ---
 
 # Estado de Clareza Atual — Ei Nerd
 
 ## Delta da última atualização
-- Mudanças confirmadas: Hallefy selecionará os depoimentos já disponíveis em inglês e Pablo traduzirá os áudios restantes para uso nas páginas internacionais; o indicador de ROAS foi atualizado com a queda mensal reportada na reunião.
-- Confirmações sem mudança: a estratégia da área gratuita de afiliados, a reativação do YouTube Dark Games, a campanha internacional e a análise de mídia permanecem externas ao backlog canônico de Audiovisual, exceto pela tradução dos depoimentos atribuída a Pablo.
-- Conflitos/lacunas: a causa e a direção da influência entre a queda do tráfego pago e a redução das vendas orgânicas ainda estão em validação; a entrada recebida diverge do Fathom quanto ao horário inicial da reunião.
-- Fonte: [[03-Reunioes/2026/12/2026-12-14--estrategia-afiliados-campanhas-roas-einerd|Estratégia de afiliados, campanhas e queda de ROAS — Ei Nerd — 14/12/2026]].
+- Mudanças confirmadas: nenhuma mudança material nas dimensões canônicas de Audiovisual; a reunião definiu uma rotina de pré-escala, validou o Typebot V15 e o criativo R38 e abriu ações de tráfego e criação sem nova responsabilidade para Pablo.
+- Confirmações sem mudança: fragmentação de dados e bloqueios de anúncios continuam como riscos externos que afetam a operação, já representados nos gargalos e bloqueios vigentes.
+- Conflitos/lacunas: o horário informado na entrada diverge em mais de uma hora do início registrado pelo Fathom; a solicitação dos slugs foi dirigida a um nome transcrito como “Alex”, normalizado para Aleph com apoio do contexto e marcado para validação no registro da reunião.
+- Fonte: [[03-Reunioes/2026/12/2026-12-16--pre-escala-testes-criativos-einerd|Pré-escala, testes e criativos — Ei Nerd — 16/12/2026]].
 
 ## 1. Objetivo atual
 Centralizar e tornar rastreável a operação de Audiovisual, com visão consolidada de demandas, editores, cursos, links, ativos e pendências, sem transformar toda a inteligência de marketing do Ei Nerd em backlog de Pablo.
@@ -257,6 +257,7 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 5. **Daily:** visão executiva das pendências e exceções relevantes.
 
 ## Fontes vigentes
+- [[03-Reunioes/2026/12/2026-12-16--pre-escala-testes-criativos-einerd|Pré-escala, testes e criativos — Ei Nerd — 16/12/2026]] — processada sem mudança material nas dimensões canônicas de Audiovisual; definiu a rotina de pré-escala, validou o Typebot V15 e o criativo R38 e confirmou três testes para o dia, sem nova responsabilidade para Pablo.
 - [[03-Reunioes/2026/12/2026-12-14--estrategia-afiliados-campanhas-roas-einerd|Estratégia de afiliados, campanhas e queda de ROAS — Ei Nerd — 14/12/2026]] — definiu a área gratuita de afiliados, registrou a queda de ROAS e de vendas orgânicas e acrescentou a seleção e tradução de depoimentos internacionais ao escopo audiovisual.
 - [[03-Reunioes/2026/12/2026-12-09--arquitetura-produtos-funis-einerd|Arquitetura de produtos, funis e contingência de anúncios — Ei Nerd — 09/12/2026]] — confirmou o YouTube Dark como front-end, reforçou a vitória rápida nos primeiros 25% e registrou a suspensão do Google Ads e os bloqueios da R42 e do R16H1C4, sem nova responsabilidade para Pablo.
 - [[03-Reunioes/2026/12/2026-12-08--fluxos-comunicacao-auditoria-produto-einerd|Fluxos de comunicação e auditoria de produto — Ei Nerd — 08/12/2026]] — priorizou a Onda 1 de recuperação, acesso/onboarding e nutrição; definiu o teste em YouTube Dark Games e G7F, a eliminação de e-mails duplicados e a continuidade da auditoria das aulas.

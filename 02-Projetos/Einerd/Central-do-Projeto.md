@@ -4,7 +4,7 @@ projeto: Ei Nerd
 status: active
 demandas_no_edc: 63
 decisoes_pendentes: 10
-edc_atualizado_em: 2026-12-14
+edc_atualizado_em: 2026-12-16
 reconciliado_em: 2026-08-31
 cssclasses: [simplifique-projetos]
 ---
@@ -29,6 +29,7 @@ cssclasses: [simplifique-projetos]
 ![[01-Clientes/Einerd/Estado-de-Clareza-Atual#13. Próxima decisão]]
 
 ## Preparação para DEP
+- Sinal externo ao escopo do EDC: a reunião de [[03-Reunioes/2026/12/2026-12-16--pre-escala-testes-criativos-einerd|16/12/2026]] definiu uma rotina de pré-escala, validou o Typebot V15 e o criativo R38 e confirmou R44, R43 e V15 para o dia; não acrescentou demanda para Pablo nem alterou as 63 demandas canônicas de Audiovisual.
 - Sinal operacional: a reunião de [[03-Reunioes/2026/12/2026-12-14--estrategia-afiliados-campanhas-roas-einerd|14/12/2026]] definiu uma área gratuita para afiliados e registrou queda de ROAS e vendas orgânicas; no escopo audiovisual, Hallefy selecionará depoimentos em inglês e Pablo traduzirá os áudios restantes para as páginas internacionais.
 - Sinal operacional: a reunião de [[03-Reunioes/2026/12/2026-12-08--fluxos-comunicacao-auditoria-produto-einerd|08/12/2026]] priorizou recuperação, acesso/onboarding e nutrição como Onda 1, definiu o teste em YouTube Dark Games e G7F e a eliminação de e-mails duplicados; os responsáveis técnicos e a recalibração da W6 ainda precisam ser fechados.
 - Sinal operacional: a reunião de [[03-Reunioes/2026/12/2026-12-07--nomenclatura-g7f-jornada-cliente-einerd|07/12/2026]] confirmou a aplicação da nomenclatura G7F de ponta a ponta em criativos, páginas, VSLs e estrutura de pastas no Google Drive; Marcel atualizará a documentação no quadro `Central`, Hallefy atualizará a página e a encaminhará ao Magnum, e não houve nova responsabilidade confirmada para Pablo.

@@ -23,6 +23,9 @@ aliases:
 
 ## Conhecimentos relacionados
 
+- [[03-Reunioes/2026/12/2026-12-17--ajuste-vsl-oferta-backstage|17/12/2026 — Ajuste da VSL de oferta]]
+- [[03-Reunioes/2026/12/2026-12-17--correcao-hook-ev041-backstage|17/12/2026 — Correção da hook do EV041]]
+- [[03-Reunioes/2026/12/2026-12-17--processo-producao-audiovisual-backstage|17/12/2026 — Processo de produção audiovisual]]
 - [[03-Reunioes/2026/12/2026-12-15--analise-criativos-vencedores-backstage|15/12/2026 — Análise de criativos vencedores]]
 - [[03-Reunioes/2026/12/2026-12-09--fluxo-edicao-ia-backstage|09/12/2026 — Fluxo de edição audiovisual com IA]]
 - [[03-Reunioes/2026/12/2026-12-09--estrategia-funis-producao-audiovisual-backstage|09/12/2026 — Estratégia de funis e produção audiovisual]]

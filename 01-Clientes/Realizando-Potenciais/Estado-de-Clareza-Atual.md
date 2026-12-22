@@ -3,17 +3,26 @@ type: estado-de-clareza-canonico
 status: active
 cliente: "Realizando Potenciais"
 projeto: "Operação comercial, funis e Naia"
-atualizado_em: 2026-12-14T21:33:25Z
-ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-14--fechamento-executivo-meta-bf26-realizando-potenciais--936351968]]"
-fonte_atualizacao: "Fechamento diário Notion → EDC — 2026-12-14"
+atualizado_em: 2026-12-21T19:08:59Z
+ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-21--fechamento-executivo-meta-bf26-realizando-potenciais--944404527]]"
+fonte_atualizacao: "RP | BF26 — Fechamento executivo da meta — 2026-12-21 — call 944404527"
 fonte_complementar: "https://fathom.video/share/zdcWmj8mu9NLGzH7XRsjsDnPyBgUcrD1; Fechamento diário Notion → EDC — 2026-11-25; Fechamento diário Notion → EDC — 2026-11-23; [[03-Reunioes/2026/11/2026-11-13--estrategia-vendas-alicerce-realizando-potenciais]]; [[03-Reunioes/2026/11/2026-11-09--fechamento-executivo-meta-bf26-realizando-potenciais--892417486]]; [[03-Reunioes/2026/11/2026-11-02--fechamento-executivo-meta-bf26-realizando-potenciais--885873603]]; [[03-Reunioes/2026/11/2026-11-02--contratacao-onboarding-lucas-redes-sociais-realizando-potenciais]]; [[03-Reunioes/2026/11/2026-11-02--integracao-lucas-redes-sociais-realizando-potenciais]]; Fechamento diário Notion → EDC — 2026-10-28; [[03-Reunioes/2026/10/2026-10-26--estrutura-planilha-mensagens-whatsapp-bf26-realizando-potenciais]]; [[03-Reunioes/2026/10/2026-10-26--fechamento-executivo-meta-bf26-realizando-potenciais--complemento-876582098]]; [[03-Reunioes/2026/10/2026-10-26--fechamento-executivo-meta-bf26-realizando-potenciais]]; https://fathom.video/share/DQWtK6Pcrotd-yW53o2v6rFELyKWptrz; https://fathom.video/share/Wrr54mq2A5-UHJYTnTdfHzmQHM8Rvuu_; [[03-Reunioes/2026/10/2026-10-19--fechamento-executivo-meta-bf26-realizando-potenciais]]; Fechamento diário Notion → EDC — 2026-10-14; https://fathom.video/share/uJCBvcyyYfmjsugz_AGKM9id8PBxH3au; https://fathom.video/share/ayT6VZ_xMDKxQrp-zt7_3QVrxY_ixchu; https://fathom.video/share/SVUvKGCnnqBYJYdoKDxpzB7mbGZswCKe; https://fathom.video/share/XuYGkr71umxscdPYb9iQ4anYcyxFjAxP"
-confianca: "alta para as três finalizações recuperadas diretamente do Notion e para o delta da call 936351968 de 14/12/2026; o resultado detalhado das três entregas finalizadas não consta na fonte operacional e o responsável pela construção da página de aplicação não foi explicitado"
+confianca: "alta para o delta da call 944404527, recuperada integralmente do Fathom em 93 blocos entre 00:00 e 51:32; os responsáveis pelas páginas/disparos das imersões e pela reorganização técnica do dashboard não foram definidos"
 canonical: true
 ---
 
 # Estado de Clareza Atual — Realizando Potenciais
 
 ## Delta da última atualização
+- A operação de fim de ano passa a limitar anúncios a R$ 80 por dia, usar criativos já validados e apoiar as vendas com dois ou três disparos de WhatsApp.
+- O teste da página de R$ 97 foi encerrado; o tráfego deve seguir somente para a página de R$ 77.
+- O padrão de 12 criativos foi reafirmado, com seis criativos validados destinados à regravação e as demais peças em formatos estáticos ou variações de hooks.
+- O Teorema da Precisão e o Método Mira passam a organizar o Plano Diretor de 2027, cujo primeiro ciclo vai de 4 de janeiro ao fim de março.
+- Os papéis foram explicitados: Pablo coordena a execução, Mari responde por vendas e aprendizagem com objeções, Thamyris por entrega e qualidade e Eudes pela abertura B2B.
+- O dashboard deverá ser reorganizado por áreas funcionais, com resumo geral e detalhamento dos produtos dentro de vendas, tráfego, financeiro e acompanhamento dos alunos.
+- As imersões ficam sem execução comercial no fim do ano e voltam a rodar em 4 de janeiro; páginas e disparos devem estar prontos até lá.
+- Permanecem ativos os riscos de ROI líquido em queda, criativos novos com baixa sustentação, ascensão sem funcionamento claro e possível subutilização do Fufunil.
+- A transcrição completa da call 944404527 cobre 93 blocos entre 00:00 e 51:32 de uma gravação indicada como 52 minutos e substitui a lacuna da fonte compactada recebida inicialmente.
 - A verificação independente do Notion recuperou três finalizações que o `pull` não mostrou porque o snapshot já havia sido avançado: fixar o carrossel de oferta, trocar a thumbnail da live e revisar os dashboards. As três ações saem dos próximos passos ativos; o resultado detalhado das entregas não consta na fonte operacional.
 - A mesma verificação reconciliou para 07/12/2026 o prazo canônico da reunião de desenho da régua de 21 dias e da estrutura de dados do CRM; a demanda permanece `Não iniciado` no Notion e a data está vencida.
 - A call 936351968 de 14/12 confirmou a continuidade de Entenda Suas Escolhas em tráfego e disparos, com meta de ROAS 1,0 e monetização posterior por upsell.
@@ -186,6 +195,13 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Thamyris apta a executar ajustes de página pelo fluxo apresentado.
 
 ## 3. Prioridades
+### Atualização de 21/12/2026
+- Preservar caixa no período de festas, limitando anúncios a R$ 80 por dia, usando criativos validados e ativando disparos de WhatsApp.
+- Regravar os seis criativos validados e preparar os demais formatos para sustentar a operação até 4 de janeiro.
+- Deixar páginas, disparos e jornada de ascensão funcionais para a retomada das imersões em 4 de janeiro.
+- Revisar o Plano Diretor e iniciar a documentação do Teorema da Precisão e do Método Mira para o ciclo de 90 dias.
+- Organizar o dashboard por áreas funcionais e produtos para reduzir a dispersão e apoiar decisões operacionais.
+
 ### Atualização de 14/12/2026
 - Corrigir como P0 o fluxo do pipeline para que cliques de alta intenção em Alicerce/CSV cheguem oportunamente a Mari.
 - Concluir o benchmark e o mapa de público para definir ICP e personas antes do ajuste da oferta e da copy.
@@ -236,6 +252,12 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 25. Regularizar os acessos após a mudança da plataforma identificada como Fwebner.
 
 ## 4. Frentes ativas
+- Operação de fim de ano: limitar a mídia a R$ 80 por dia, priorizar criativos validados e operar dois ou três disparos de WhatsApp.
+- Criativos: Pablo seleciona os seis melhores criativos e Vanessa os regrava; o padrão total permanece em 12 peças, combinando vídeo, estáticos e variações de hooks.
+- Plano Diretor 2027: estruturar o Teorema da Precisão e o Método Mira como base intelectual, com primeiro ciclo de 90 dias entre 4 de janeiro e o fim de março.
+- Inteligência comercial: Mari constrói a árvore de objeções e Thamyris reúne feedback qualitativo e palavras-chave de transformação.
+- Dashboard: reorganizar a leitura por áreas funcionais, com resumo geral e detalhamento dos produtos.
+- Imersões: preparar páginas e disparos no período de festas para reiniciar a execução comercial em 4 de janeiro.
 - Imersões BF26: estruturar uma landing page única com opções individuais e combo, ancoragem de preço e destaque visual do combo; o responsável final pela construção da página precisa ser reconciliado.
 - Hotmart e order bump: Arcindo deve cadastrar as três opções individuais e o combo, configurar a imersão como order bump e habilitar o cashback.
 - ICP e comunicação: Lucas conclui benchmark e mapa de público; a equipe define ICP e personas antes da oferta e da copy; a comunicação orgânica migra para “Projeto Fora da Gaveta”, preservando conteúdo profundo.
@@ -314,6 +336,13 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Migração Hotmart → Fofuna: concluir a migração do conteúdo e cancelar o plano da Hotmart até 15 de maio; o ano do prazo precisa de validação na fonte integral.
 
 ## 5. Responsáveis
+- Pablo: selecionar e enviar a Vanessa os seis criativos validados, reduzir a verba diária de anúncios para R$ 80, documentar o Teorema da Precisão e alinhar a Naya à nova estrutura; prazos não definidos.
+- Vanessa: regravar os seis criativos validados até 4 de janeiro e revisar a copy dos disparos de fim de ano; prazo da revisão não definido.
+- Arcindo Negreiros: enviar o Plano Diretor e publicar um artigo no LinkedIn da Realizando Potenciais hoje.
+- Mari: construir a árvore de objeções e, com Thamyris, deixar a jornada de ascensão funcional durante esta semana.
+- Thamyris Valentim: reunir feedback qualitativo e palavras-chave de transformação e, com Mari, deixar a jornada de ascensão funcional durante esta semana.
+- Equipe: revisar e criticar o Plano Diretor e manter disponibilidade por telefone durante o período de sobreaviso.
+- Responsável não definido: preparar páginas e disparos das imersões até 4 de janeiro e reorganizar tecnicamente o dashboard por áreas funcionais e produtos.
 - Pablo Backstage: corrigir como P0 o fluxo do pipeline para que cliques de alta intenção em Alicerce/CSV cheguem a Mari; revisar o documento da jornada preparado por Thamyris. Prazos não definidos.
 - Arcindo Negreiros: configurar na Hotmart a estrutura de order bump das imersões, cadastrar as três ofertas individuais e o combo e habilitar o cashback; prazo não definido.
 - Lucas: concluir a análise de benchmark e o mapa de público até amanhã à noite; preparar e enviar ao grupo a lista de demandas, sem prazo definido.
@@ -440,6 +469,14 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Thamyris Valentim: enviar prints dos grupos de WhatsApp à Naya para extrair contatos e aplicar tags.
 
 ## 6. Decisões vigentes
+- Limitar a verba diária de anúncios a R$ 80 durante o fim de ano e concentrar a mídia em criativos já validados, regravados ou recombinados.
+- Encerrar o teste da página de R$ 97 e direcionar o tráfego somente para a página de R$ 77.
+- Preparar dois ou três disparos de WhatsApp para sustentar as vendas no período de festas.
+- Manter o padrão de 12 criativos, com seis criativos validados regravados e as demais peças em formatos estáticos ou variações de hooks.
+- Adotar o Teorema da Precisão e o Método Mira como base intelectual do Plano Diretor de 2027, com primeiro ciclo de 90 dias de 4 de janeiro ao fim de março.
+- Manter Pablo na coordenação da execução, Mari em vendas e aprendizagem com objeções, Thamyris em entrega e qualidade e Eudes na abertura B2B.
+- Organizar o dashboard por áreas funcionais, com resumo geral e detalhamento dos produtos dentro de cada área.
+- Retomar a execução comercial das imersões em 4 de janeiro, deixando páginas e disparos preparados antes dessa data.
 - Concentrar as três imersões em uma única landing page, com ofertas individuais e combo em colunas, preço de ancoragem e destaque para o combo.
 - Usar a imersão como order bump no checkout de Entenda Suas Escolhas.
 - Migrar a comunicação orgânica para o tema “Projeto Fora da Gaveta”, preservando conteúdo profundo e alternando publicações com CTA e sem CTA.
@@ -469,7 +506,6 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Manter o teste vigente de criativos rodando até segunda-feira.
 - Revisar a implantação na segunda-feira, das 14h às 15h, e apresentar o novo fluxo à equipe das 15h às 16h.
 
-- Concentrar o teste de mídia em cinco criativos evergreen, mantendo R$ 150 por dia como orçamento vigente nesta etapa.
 - Aplicar cashback na ascensão para ofertas de maior ticket, mantendo percentual e regra final para fechamento.
 - Manter Mari responsável pela progressão comercial dos compradores para as ofertas seguintes.
 - Continuar a “live muda” como formato de venda passiva.
@@ -599,6 +635,10 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Distribuir 50 mensagens por grupo entre 4/11 e 27/11 conforme a cadência definida na reunião de 26/10/2026.
 
 ## 7. Gargalos
+- O ROI líquido caiu de 0,78 para 0,70 e novos criativos consomem verba sem sustentar vendas por tempo suficiente.
+- Nenhum contato relatado evoluiu de Entenda Suas Escolhas para o CSV; a jornada de ascensão ainda não está clara nem funcional para a equipe.
+- O dashboard ainda não oferece a organização por área funcional e produto aprovada na reunião.
+- O escopo contratado do Fufunil pode estar subutilizado diante do custo mensal citado, mas a revisão comercial ainda não foi confirmada como compromisso de execução.
 - Cliques de alta intenção em Alicerce/CSV não estão chegando oportunamente a Mari, podendo perder a janela emocional de compra até a correção P0 do pipeline.
 - O vídeo de upsell registra 32% de play e nenhuma venda direta de CSV; a headline ainda precisa ser ajustada para aumentar o início da reprodução.
 - A comunicação vigente pode continuar atraindo um público sem aderência aos produtos de maior valor enquanto ICP, personas e oferta não forem definidos.
@@ -705,6 +745,10 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - A ausência de integração entre Princípia e Hotmart impede reproduzir o fluxo anterior sem trabalho manual de liberação de acesso e emissão individual de notas fiscais.
 
 ## 9. Indicadores
+- Recorte de 21/12/2026: ROI líquido caiu de 0,78 para 0,70; ROI líquido geral citado em 1,24; valores apresentados na reunião, sem auditoria independente.
+- Disparos de WhatsApp: ROI citado como tendo caído de 8,2 para 7,8, ainda muito superior ao tráfego pago; valor relatado, sem auditoria independente.
+- Página de R$ 77: 51 vendas citadas, contra 30 da página de R$ 97; números relatados durante a reunião, sem auditoria independente.
+- Ascensão: nenhum contato relatado havia evoluído de Entenda Suas Escolhas para o CSV até a reunião.
 - Recorte exibido em 09/12/2026: 669 oportunidades com interesse registrado e 177 vendas de Entenda Suas Escolhas catalogadas no Fufunil; números apresentados na reunião, sem auditoria independente.
 - Recorte financeiro discutido em 07/12/2026: receita bruta de R$ 10.723,33, custos totais de R$ 7.418,93 e ROI aproximado de 1,44, contra 1,86 exibido no painel; valores relatados na reunião, sem auditoria independente.
 - Taxa efetiva de mídia citada: 13,83%; aplicação ainda depende do registro da cobrança da Meta.
@@ -772,6 +816,9 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Tratar a Naia como substituta integral de estratégia humana, tráfego, aprovação editorial ou comunidade.
 
 ## 11. O que já não vale mais
+- Manter R$ 150 por dia como orçamento vigente ou decidir entre R$ 150 e R$ 300: a reunião de 21/12/2026 limitou a verba do período de festas a R$ 80 por dia.
+- Manter o teste da página de R$ 97: a reunião de 21/12/2026 decidiu direcionar o tráfego somente para a página de R$ 77.
+- Tratar a execução comercial das imersões como ativa durante o fim de ano: a retomada foi fixada para 4 de janeiro, com preparação de páginas e disparos até lá.
 - Manter como abertas as ações de fixar no perfil o carrossel de oferta, trocar a thumbnail da live e revisar os dashboards: o Notion registra as três como `Finalizado`; o resultado detalhado das entregas não consta na fonte operacional.
 - Tratar R$ 2.497 como preço único de teste vigente do CSV e R$ 1.997 mais R$ 500 condicionados como regra protegida: em 09/12/2026, a referência passou a R$ 2.997, com negociação a R$ 2.497 e piso de R$ 997 para leads expostos a ofertas anteriores.
 - Tratar R$ 2.997 como preço vigente do Alicerce com imersões: em 09/12/2026, o valor com imersões passou a R$ 3.497; R$ 2.997 fica para a venda sem imersões.
@@ -823,6 +870,20 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Manter como aberta a configuração da integração da Principia com o Full Funnel para acionar a automação de boas-vindas após a venda: o Notion registra o item como `Finalizado`; o resultado técnico não consta na fonte operacional.
 
 ## 12. Próximo passo
+- Selecionar e enviar à Vanessa a lista dos seis criativos validados para regravação — Responsável: Pablo — Prazo: não definido.
+- Regravar os seis criativos validados em novo cenário e com variações visuais — Responsável: Vanessa — Prazo: até 4 de janeiro.
+- Reduzir o orçamento diário de anúncios para R$ 80 — Responsável: Pablo — Prazo: não definido.
+- Revisar a copy dos disparos de WhatsApp para o período de festas — Responsável: Vanessa — Prazo: não definido.
+- Enviar o Plano Diretor à equipe — Responsável: Arcindo Negreiros — Prazo: hoje.
+- Revisar e criticar o Plano Diretor por área de atuação — Responsável: Equipe — Prazo: não definido.
+- Documentar e revisar o Teorema da Precisão e alinhar a Naya à nova estrutura — Responsável: Pablo — Prazo: não definido.
+- Construir a árvore de objeções com base nos motivos de não compra — Responsável: Mari — Prazo: não definido.
+- Reunir feedback qualitativo dos alunos e identificar palavras-chave de transformação — Responsável: Thamyris Valentim — Prazo: não definido.
+- Publicar um artigo no LinkedIn da Realizando Potenciais — Responsável: Arcindo Negreiros — Prazo: hoje.
+- Deixar a jornada de ascensão funcional e compreensível para a equipe — Responsável: Mari e Thamyris Valentim — Prazo: durante esta semana.
+- Preparar páginas e disparos das imersões para o reinício da operação — Responsável: não definido — Prazo: até 4 de janeiro.
+- Organizar o dashboard por áreas funcionais e produtos — Responsável: não definido — Prazo: não definido.
+- Manter disponibilidade por telefone para urgências durante o sobreaviso — Responsável: Equipe — Prazo: durante o período de festas.
 - Corrigir como P0 o fluxo do pipeline para que cliques de alta intenção em Alicerce/CSV cheguem oportunamente a Mari — Responsável: Pablo Backstage — Prazo: não definido.
 - Melhorar a headline da página para aumentar o início da reprodução do vídeo de upsell — Responsável: não definido — Prazo: não definido.
 - Configurar na Hotmart a estrutura de order bump das imersões, cadastrar as três opções individuais e o combo e habilitar o cashback — Responsável: Arcindo Negreiros — Prazo: não definido.
@@ -1067,7 +1128,7 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Definir o preço do combo Alicerce após os testes do CSV.
 - Fechar o preço da mentoria individual, cuja faixa discutida ainda não constitui decisão final.
 - Validar, após os próximos ciclos, quais criativos entram na campanha principal e quais devem ser substituídos.
-- Decidir se o orçamento de mídia permanece em R$ 150 por dia ou aumenta para R$ 300 por dia e até R$ 50 por criativo após a validação.
+
 - Validar com a equipe a estrutura organizacional apresentada antes da implantação integral.
 - Validar os preços de “Clareza sobre Dependência Emocional” e Método Vida e fechar os pontos de transição posteriores do funil; a chamada de 01/12 caiu durante essa discussão.
 - Definir os tempos e gatilhos de ascensão por produto; os exemplos de 15 e 90 dias ainda dependem de validação coletiva.
@@ -1097,6 +1158,7 @@ Colocar em operação uma estrutura organizacional simples, uma jornada unificad
 - Definir, após o primeiro lote, quais abordagens de mensagem devem continuar ou ser alteradas em cada grupo de WhatsApp.
 
 ## Fontes vigentes
+- [[03-Reunioes/2026/12/2026-12-21--fechamento-executivo-meta-bf26-realizando-potenciais--944404527|RP | BF26 — Fechamento executivo da meta — 21/12/2026]] · [[03-Reunioes/2026/12/2026-12-21--fechamento-executivo-meta-bf26-realizando-potenciais--944404527--transcricao-completa|transcrição completa — call 944404527 — 93 blocos, 00:00–51:32]] · Fathom: https://fathom.video/share/rvLq_57j_pE8NDCdWAtP5L3F_MTGbsey
 - Fechamento diário Notion → EDC — 14/12/2026; fonte operacional: `Projetos e Clientes - Demandas Pablo`; o `pull` retornou vazio, mas a verificação independente de 743 registros, 275 vinculados por `EDC Key`, recuperou três finalizações materiais e reconciliou um prazo canônico já presentes no snapshot.
 - [[03-Reunioes/2026/12/2026-12-14--fechamento-executivo-meta-bf26-realizando-potenciais|RP | BF26 — Fechamento executivo da meta — 14/12/2026]] · transcrição compactada recebida · Fathom: https://fathom.video/share/t1xoJAaU3RmTaZCUaNWztR7U5xce73wo
 - [[03-Reunioes/2026/12/2026-12-09--pipeline-onboarding-precificacao-realizando-potenciais|Pipeline unificado, onboarding e precificação — Realizando Potenciais — 09/12/2026]] · [[03-Reunioes/2026/12/2026-12-09--pipeline-onboarding-precificacao-realizando-potenciais--transcricao-completa|transcrição completa — call 930873347 — 133 blocos, 00:01–43:22]] · Fathom: https://fathom.video/share/gsZRMF547LEyTeNsi_3TfL5FiEE6XidN

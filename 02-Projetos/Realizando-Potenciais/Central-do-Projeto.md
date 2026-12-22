@@ -2,16 +2,16 @@
 type: central-do-projeto
 projeto: Realizando Potenciais
 status: active
-demandas_no_edc: 227
-decisoes_pendentes: 35
-edc_atualizado_em: 2026-12-14
+demandas_no_edc: 241
+decisoes_pendentes: 34
+edc_atualizado_em: 2026-12-21
 reconciliado_em: 2026-09-01
 cssclasses: [simplifique-projetos]
 ---
 # Central do Projeto — Realizando Potenciais
 
 > [!simp] Agora
-> **P1:** concluir o benchmark e o mapa de público, definir ICP e personas e colocar em produção a oferta das três imersões com landing page única e configuração na Hotmart. **227 demandas** e **35 decisões pendentes** no EDC.
+> **P1:** preservar caixa no fim de ano com verba de R$ 80 por dia, criativos validados e disparos de WhatsApp; deixar páginas, ascensão e materiais prontos para a retomada das imersões em 4 de janeiro. **241 demandas** e **34 decisões pendentes** no EDC.
 
 [[02-Projetos/Projetos|← Central de Projetos]] · [[01-Clientes/Realizando-Potenciais/Realizando-Potenciais|Índice]] · [[01-Clientes/Realizando-Potenciais/Estado-de-Clareza-Atual|EDC completo]]
 
@@ -22,14 +22,14 @@ cssclasses: [simplifique-projetos]
 ![[01-Clientes/Realizando-Potenciais/Estado-de-Clareza-Atual#7. Gargalos]]
 ![[01-Clientes/Realizando-Potenciais/Estado-de-Clareza-Atual#8. Bloqueios]]
 
-## Demandas visíveis — 227
+## Demandas visíveis — 241
 ![[01-Clientes/Realizando-Potenciais/Estado-de-Clareza-Atual#12. Próximo passo]]
 
-## Decisões pendentes — 35
+## Decisões pendentes — 34
 ![[01-Clientes/Realizando-Potenciais/Estado-de-Clareza-Atual#13. Próxima decisão]]
 
 ## Preparação para DEP
-- Sinal atual: a oferta das três imersões foi concentrada em uma landing page única, a imersão será usada como order bump e a comunicação migrará para “Projeto Fora da Gaveta” após a definição de ICP e personas.
-- Lacuna principal: o responsável pela construção da landing page diverge entre o resumo e o action item automático e precisa ser reconciliado com a transcrição integral.
-- Lacuna adicional: benchmark, mapa de público e configuração da Hotmart precisam ser concluídos antes de validar a oferta e a comunicação.
+- Sinal atual: a operação de fim de ano passou a limitar anúncios a R$ 80 por dia, usar criativos validados e apoiar as vendas com disparos de WhatsApp; as imersões retomam em 4 de janeiro.
+- Lacuna principal: os responsáveis pelas páginas e disparos das imersões e pela reorganização técnica do dashboard não foram definidos.
+- Lacuna adicional: a jornada de ascensão ainda não está clara nem funcional, e nenhum contato relatado evoluiu de Entenda Suas Escolhas para o CSV.
 - A DEP completa ainda precisa ordenar as nove áreas com evidência do ciclo.

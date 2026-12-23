@@ -3,20 +3,20 @@ type: estado-de-clareza-canonico
 status: active
 cliente: "Ei Nerd"
 projeto: "Operação de Audiovisual"
-atualizado_em: 2026-12-16T17:03:58Z
-ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-16--pre-escala-testes-criativos-einerd]]"
-fonte_atualizacao: "Reunião de 16/12/2026 — pré-escala, testes e criativos"
-confianca: "alta para os trechos citados; transcrição completa do Fathom recuperada, com 181 segmentos e cobertura de 00:00 a 01:08:49"
+atualizado_em: 2026-12-22T18:32:27-03:00
+ultima_reuniao_processada: "[[03-Reunioes/2026/12/2026-12-22--reestruturacao-jornada-youtube-dark-einerd]]"
+fonte_atualizacao: "Reunião de 22/12/2026 — reestruturação da jornada do YouTube Dark"
+confianca: "alta para os trechos citados; transcrição completa do Fathom recuperada, com 104 blocos de fala e cobertura de 00:00 a 29:57"
 canonical: true
 ---
 
 # Estado de Clareza Atual — Ei Nerd
 
 ## Delta da última atualização
-- Mudanças confirmadas: nenhuma mudança material nas dimensões canônicas de Audiovisual; a reunião definiu uma rotina de pré-escala, validou o Typebot V15 e o criativo R38 e abriu ações de tráfego e criação sem nova responsabilidade para Pablo.
-- Confirmações sem mudança: fragmentação de dados e bloqueios de anúncios continuam como riscos externos que afetam a operação, já representados nos gargalos e bloqueios vigentes.
-- Conflitos/lacunas: o horário informado na entrada diverge em mais de uma hora do início registrado pelo Fathom; a solicitação dos slugs foi dirigida a um nome transcrito como “Alex”, normalizado para Aleph com apoio do contexto e marcado para validação no registro da reunião.
-- Fonte: [[03-Reunioes/2026/12/2026-12-16--pre-escala-testes-criativos-einerd|Pré-escala, testes e criativos — Ei Nerd — 16/12/2026]].
+- Mudanças confirmadas: reorganizar as 36 aulas do YouTube Dark em uma trilha prática com primeiro vídeo e primeiro canal nas nove aulas iniciais; criar um Módulo Zero de onboarding; testar a retenção após a mudança; acrescentar três próximos passos e atualizar a demanda vigente de estudo e revisão das aulas.
+- Confirmações sem mudança: a auditoria da jornada do YouTube Dark e a direção de onboarding por trilhas e checklists continuam vigentes, agora com escopo mais concreto para a experiência dentro do curso.
+- Conflitos/lacunas: há sobreposição de falas sobre quem criará as aulas do Módulo Zero; prevalece o compromisso explícito de Pablo em `09:07–09:16`, com apoio posterior de Marcel. O Notion registra a geração do Módulo Zero como `Não iniciado` com data de 22/12/2026, enquanto a reunião de 22/12 definiu “amanhã”, isto é, 23/12/2026; a divergência foi preservada sem sobrescrever a evidência da reunião. O Notion também registra como `Não iniciado` o estudo/revisão que a transcrição confirma já iniciado por Pablo. O campo de duração do Fathom indicava 15 minutos, mas a transcrição cobre `00:00–29:57`.
+- Fonte: [[03-Reunioes/2026/12/2026-12-22--reestruturacao-jornada-youtube-dark-einerd|Reestruturação da jornada do YouTube Dark — Ei Nerd — 22/12/2026]].
 
 ## 1. Objetivo atual
 Centralizar e tornar rastreável a operação de Audiovisual, com visão consolidada de demandas, editores, cursos, links, ativos e pendências, sem transformar toda a inteligência de marketing do Ei Nerd em backlog de Pablo.
@@ -28,8 +28,8 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 - Aprendizados de YouTube Dark registrados na base de inteligência.
 
 ## 3. Prioridades
-1. Implementar a Onda 1 de comunicação com três fluxos: recuperação de carrinho, acesso/onboarding e nutrição pós-compra.
-2. Executar a auditoria geral da jornada de compra e do produto do YouTube Dark, revisar as aulas e registrar o mapa no Monday.
+1. Reorganizar as 36 aulas do YouTube Dark em uma trilha prática, criar o Módulo Zero e testar o efeito da nova jornada na retenção dos alunos.
+2. Implementar a Onda 1 de comunicação com três fluxos: recuperação de carrinho, acesso/onboarding e nutrição pós-compra.
 3. Ajustar a VSL e os anúncios do Lead 2 com IA, instruções inequívocas e revisão humana.
 4. Corrigir o preço do downsell semestral do TubeClub na VSL e ajustar as copies de YouTube Dark e TubeClub.
 5. Concluir as fichas e a estrutura padronizada por produto no Google Drive, atualizar os links no Monday e alimentar o Sincra.
@@ -41,7 +41,7 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 
 ## 4. Frentes ativas
 - Comunicação da jornada: Onda 1 com recuperação de carrinho, acesso/onboarding e nutrição pós-compra. O novo formato de recuperação será testado em YouTube Dark Games e G7F; a replicação como padrão depende da validação do teste. A comunicação de acesso deverá eliminar mensagens duplicadas e usar um único remetente do TubeClub com identificação do produto comprado.
-- Auditoria da experiência do usuário: Pablo e Marcel executarão uma auditoria geral da jornada de compra e do produto do YouTube Dark, cobrindo páginas, checkouts, compras e abandonos de carrinho, comunicações e área de membros; Marcel mapeará a auditoria no Monday e coletará as evidências visuais.
+- Auditoria da experiência do usuário: Pablo já iniciou a revisão aula a aula do YouTube Dark; a nova etapa reorganizará as 36 aulas para antecipar o primeiro vídeo e o primeiro canal às nove aulas iniciais, criará um Módulo Zero e medirá a retenção após a implementação. A auditoria mais ampla de páginas, checkouts, compras, abandonos de carrinho e comunicações continua vigente.
 - Gestão do fluxo audiovisual: Hallefy Moraes iniciou o onboarding como gerente de projeto; Pablo mantém a operação vigente no Monday e atualizará o SLA para compartilhamento com Hallefy.
 - Black Friday e copies: manter a VSL atual do TubeClub com nove treinamentos durante a campanha; corrigir o downsell semestral para R$497; retirar o downsell de YouTube Dark do fluxo atual; explicitar o acesso anual do YouTube Dark e a renovação automática do TubeClub.
 - Painel audiovisual e de produtos: primeira versão funcional demonstrada por Marcel; a revisão por Pablo e a evolução a partir da prévia constam como finalizadas no Notion, enquanto preenchimento dos produtos e validação final da sincronização permanecem pendentes.
@@ -49,16 +49,16 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 - Demais remessas e internacionalização de materiais ainda não conciliadas como concluídas; para as páginas internacionais, Hallefy selecionará os depoimentos já disponíveis em inglês e Pablo traduzirá os áudios restantes. Os spots comerciais e a revisão do material do VVSA, agora G7F, foram finalizados no Notion.
 - Aprendizado estratégico: estudo do curso de YouTube Dark.
 - Documentação de produtos e ativos: cada infoproduto concentrará fichas, ativos e materiais relacionados em sua própria pasta no Google Drive; documentos transversais ficarão separados. Marcel centralizará materiais brutos/editados e estruturará bancos de ativos visuais e provas de alunos, com os links atualizados gradualmente no Monday.
-- Onboarding do aluno: direção definida por checklists e três trilhas predefinidas; Marcel planejará as aulas e consultará os desenvolvedores sobre a primeira implementação.
+- Onboarding do aluno: além da direção vigente por checklists e três trilhas predefinidas, ficou definido um Módulo Zero com boas-vindas, visão da plataforma, jornada de sucesso, comunidade, suporte e pesquisa de onboarding; Pablo gerará as aulas com IA e Marcel criará a visualização para implementação.
 - Produção por IA: internacionalização e edição passam a usar IA como base; o teste inicial será feito no Cash Call, enquanto Pablo desenhará o pipeline e o checklist de copy.
 - Lead 2 e entrada do pipeline: os ajustes da VSL e dos anúncios serão feitos com IA e revisão humana; Kayke documentará os comandos, Pablo compartilhará o fluxograma e criará os modelos de copy e VSL com o cabeçalho obrigatório.
 - Higienização operacional: o histórico do Monday já possui inventários preliminares e será preservado por arquivamento, não por exclusão; `Operação infoproduto` será arquivado, enquanto TBC-BF e Y.TD serão migrados para `Produto`; o acesso de Hallefy ao quadro `Infoprodutos` foi liberado, mas a consolidação restante ainda depende de detalhamento e validação.
 - Estrutura operacional: Marcel disponibilizará no Google Drive as fichas com hiperlinks para os ativos; Hallefy usará esse material para alimentar o Sincra e migrar os projetos ativos do TubeClub. O acompanhamento de remessas e funis será organizado no Monday por Kanban, tags e status; Hallefy replicará o encaminhamento ao Magnum após o sinal de Marcel sem retirar o responsável original. Marcel concedeu acesso integral ao quadro `Infoprodutos`, mas a replicação e a validação no ambiente operacional continuam pendentes.
 
 ## 5. Responsáveis
-- Pablo: operação e revisão audiovisual, atualização e compartilhamento do SLA, envio do padrão de nomenclatura a Hallefy, painel audiovisual, integração com o Daily, estudo do curso de YouTube Dark, revisão das aulas e registro de lacunas e pontos de confusão, conferência dos bônus e e-mails com a ficha do produto, levantamento da internacionalização, tradução para o inglês dos áudios de depoimentos selecionados, desenho do pipeline de produção por IA e checklist de copy; reconciliará seu inventário do Monday, conferirá a aderência do Sincra ao processo audiovisual, arquivará `Operação infoproduto` e migrará TBC-BF e Y.TD para `Produto`; avisará Marcel quando o acesso pendente chegar e participará das compras de teste com cupom; conferência da edição brasileira e aviso a Daniel constam como finalizados no Notion.
+- Pablo: operação e revisão audiovisual, atualização e compartilhamento do SLA, envio do padrão de nomenclatura a Hallefy, painel audiovisual, integração com o Daily, estudo do curso de YouTube Dark, revisão das aulas e registro de lacunas e pontos de confusão, revisão das aulas de onboarding de Peter e geração com IA das aulas do Módulo Zero, conferência dos bônus e e-mails com a ficha do produto, levantamento da internacionalização, tradução para o inglês dos áudios de depoimentos selecionados, desenho do pipeline de produção por IA e checklist de copy; reconciliará seu inventário do Monday, conferirá a aderência do Sincra ao processo audiovisual, arquivará `Operação infoproduto` e migrará TBC-BF e Y.TD para `Produto`; avisará Marcel quando o acesso pendente chegar e participará das compras de teste com cupom; conferência da edição brasileira e aviso a Daniel constam como finalizados no Notion.
 - Hallefy Moraes: gerente de projeto em onboarding; incluirá o novo formato de recuperação no briefing de YouTube Dark Games e G7F; selecionará e enviará os depoimentos já disponíveis em inglês; reconciliará seu inventário do Monday, replicará no quadro `Infoprodutos` a automação demonstrada, alimentará o Sincra com as fichas recebidas, migrará os projetos ativos do TubeClub e deverá contatar membros da equipe para alinhar a organização das demandas.
-- Marcel: criar e enviar o acesso de Pablo, verificar a sincronização entre plataforma e Monday, concluir e subir no Google Drive as fichas dos produtos com hiperlinks para os ativos, centralizar aulas, testar a edição do Cash Call, retirar acessos da ferramenta de IA de vídeo, enviar documentos de copy e planejar o onboarding; na auditoria do YouTube Dark, preparará o cupom, coletará prints, mapeará a jornada no Monday, participará das compras e abandonos de carrinho, capturará um print do fluxo vigente de e-mails, compartilhará o feedback do suporte e incluirá o suporte na próxima reunião; prazos não definidos.
+- Marcel: criar e enviar o acesso de Pablo, verificar a sincronização entre plataforma e Monday, concluir e subir no Google Drive as fichas dos produtos com hiperlinks para os ativos, centralizar aulas, testar a edição do Cash Call, retirar acessos da ferramenta de IA de vídeo, enviar documentos de copy e planejar o onboarding; na auditoria do YouTube Dark, preparará o cupom, coletará prints, mapeará a jornada no Monday, participará das compras e abandonos de carrinho, capturará um print do fluxo vigente de e-mails, compartilhará o feedback do suporte e incluirá o suporte na próxima reunião; também criará a visualização da nova trilha e enviará as aulas de onboarding de Peter para revisão.
 - Arthur: levantar métricas de acesso inicial e consumo de aulas pelos alunos; prazo não definido.
 - Carla: governança das tasks e pastas do Monday conforme decisões anteriores.
 - Editores e demais responsáveis: execução das entregas registradas no Monday e na planilha; responsabilidades individuais dependem da reconciliação operacional.
@@ -69,6 +69,9 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 - O novo formato de recuperação de carrinho será testado em YouTube Dark Games e G7F antes de ser replicado como padrão.
 - A comunicação de acesso eliminará e-mails duplicados e usará um único remetente do TubeClub, identificando o produto comprado no assunto e no corpo.
 - Realizar uma auditoria geral da jornada de compra e do produto do YouTube Dark, incluindo páginas, checkouts, comunicações e área de membros, com mapeamento no Monday.
+- Reorganizar as 36 aulas existentes do YouTube Dark em uma trilha prática que leve ao primeiro vídeo e ao primeiro canal nas nove aulas iniciais, deslocando conteúdos teóricos densos para etapas posteriores.
+- Adicionar um Módulo Zero de onboarding com boas-vindas, visão da plataforma, jornada de sucesso, comunidade, suporte e pesquisa de onboarding.
+- Subir primeiro a estrutura enxuta e avaliar a retenção dos alunos antes de ampliar com outras aulas.
 - Retirar o downsell de YouTube Dark do fluxo atual da Black Friday e utilizá-lo no funil do Fórmula após a recusa do upsell de TubeClub.
 - Fixar em R$497 o downsell de seis meses do TubeClub e manter em R$397 o upsell “Mais um Ano”.
 - Diferenciar a comunicação dos produtos: YouTube Dark oferece um ano de acesso sem renovação automática; TubeClub é uma assinatura anual com renovação automática.
@@ -108,6 +111,9 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 - A sincronização entre a nova plataforma e o Monday ainda não foi validada.
 - Os cadastros dos produtos ainda estão incompletos na plataforma.
 - Pablo ainda não domina integralmente o material e os tipos de funis do Ei Nerd.
+- A estrutura atual do YouTube Dark exige chegar à 21ª aula, cerca de 60% do curso, para produzir o primeiro vídeo, enquanto a equipe relata perda de alunos por volta de 25% do conteúdo.
+- A ausência de onboarding e orientação da plataforma pode manter alunos desorientados e direcionar pedidos de suporte ao e-mail do Peter.
+- Trechos que mencionam canais ou resultados sem exibi-los podem enfraquecer a credibilidade do conteúdo até a revisão das aulas e edições.
 - Promessas de aulas futuras dentro dos materiais podem gerar suporte por entregas não planejadas.
 - Aulas e ativos permanecem dispersos ou sob controle de editores até a centralização planejada por Marcel.
 - A produção por IA ainda depende de operação manual e está centralizada em Marcel.
@@ -146,7 +152,7 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 - Painel audiovisual e de produtos: revisão por Pablo e evolução a partir da prévia finalizadas no Notion em 20/10/2026; completude dos produtos e validação final da sincronização com o Monday ainda não estão confirmadas.
 - Bot Ella: demanda `Cancelado` no Notion em 10/11/2026; conclusão do bot não comprovada.
 - Integração com Daily: em progresso; conclusão não confirmada.
-- Curso de YouTube Dark: estudo não iniciado ou progresso não informado.
+- Curso de YouTube Dark: estudo em andamento por Pablo; a revisão identificou que o primeiro vídeo só é produzido na 21ª aula, ausência de Módulo Zero e trechos com materiais visuais ou resultados não exibidos. A nova trilha buscará entregar primeiro vídeo e primeiro canal nas nove aulas iniciais, com retenção a medir após a implementação.
 - Spots comerciais: revisão e entrega finalizadas no Notion em 29/09/2026.
 - Reconciliação das fontes de Audiovisual: finalizada no Notion em 14/10/2026; resultado detalhado não consolidado no EDC.
 - Métricas de onboarding: Arthur recebeu o levantamento de acesso inicial, tempo até a primeira aula e volume de aulas assistidas; resultados ainda não informados.
@@ -197,7 +203,10 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 - Concluir e subir no Google Drive as fichas de todos os produtos com aulas, resumos, resultados esperados e hiperlinks para os materiais brutos, editados e demais ativos — Responsável: Marcel Rodrigues — Prazo: não definido.
 - Verificar a sincronização de tarefas e status entre a plataforma e o Monday — Responsável: Marcel Rodrigues — Prazo: não definido.
 - Conectar os dados relevantes do painel audiovisual ao Daily — Responsável: Pablo — Prazo: não definido — Status no Notion: Em progresso — Dependência: estrutura mínima do painel validada.
-- Estudar o curso de YouTube Dark, assistir às aulas da plataforma e registrar pontos relevantes, lacunas, pontos de confusão e rupturas de expectativa — Responsável: Pablo — Prazo: não definido — Critério de conclusão: mapa de estratégia, operação, monetização, métricas, lacunas e aplicações possíveis registrado na base de inteligência.
+- Continuar o estudo do curso de YouTube Dark, revisar as aulas de onboarding de Peter antes da publicação e registrar lacunas, pontos de confusão e rupturas de expectativa — Responsável: Pablo — Prazo: não definido — Estado confirmado pela reunião: iniciado — Status no Notion: Não iniciado — Critério de conclusão: mapa de estratégia, operação, monetização, métricas, lacunas e aplicações possíveis registrado na base de inteligência.
+- Criar a visualização da nova trilha com base no Miro e encaminhá-la para implementação — Responsável: Marcel Einerd — Prazo: 29 de dezembro de 2026.
+- Enviar as aulas de onboarding de Peter para revisão — Responsável: Marcel Einerd — Prazo: não definido.
+- Gerar com IA e subir as aulas do Módulo Zero a partir dos conteúdos definidos — Responsável: Pablo — Prazo confirmado na reunião: 23/12/2026 — Status no Notion: Não iniciado — Data no Notion: 22/12/2026 — Divergência de data pendente de reconciliação.
 - Gravar aulas curtas de quick win para o checklist inicial do aluno — Responsável: Marcel Rodrigues — Prazo: não definido.
 - Remover com IA, em uma segunda etapa, promessas de aulas futuras presentes nos materiais — Responsável: Marcel Rodrigues — Prazo: não definido.
 - Criar o banco de ativos visuais, efeitos sonoros e templates de formatos audiovisuais — Responsável: Marcel Rodrigues — Prazo: não definido.
@@ -238,6 +247,7 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 - Realizar compras de teste e abandonos de carrinho nas páginas para mapear a experiência e as comunicações — Responsável: Pablo e Marcel Einerd — Prazo: não definido — Dependências: acesso às páginas e cupom de teste.
 
 ## 13. Próxima decisão
+- Validar o visual final da nova trilha e definir a janela de medição da retenção após a implementação.
 - Definir qual sistema e qual responsável governarão cada um dos três fluxos da Onda 1.
 - Confirmar a reativação da W6 e o protocolo de atualização das mensagens quando os fluxos mudarem.
 - Definir quais dados do painel audiovisual entram no Daily e com qual frequência de atualização.
@@ -257,6 +267,8 @@ Centralizar e tornar rastreável a operação de Audiovisual, com visão consoli
 5. **Daily:** visão executiva das pendências e exceções relevantes.
 
 ## Fontes vigentes
+- Fechamento diário Notion → EDC — 22/12/2026; a verificação independente encontrou dois registros editados após o EDC e preservou as divergências de status e data em relação à reunião, sem promover mudança operacional não comprovada.
+- [[03-Reunioes/2026/12/2026-12-22--reestruturacao-jornada-youtube-dark-einerd|Reestruturação da jornada do YouTube Dark — Ei Nerd — 22/12/2026]] — definiu a trilha prática com primeiro vídeo e primeiro canal nas nove aulas iniciais, o Módulo Zero e o teste de retenção; acrescentou ações para Pablo e Marcel.
 - [[03-Reunioes/2026/12/2026-12-16--pre-escala-testes-criativos-einerd|Pré-escala, testes e criativos — Ei Nerd — 16/12/2026]] — processada sem mudança material nas dimensões canônicas de Audiovisual; definiu a rotina de pré-escala, validou o Typebot V15 e o criativo R38 e confirmou três testes para o dia, sem nova responsabilidade para Pablo.
 - [[03-Reunioes/2026/12/2026-12-14--estrategia-afiliados-campanhas-roas-einerd|Estratégia de afiliados, campanhas e queda de ROAS — Ei Nerd — 14/12/2026]] — definiu a área gratuita de afiliados, registrou a queda de ROAS e de vendas orgânicas e acrescentou a seleção e tradução de depoimentos internacionais ao escopo audiovisual.
 - [[03-Reunioes/2026/12/2026-12-09--arquitetura-produtos-funis-einerd|Arquitetura de produtos, funis e contingência de anúncios — Ei Nerd — 09/12/2026]] — confirmou o YouTube Dark como front-end, reforçou a vitória rápida nos primeiros 25% e registrou a suspensão do Google Ads e os bloqueios da R42 e do R16H1C4, sem nova responsabilidade para Pablo.

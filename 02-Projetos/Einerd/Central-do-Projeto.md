@@ -2,16 +2,16 @@
 type: central-do-projeto
 projeto: Ei Nerd
 status: active
-demandas_no_edc: 63
-decisoes_pendentes: 10
-edc_atualizado_em: 2026-12-16
+demandas_no_edc: 66
+decisoes_pendentes: 11
+edc_atualizado_em: 2026-12-22
 reconciliado_em: 2026-08-31
 cssclasses: [simplifique-projetos]
 ---
 # Central do Projeto — Ei Nerd
 
 > [!simp] Agora
-> **P1 · Onda 1 de comunicação:** implementar recuperação de carrinho, acesso/onboarding e nutrição pós-compra; testar o novo formato em YouTube Dark Games e G7F, eliminar e-mails duplicados e manter a auditoria das aulas. **63 demandas visíveis** e **10 decisões pendentes** no EDC.
+> **P1 · Jornada do YouTube Dark:** reorganizar as 36 aulas em uma trilha prática, criar o Módulo Zero e testar a retenção após antecipar o primeiro vídeo e o primeiro canal às nove aulas iniciais. **66 demandas visíveis** e **11 decisões pendentes** no EDC.
 
 [[02-Projetos/Projetos|← Central de Projetos]] · [[01-Clientes/Einerd/Einerd|Índice]] · [[01-Clientes/Einerd/Estado-de-Clareza-Atual|EDC completo]]
 
@@ -22,13 +22,14 @@ cssclasses: [simplifique-projetos]
 ![[01-Clientes/Einerd/Estado-de-Clareza-Atual#7. Gargalos]]
 ![[01-Clientes/Einerd/Estado-de-Clareza-Atual#8. Bloqueios]]
 
-## Demandas visíveis — 63
+## Demandas visíveis — 66
 ![[01-Clientes/Einerd/Estado-de-Clareza-Atual#12. Próximo passo]]
 
-## Decisões pendentes — 10
+## Decisões pendentes — 11
 ![[01-Clientes/Einerd/Estado-de-Clareza-Atual#13. Próxima decisão]]
 
 ## Preparação para DEP
+- Sinal operacional: a reunião de [[03-Reunioes/2026/12/2026-12-22--reestruturacao-jornada-youtube-dark-einerd|22/12/2026]] definiu a trilha prática do YouTube Dark, o Módulo Zero e o teste de retenção; Pablo continuará a revisão e gerará as aulas do módulo, enquanto Marcel criará a visualização e enviará o onboarding de Peter.
 - Sinal externo ao escopo do EDC: a reunião de [[03-Reunioes/2026/12/2026-12-16--pre-escala-testes-criativos-einerd|16/12/2026]] definiu uma rotina de pré-escala, validou o Typebot V15 e o criativo R38 e confirmou R44, R43 e V15 para o dia; não acrescentou demanda para Pablo nem alterou as 63 demandas canônicas de Audiovisual.
 - Sinal operacional: a reunião de [[03-Reunioes/2026/12/2026-12-14--estrategia-afiliados-campanhas-roas-einerd|14/12/2026]] definiu uma área gratuita para afiliados e registrou queda de ROAS e vendas orgânicas; no escopo audiovisual, Hallefy selecionará depoimentos em inglês e Pablo traduzirá os áudios restantes para as páginas internacionais.
 - Sinal operacional: a reunião de [[03-Reunioes/2026/12/2026-12-08--fluxos-comunicacao-auditoria-produto-einerd|08/12/2026]] priorizou recuperação, acesso/onboarding e nutrição como Onda 1, definiu o teste em YouTube Dark Games e G7F e a eliminação de e-mails duplicados; os responsáveis técnicos e a recalibração da W6 ainda precisam ser fechados.
